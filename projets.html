@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toutes les procédures — Izri Meziane | BTS SIO SISR</title>
+  <meta name="description" content="Portfolio d'Izri Meziane, étudiant en BTS SIO option SISR à l'IFC Marseille : procédures, projets E5/E6, stages et veille technologique.">
+  <meta property="og:title" content="Portfolio — Izri Meziane, BTS SIO SISR">
+  <meta property="og:description" content="Portfolio d'Izri Meziane, étudiant en BTS SIO option SISR à l'IFC Marseille : procédures, projets E5/E6, stages et veille technologique.">
+  <meta property="og:image" content="profile.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2338BDF8'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%2306101F'>IM</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">IM</span>
+        <span class="brand-text"><strong>Izri Meziane</strong><span>BTS SIO SISR · Portfolio</span></span>
+      </a>
+      <button class="burger" aria-expanded="false" aria-label="Ouvrir le menu">☰ Menu</button>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À propos <span class="caret">▾</span></a><ul class="submenu"><li><a href="a-propos.html"><strong>À propos de moi</strong><span>Présentation et parcours scolaire</span></a></li><li><a href="stages.html"><strong>Mes stages</strong><span>Mon expérience en entreprise</span></a></li></ul></li>
+        <li><a href="tcs.html">TCS</a></li>
+        <li><a href="bts-sio.html">BTS SIO</a></li>
+        <li><a href="projets.html" class="active">Projets <span class="caret">▾</span></a><ul class="submenu"><li><a href="projets.html" class="active"><strong>Toutes les procédures</strong><span>Installation et utilisation</span></a></li><li><a href="projets-e5.html"><strong>Projets professionnels E5</strong><span>Réalisations en entreprise</span></a></li><li><a href="projets-e6.html"><strong>Projets scolaires E6</strong><span>Infrastructure MMT</span></a></li></ul></li>
+        <li><a href="veilles.html">Veilles</a></li>
+        <li><a href="contact.html" class="cta-link">Me contacter</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header grid-bg">
+      <div class="container">
+        <div class="crumb"><a href="index.html">Portfolio</a> • Izri Meziane • <b>Projets</b></div>
+        <h1>Mes procédures techniques</h1>
+        <p>Toutes les procédures d'installation et d'utilisation rédigées pendant ma formation, téléchargeables au format PDF.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="card featured reveal" style="margin-bottom:3rem">
+          <div class="visual">
+            <span class="label">🏆 Projet principal</span>
+            <div class="netmap">
+              <div class="node"><b>pfSense</b><span>pare-feu · NAT</span></div>
+              <div class="link">│</div>
+              <div class="node"><b>Switch Netgear GS308E</b><span>VLAN 25 / 35</span></div>
+              <div class="link">│</div>
+              <div class="node"><b>VLAN 25 · Management</b><span>192.168.25.0/24</span></div>
+              <div class="node"><b>VLAN 35 · Utilisateurs</b><span>192.168.35.0/24</span></div>
+              <div class="link">│</div>
+              <div class="node"><b>Proxmox</b><span>AD1 · AD2 · GLPI · Zabbix</span></div>
+            </div>
+          </div>
+          <div class="content">
+            <div><span class="badge badge-ok">Terminé</span></div>
+            <h3 style="font-size:1.5rem">Infrastructure réseau MMT</h3>
+            <small class="mono" style="color:var(--muted)">Projet scolaire E6 · en binôme</small>
+            <p>Une infrastructure d'entreprise fictive complète : segmentation en VLAN, filtrage au moindre privilège avec pfSense, annuaire Active Directory redondé, supervision Zabbix et gestion de parc GLPI, le tout virtualisé sur Proxmox.</p>
+            <div class="tags"><span class="tag">pfSense</span><span class="tag">VLAN</span><span class="tag">Active Directory</span><span class="tag">GLPI</span><span class="tag">Zabbix</span><span class="tag">Exchange</span><span class="tag">Proxmox</span></div>
+            <div class="btns" style="margin-top:0.8rem">
+              <a class="btn btn-primary" href="projets-e6.html">Voir le projet E6</a>
+              <a class="btn btn-ghost" href="IzriMezianeDossierE6.pdf" target="_blank" rel="noopener">📄 Dossier E6</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="eyebrow">Procédures techniques</div>
+        <h2 class="section-title">Toutes les procédures</h2>
+        <p class="section-intro">Filtrez par type ou par domaine.</p>
+        <div class="filters" data-filters="#proc-grid">
+          <button class="filter active" data-filter="all">Toutes</button>
+          <button class="filter" data-filter="installation">🔧 Installation</button>
+          <button class="filter" data-filter="utilisation">📖 Utilisation</button>
+          <button class="filter" data-filter="systemes">Systèmes</button>
+          <button class="filter" data-filter="reseau">Réseau</button>
+          <button class="filter" data-filter="securite">Sécurité</button>
+          <button class="filter" data-filter="infra">Infrastructure</button>
+        </div>
+        <div class="grid g-3" id="proc-grid">
+          <div class="card reveal" data-cat="utilisation securite">
+            <div class="card-head"><div class="icon-tile"><img src="img/pfSense.svg" alt="Procédure pfSense + règles" loading="lazy"></div><div><small>Utilisation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Procédure pfSense + règles</h3>
+            <p>Installation et configuration de pfSense, alias et règles de filtrage inter-VLAN.</p>
+            <div class="tags"><span class="tag">pfSense</span><span class="tag">VLAN</span><span class="tag">NAT</span></div>
+            <a class="more" href="Pfsense%20Configuration%20Guide.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="utilisation systemes">
+            <div class="card-head"><div class="icon-tile"><img src="img/Exchange.svg.svg" alt="Procédure Exchange" loading="lazy"></div><div><small>Utilisation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Procédure Exchange</h3>
+            <p>Configuration et gestion de Microsoft Exchange Server.</p>
+            <div class="tags"><span class="tag">Exchange</span><span class="tag">Messagerie</span></div>
+            <a class="more" href="procedure%20Exchange.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="utilisation infra">
+            <div class="card-head"><div class="icon-tile"><img src="img/glpi.svg.svg" alt="Procédure GLPI" loading="lazy"></div><div><small>Utilisation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Procédure GLPI</h3>
+            <p>Mise en place de GLPI pour la gestion de parc et des tickets.</p>
+            <div class="tags"><span class="tag">GLPI</span><span class="tag">ITSM</span></div>
+            <a class="more" href="Procedure%20glpi.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="utilisation infra">
+            <div class="card-head"><div class="icon-tile"><img src="img/zabbix.svg.svg" alt="Procédure Zabbix" loading="lazy"></div><div><small>Utilisation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Procédure Zabbix</h3>
+            <p>Supervision des serveurs et équipements, alertes et notifications.</p>
+            <div class="tags"><span class="tag">Zabbix</span><span class="tag">SNMP</span></div>
+            <a class="more" href="procedure%20zabbix.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="utilisation systemes">
+            <div class="card-head"><div class="icon-tile"><img src="img/AD1.png" alt="Procédure GPO et lecteur partagé" loading="lazy"></div><div><small>Utilisation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Procédure GPO et lecteur partagé</h3>
+            <p>Stratégies de groupe et partage de ressources réseau.</p>
+            <div class="tags"><span class="tag">Active Directory</span><span class="tag">GPO</span></div>
+            <a class="more" href="gpo-lecteur.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="utilisation reseau">
+            <div class="card-head"><div class="icon-tile"><img src="img/zyxel.svg.svg" alt="Procédure Zyxel et Netgear" loading="lazy"></div><div><small>Utilisation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Procédure Zyxel et Netgear</h3>
+            <p>Configuration des switchs manageables Zyxel et Netgear.</p>
+            <div class="tags"><span class="tag">Switch</span><span class="tag">VLAN</span></div>
+            <a class="more" href="procedure%20zyxel%20et%20netgear.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="utilisation reseau">
+            <div class="card-head"><div class="icon-tile"><img src="img/xivo.svg" alt="Procédure XiVO" loading="lazy"></div><div><small>Utilisation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Procédure XiVO</h3>
+            <p>Utilisation de la solution de téléphonie IP XiVO : lignes, utilisateurs et appels.</p>
+            <div class="tags"><span class="tag">XiVO</span><span class="tag">VoIP</span><span class="tag">SIP</span></div>
+            <a class="more" href="procedure%20xivo.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="utilisation securite">
+            <div class="card-head"><div class="icon-tile"><img src="img/Artica.jpg" alt="Procédure Artica Proxy" loading="lazy"></div><div><small>Utilisation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Procédure Artica Proxy</h3>
+            <p>Utilisation du proxy Artica : règles de filtrage web et suivi de la navigation.</p>
+            <div class="tags"><span class="tag">Artica</span><span class="tag">Proxy</span><span class="tag">Filtrage web</span></div>
+            <a class="more" href="procedure%20artica.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="installation systemes">
+            <div class="card-head"><div class="icon-tile"><img src="img/AD1.png" alt="Installation Active Directory — AD1" loading="lazy"></div><div><small>Installation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Installation Active Directory — AD1</h3>
+            <p>Installation du premier contrôleur de domaine.</p>
+            <div class="tags"><span class="tag">Windows Server</span><span class="tag">AD DS</span><span class="tag">DNS</span></div>
+            <a class="more" href="install/procedure%20AD1.1.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="installation systemes">
+            <div class="card-head"><div class="icon-tile"><img src="img/AD2.png" alt="Installation Active Directory — AD2" loading="lazy"></div><div><small>Installation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Installation Active Directory — AD2</h3>
+            <p>Installation du second contrôleur de domaine et réplication.</p>
+            <div class="tags"><span class="tag">Windows Server</span><span class="tag">AD DS</span></div>
+            <a class="more" href="install/AD2.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="installation infra">
+            <div class="card-head"><div class="icon-tile"><img src="img/proxmox.webp" alt="Création et paramétrage VM Proxmox" loading="lazy"></div><div><small>Installation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Création et paramétrage VM Proxmox</h3>
+            <p>Création des machines virtuelles de l'infrastructure sur Proxmox.</p>
+            <div class="tags"><span class="tag">Proxmox</span><span class="tag">VM</span></div>
+            <a class="more" href="install/IzriMezianeE6ProcedureCREATION%20ET%20PARAMETRAGE%20VM%20PROXMOX.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="installation securite">
+            <div class="card-head"><div class="icon-tile"><img src="img/Artica.jpg" alt="Installation Artica Proxy" loading="lazy"></div><div><small>Installation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Installation Artica Proxy</h3>
+            <p>Mise en place du proxy Artica pour filtrer la navigation.</p>
+            <div class="tags"><span class="tag">Artica</span><span class="tag">Proxy</span></div>
+            <a class="more" href="install/IzriMezianeE6ProcedureArtica.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="installation reseau">
+            <div class="card-head"><div class="icon-tile"><img src="img/xivo.svg" alt="Installation XiVO" loading="lazy"></div><div><small>Installation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Installation XiVO</h3>
+            <p>Installation du serveur de téléphonie IP XiVO.</p>
+            <div class="tags"><span class="tag">XiVO</span><span class="tag">VoIP</span><span class="tag">Linux</span></div>
+            <a class="more" href="install/IzriMezianeE6ProcedureXivo.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="installation systemes">
+            <div class="card-head"><div class="icon-tile"><img src="img/Exchange.svg.svg" alt="Installation Exchange" loading="lazy"></div><div><small>Installation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Installation Exchange</h3>
+            <p>Installation de Microsoft Exchange Server.</p>
+            <div class="tags"><span class="tag">Exchange</span><span class="tag">Windows Server</span></div>
+            <a class="more" href="install/IzriMezianeE6ProcedureExchange.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="installation infra">
+            <div class="card-head"><div class="icon-tile"><img src="img/glpi.svg.svg" alt="Installation GLPI" loading="lazy"></div><div><small>Installation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Installation GLPI</h3>
+            <p>Installation de GLPI sur une VM Proxmox.</p>
+            <div class="tags"><span class="tag">GLPI</span><span class="tag">Linux</span></div>
+            <a class="more" href="install/IzriMezianeE6Procedureglpi.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+          <div class="card reveal" data-cat="installation infra">
+            <div class="card-head"><div class="icon-tile"><img src="img/zabbix.svg.svg" alt="Installation Zabbix" loading="lazy"></div><div><small>Installation</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Installation Zabbix</h3>
+            <p>Installation du serveur Zabbix et des agents.</p>
+            <div class="tags"><span class="tag">Zabbix</span><span class="tag">Linux</span></div>
+            <a class="more" href="install/IzriMezianeE6Procedurezabbix.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+          </div>
+        </div>
+
+        <div class="stats" style="margin-top:3rem">
+          <div class="stat reveal"><strong>16</strong><span>Procédures techniques</span></div>
+          <div class="stat reveal"><strong>8</strong><span>Procédures d'installation</span></div>
+          <div class="stat reveal"><strong>8</strong><span>Procédures d'utilisation</span></div>
+          <div class="stat reveal"><strong>17</strong><span>Technologies manipulées</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Intéressé par mes procédures ?</h2>
+          <p>Contactez-moi pour en discuter, ou découvrez la veille technologique que je mène en parallèle.</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="contact.html">Me contacter</a>
+            <a class="btn btn-ghost" href="veilles.html">Voir mes veilles</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">IM</span>
+        <span class="brand-text"><strong>Izri Meziane</strong><span>BTS SIO SISR · IFC Marseille</span></span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="tcs.html">TCS</a></li>
+        <li><a href="bts-sio.html">BTS SIO</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="veilles.html">Veilles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <small>© 2026 Izri Meziane · Fait à Marseille</small>
+    </div>
+  </footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>
