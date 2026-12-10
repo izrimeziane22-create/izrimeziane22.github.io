@@ -27,7 +27,7 @@
         <li><a href="a-propos.html">À propos <span class="caret">▾</span></a><ul class="submenu"><li><a href="a-propos.html"><strong>À propos de moi</strong><span>Présentation et parcours scolaire</span></a></li><li><a href="stages.html"><strong>Mes stages</strong><span>Mon expérience en entreprise</span></a></li></ul></li>
         <li><a href="tcs.html">TCS</a></li>
         <li><a href="bts-sio.html">BTS SIO</a></li>
-        <li><a href="projets.html" class="active">Projets <span class="caret">▾</span></a><ul class="submenu"><li><a href="projets.html"><strong>Toutes les procédures</strong><span>Installation et utilisation</span></a></li><li><a href="projets-e5.html"><strong>Projets professionnels E5</strong><span>Réalisations en entreprise</span></a></li><li><a href="projets-e6.html" class="active"><strong>Projets scolaires E6</strong><span>Infrastructure MMT</span></a></li></ul></li>
+        <li><a href="projets.html" class="active">Projets <span class="caret">▾</span></a><ul class="submenu"><li><a href="infrastructure.html"><strong>Schéma de l'infrastructure</strong><span>Infra MMT interactive</span></a></li><li><a href="infrastructure-3d.html"><strong>Infrastructure en 3D</strong><span>Vue 3D interactive</span></a></li><li><a href="projets.html"><strong>Toutes les procédures</strong><span>Installation et utilisation</span></a></li><li><a href="projets-e5.html"><strong>Projets professionnels E5</strong><span>Réalisations en entreprise</span></a></li><li><a href="projets-e6.html" class="active"><strong>Projets scolaires E6</strong><span>Infrastructure MMT</span></a></li></ul></li>
         <li><a href="veilles.html">Veilles</a></li>
         <li><a href="contact.html" class="cta-link">Me contacter</a></li>
       </ul>
@@ -52,7 +52,7 @@
             <p><strong>Contexte :</strong> projet scolaire BTS SIO mené dans l'infrastructure fictive MMT créée avec mon binôme.</p>
             <p><strong>Actions réalisées :</strong></p>
             <ul>
-              <li>Création des VLAN Management 192.168.25.0/24 et Utilisateurs 192.168.35.0/24</li>
+              <li>Création des VLAN 27 Serveurs 192.168.27.0/24 et VLAN 37 Clients 192.168.37.0/24</li>
               <li>Alias pfSense et règles de filtrage inter-VLAN selon le principe du moindre privilège</li>
               <li>Flux Active Directory autorisés uniquement entre AD1 et AD2</li>
               <li>Blocage de l'accès administrateur depuis le VLAN utilisateurs</li>
@@ -68,11 +68,11 @@
             <p><strong>Contexte :</strong> même environnement MMT, avec une supervision et une gestion de parc pensées pour une exploitation réaliste.</p>
             <p><strong>Actions réalisées :</strong></p>
             <ul>
-              <li>Déploiement de Zabbix sur une VM Proxmox (192.168.25.4)</li>
+              <li>Déploiement de Zabbix sur une VM Proxmox (192.168.27.4)</li>
               <li>Supervision d'AD1, AD2, pfSense et du switch via agent Zabbix et SNMP</li>
               <li>Alertes : disque &gt; 85 %, CPU élevé, perte de ping &gt; 2 minutes</li>
               <li>Notifications mail via Exchange</li>
-              <li>GLPI sur VM Proxmox (192.168.25.3) avec profils Admin, Technicien et Utilisateur</li>
+              <li>GLPI sur VM Proxmox (192.168.27.3) avec profils Admin, Technicien et Utilisateur</li>
               <li>Inventaire du parc et cycle de ticket validé de bout en bout</li>
             </ul>
             <p><strong>Outils :</strong></p>
