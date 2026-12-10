@@ -9,12 +9,13 @@
   html, body { height: 100%; background: #05070D; color: #E5E9F2; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; overflow: hidden; }
   #scene { position: fixed; inset: 0; display: block; }
   #labels { position: fixed; inset: 0; pointer-events: none; }
-  .lbl { position: absolute; transform: translate(-50%, -100%); padding: 3px 8px 4px; border-radius: 6px; background: rgba(5, 8, 16, .78);
+  .lbl { position: absolute; left: 0; top: 0; will-change: transform; backface-visibility: hidden; padding: 3px 8px 4px; border-radius: 6px; background: rgba(5, 8, 16, .94);
          border: 1px solid rgba(148, 163, 184, .28); white-space: nowrap; text-align: center; pointer-events: auto; cursor: pointer; transition: border-color .2s; }
   .lbl b { display: block; font-size: 12px; font-weight: 600; }
   .lbl span { display: block; font-size: 10.5px; color: #94A3B8; font-variant-numeric: tabular-nums; }
   .lbl.sel { border-color: #38BDF8; }
   .lbl.on { border-color: #FDE68A; }
+  .lbl.sel, .lbl.on { z-index: 2000 !important; }
   .lbl.hidden { display: none; }
   header { position: fixed; top: 0; left: 0; right: 0; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
            background: linear-gradient(#05070D, rgba(5, 7, 13, 0)); pointer-events: none; }
@@ -548,10 +549,17 @@
     }
     controls.update();
     composer ? composer.render() : renderer.render(scene, camera);
+    // Étiquettes : positions arrondies au pixel, écrites seulement si elles changent,
+    // et ordre d'affichage stable (la plus proche devant) pour éviter le scintillement.
     for (const id in nodes) {
       const n = nodes[id]; v.copy(n.top).project(camera);
-      const hide = v.z > 1 || n.hiddenView; n.lbl.classList.toggle('hidden', hide);
-      if (!hide) { n.lbl.style.left = ((v.x + 1) / 2 * innerWidth) + 'px'; n.lbl.style.top = ((1 - v.y) / 2 * innerHeight) + 'px'; }
+      const hide = v.z > 1 || !!n.hiddenView;
+      if (hide !== n._h) { n.lbl.classList.toggle('hidden', hide); n._h = hide; }
+      if (hide) continue;
+      const x = Math.round((v.x + 1) / 2 * innerWidth), y = Math.round((1 - v.y) / 2 * innerHeight);
+      if (x !== n._x || y !== n._y) { n.lbl.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -100%)`; n._x = x; n._y = y; }
+      const z = 1000 - Math.round(camera.position.distanceTo(n.top) * 4);
+      if (n._z === undefined || Math.abs(z - n._z) > 6) { n.lbl.style.zIndex = z; n._z = z; }
     }
     requestAnimationFrame(tick);
   }
