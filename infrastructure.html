@@ -39,7 +39,7 @@
       <div class="container">
         <div class="crumb"><a href="index.html">Portfolio</a> • Izri Meziane • <b>Infrastructure</b></div>
         <h1>Mon infrastructure MMT</h1>
-        <p>Le schéma de l'infrastructure de lab que j'administre : pare-feu pfSense, switch Cisco, VLAN 27, serveurs virtualisés sur Proxmox et DMZ. Cliquez sur un élément pour voir son rôle, ou lancez un scénario pour suivre un paquet.</p>
+        <p>Le schéma de l'infrastructure de lab que j'administre : pare-feu pfSense, switch Cisco, VLAN 27 pour les serveurs, VLAN 37 pour les postes clients, et DMZ. Cliquez sur un élément pour voir son rôle, ou lancez un scénario pour suivre un paquet.</p>
       </div>
     </section>
 
@@ -60,6 +60,7 @@
               </defs>
               <g id="zones"></g>
               <g id="links"></g>
+              <text class="port" x="588" y="88">igc2 · 192.168.47.254</text>
               <g id="nodes"></g>
               <circle id="packet" r="9" cx="-50" cy="-50"/>
             </svg>
@@ -74,9 +75,10 @@
           </aside>
         </div>
 
-        <div class="grid g-3" style="margin-top:1.5rem">
+        <div class="grid g-4" style="margin-top:1.5rem">
           <div class="card reveal"><span class="label">WAN</span><h3>192.168.100.127/24</h3><p>Interface externe de pfSense, vers Internet.</p></div>
-          <div class="card reveal"><span class="label">VLAN 27 · Serveurs et clients</span><h3>192.168.27.0/24</h3><p>Serveurs sur Proxmox, borne Wi-Fi Unifi et postes clients en DHCP.</p></div>
+          <div class="card reveal"><span class="label">VLAN 27 · Serveurs</span><h3>192.168.27.0/24</h3><p>Serveurs sur Proxmox et borne Wi-Fi Unifi.</p></div>
+          <div class="card reveal"><span class="label">VLAN 37 · Clients</span><h3>192.168.37.0/24</h3><p>Postes utilisateurs en DHCP, isolés des serveurs.</p></div>
           <div class="card reveal"><span class="label">DMZ</span><h3>192.168.47.0/24</h3><p>Serveurs web exposés, isolés du réseau interne, derrière le répartiteur SKUDONET.</p></div>
         </div>
       </div>
@@ -91,6 +93,7 @@
       .zone text { fill: #94A3B8; font: 600 14px 'JetBrains Mono', monospace; letter-spacing: 1px; }
       .link { stroke: rgba(148,163,184,.45); stroke-width: 2; fill: none; }
       .link.on { stroke: #38BDF8; stroke-width: 4; filter: drop-shadow(0 0 6px rgba(56,189,248,.8)); }
+      .port { fill: #38BDF8; font: 500 12.5px 'JetBrains Mono', monospace; }
       .node { cursor: pointer; }
       .node rect { fill: #121A2D; stroke: rgba(148,163,184,.4); stroke-width: 1.5; transition: stroke .2s, fill .2s; }
       .node:hover rect, .node.sel rect { stroke: #38BDF8; fill: #17213A; }
@@ -117,15 +120,16 @@
       const P = (f) => encodeURI(f);
       // Zones
       const zones = [
-        { x: 750, y: 30, w: 330, h: 400, label: 'DMZ · 192.168.47.0/24' },
-        { x: 20, y: 450, w: 1060, h: 295, label: 'VLAN 27 · 192.168.27.0/24' },
+        { x: 750, y: 30, w: 330, h: 400, label: 'DMZ · 192.168.47.0/24 · IP fixes' },
+        { x: 20, y: 450, w: 1060, h: 295, label: 'VLAN 27 · Serveurs · 192.168.27.0/24' },
+        { x: 20, y: 280, w: 300, h: 150, label: 'VLAN 37 · Clients' },
       ];
       // Éléments : id, x, y (centre), w, titre, ip, logo, rôle, liens [texte, url]
       const N = {
         wan:   { x: 130, y: 95,  w: 190, t: 'Internet / WAN', ip: '192.168.100.127/24', logo: null, role: "Accès extérieur. Toute la sortie Internet passe par l'interface WAN de pfSense." },
-        pf:    { x: 470, y: 95,  w: 210, t: 'pfSense', ip: 'LAN 10.4.2.1/29', logo: 'img/pfSense.svg', role: "Pare-feu et routeur de l'infrastructure : filtrage entre les réseaux, NAT vers le WAN, passerelle du VLAN 27 et de la DMZ.", links: [['Procédure pfSense', P('Pfsense Configuration Guide.pdf')]] },
-        admin: { x: 130, y: 320, w: 190, t: 'PC admin', ip: '10.4.2.3/29', logo: null, role: "Poste d'administration sur le réseau LAN de pfSense : accès aux interfaces de gestion." },
-        sw:    { x: 470, y: 320, w: 230, t: 'Switch Cisco Catalyst 1200', ip: '10.4.2.2/29', logo: null, role: 'Switch manageable : porte le VLAN 27 et le lien trunk vers pfSense.' },
+        pf:    { x: 470, y: 95,  w: 210, t: 'pfSense', ip: 'LAN 10.4.2.1/29', logo: 'img/pfSense.svg', role: "Pare-feu et routeur de l'infrastructure : filtrage entre les réseaux, NAT vers le WAN, passerelle des VLAN 27 et 37 et de la DMZ (port igc2 en 192.168.47.254).", links: [['Procédure pfSense', P('Pfsense Configuration Guide.pdf')]] },
+        admin: { x: 130, y: 205, w: 190, t: 'PC admin', ip: '10.4.2.3/29', logo: null, role: "Poste d'administration sur le réseau LAN de pfSense : accès aux interfaces de gestion." },
+        sw:    { x: 470, y: 320, w: 230, t: 'Switch Cisco Catalyst 1200', ip: '10.4.2.2/29', logo: null, role: 'Switch manageable Cisco Catalyst 1200-16P-2G (16 ports Gigabit PoE et 2 ports SFP) : porte les VLAN 27 (serveurs) et 37 (clients), et le lien trunk vers pfSense.' },
         hv:    { x: 915, y: 110, w: 200, t: 'Hyper-V', ip: '192.168.47.1', logo: null, role: 'Hôte Windows Hyper-V de la DMZ : héberge les serveurs web et le répartiteur de charge.' },
         web1:  { x: 840, y: 235, w: 140, t: 'Web1', ip: '192.168.47.2', logo: null, role: 'Serveur web 1, derrière le répartiteur SKUDONET.' },
         web2:  { x: 990, y: 235, w: 140, t: 'Web2', ip: '192.168.47.3', logo: null, role: 'Serveur web 2, derrière le répartiteur SKUDONET.' },
@@ -139,16 +143,15 @@
         unifi: { x: 840, y: 665, w: 146, vm: true, t: 'Contrôleur Unifi', ip: '192.168.27.6', logo: null, role: 'Contrôleur Unifi : configure et supervise la borne Wi-Fi du VLAN 27.' },
         art:   { x: 990, y: 665, w: 146, vm: true, t: 'Artica', ip: '192.168.27.7', logo: 'img/Artica.jpg', role: 'Proxy et filtrage de la navigation web.', links: [['Installation Artica', P('install/IzriMezianeE6ProcedureArtica.pdf')]] },
         wifi:  { x: 790, y: 510, w: 190, t: 'Borne Wi-Fi Unifi', ip: '192.168.27.106', logo: null, role: 'Point d\'accès Wi-Fi Unifi du VLAN 27, géré par le contrôleur Unifi.' },
-        cli:   { x: 1000, y: 560, w: 140, t: 'PC clients', ip: 'DHCP · VLAN 27', logo: null, role: 'Postes utilisateurs, adressés automatiquement en DHCP.' },
+        cli:   { x: 170, y: 370, w: 200, t: 'PC clients', ip: '192.168.37.0/24 · DHCP', logo: null, role: 'Postes utilisateurs du VLAN 37, séparés des serveurs du VLAN 27. Ils reçoivent leur adresse en DHCP.' },
       };
-      const L = [['wan','pf'],['pf','sw'],['pf','hv'],['hv','web1'],['hv','web2'],['hv','skd'],['sw','admin'],['sw','pmx'],['sw','wifi'],['wifi','cli'],
+      const L = [['wan','pf'],['pf','sw'],['pf','hv'],['hv','web1'],['hv','web2'],['hv','skd'],['sw','admin'],['sw','pmx'],['sw','wifi'],['sw','cli'],
                  ['pmx','ad1'],['pmx','ad2'],['pmx','glpi'],['pmx','zbx'],['pmx','xivo'],['pmx','unifi'],['pmx','art']];
       const S = {
-        client: { title: 'Un PC client va sur Internet', path: ['cli','wifi','sw','pf','wan'], steps: [
-          'Le PC reçoit son adresse en DHCP dans le VLAN 27.',
-          'La borne Unifi transmet la trame au switch.',
-          'Le switch envoie la trame, étiquetée VLAN 27, à pfSense.',
-          'pfSense applique les règles du VLAN 27 et fait le NAT.',
+        client: { title: 'Un PC client va sur Internet', path: ['cli','sw','pf','wan'], steps: [
+          'Le PC reçoit son adresse en DHCP dans le VLAN 37.',
+          'Le switch envoie la trame, étiquetée VLAN 37, à pfSense.',
+          'pfSense applique les règles du VLAN 37 et fait le NAT.',
           'La requête sort par le WAN 192.168.100.127.'] },
         web: { title: 'Un visiteur consulte le site web', path: ['wan','pf','hv','skd','hv','web1'], steps: [
           'La requête arrive sur le WAN de pfSense.',
