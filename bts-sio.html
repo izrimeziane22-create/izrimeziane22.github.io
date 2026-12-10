@@ -48,7 +48,7 @@
         <div class="stats">
           <div class="stat reveal"><strong>2 ans</strong><span>Durée</span></div>
           <div class="stat reveal"><strong>Bac+2</strong><span>Niveau 5</span></div>
-          <div class="stat reveal"><strong>2</strong><span>Options : SISR et SLAM</span></div>
+          <div class="stat reveal"><strong>SISR</strong><span>Mon option</span></div>
           <div class="stat reveal"><strong>Alternance</strong><span>Chez Orange</span></div>
         </div>
       </div>
@@ -58,7 +58,7 @@
       <div class="container">
         <div class="filters" data-tabs=".bts-panel" role="tablist">
           <button class="filter active" data-tab="vue">Vue d'ensemble</button>
-          <button class="filter" data-tab="spec">Spécialisations</button>
+          <button class="filter" data-tab="spec">Option SISR</button>
           <button class="filter" data-tab="prog">Programme</button>
           <button class="filter" data-tab="deb">Débouchés</button>
         </div>
@@ -75,21 +75,14 @@
         </div>
 
         <div class="tab-panel bts-panel" id="spec">
-          <h2 class="section-title">Deux options</h2>
-          <p class="section-intro">Après un tronc commun, chaque étudiant se spécialise.</p>
-          <div class="grid g-2">
-            <div class="card" style="border-color:rgba(56,189,248,0.45)">
-              <span class="badge badge-ok" style="width:fit-content">Mon option</span>
-              <h3>SISR — Solutions d'Infrastructure, Systèmes et Réseaux</h3>
-              <p>Conception, installation, administration et sécurisation des infrastructures : serveurs, réseaux, virtualisation, supervision.</p>
-              <div class="tags"><span class="tag">Réseaux</span><span class="tag">Systèmes</span><span class="tag">Sécurité</span><span class="tag">Virtualisation</span></div>
-            </div>
-            <div class="card">
-              <h3>SLAM — Solutions Logicielles et Applications Métiers</h3>
-              <p>Conception et développement d'applications : web, mobile, bases de données et maintenance logicielle.</p>
-              <div class="tags"><span class="tag">Développement</span><span class="tag">Bases de données</span><span class="tag">Web</span></div>
-            </div>
+          <h2 class="section-title">Mon option : SISR</h2>
+          <p class="section-intro">Solutions d'Infrastructure, Systèmes et Réseaux : l'option tournée vers l'infrastructure et la sécurité.</p>
+          <div class="grid g-3">
+            <div class="card"><span class="label">Réseaux</span><h3>Concevoir et segmenter</h3><p>VLAN, switchs manageables, routage et pare-feu pfSense.</p></div>
+            <div class="card"><span class="label">Systèmes</span><h3>Administrer les serveurs</h3><p>Active Directory, GPO, Windows Server et Linux.</p></div>
+            <div class="card"><span class="label">Exploitation</span><h3>Virtualiser et superviser</h3><p>Proxmox, Zabbix et GLPI.</p></div>
           </div>
+          <div class="card" style="margin-top:1.2rem"><div class="tags"><span class="tag">Réseaux</span><span class="tag">Systèmes</span><span class="tag">Sécurité</span><span class="tag">Virtualisation</span><span class="tag">Supervision</span></div></div>
         </div>
 
         <div class="tab-panel bts-panel" id="prog">
