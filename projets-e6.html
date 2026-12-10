@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets scolaires E6 — Izri Meziane | BTS SIO SISR</title>
+  <meta name="description" content="Portfolio d'Izri Meziane, étudiant en BTS SIO option SISR à l'IFC Marseille : procédures, projets E5/E6, stages et veille technologique.">
+  <meta property="og:title" content="Portfolio — Izri Meziane, BTS SIO SISR">
+  <meta property="og:description" content="Portfolio d'Izri Meziane, étudiant en BTS SIO option SISR à l'IFC Marseille : procédures, projets E5/E6, stages et veille technologique.">
+  <meta property="og:image" content="profile.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2338BDF8'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%2306101F'>IM</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">IM</span>
+        <span class="brand-text"><strong>Izri Meziane</strong><span>BTS SIO SISR · Portfolio</span></span>
+      </a>
+      <button class="burger" aria-expanded="false" aria-label="Ouvrir le menu">☰ Menu</button>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À propos <span class="caret">▾</span></a><ul class="submenu"><li><a href="a-propos.html"><strong>À propos de moi</strong><span>Présentation et parcours scolaire</span></a></li><li><a href="stages.html"><strong>Mes stages</strong><span>Mon expérience en entreprise</span></a></li></ul></li>
+        <li><a href="tcs.html">TCS</a></li>
+        <li><a href="bts-sio.html">BTS SIO</a></li>
+        <li><a href="projets.html" class="active">Projets <span class="caret">▾</span></a><ul class="submenu"><li><a href="projets.html"><strong>Toutes les procédures</strong><span>Installation et utilisation</span></a></li><li><a href="projets-e5.html"><strong>Projets professionnels E5</strong><span>Réalisations en entreprise</span></a></li><li><a href="projets-e6.html" class="active"><strong>Projets scolaires E6</strong><span>Infrastructure MMT</span></a></li></ul></li>
+        <li><a href="veilles.html">Veilles</a></li>
+        <li><a href="contact.html" class="cta-link">Me contacter</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header grid-bg">
+      <div class="container">
+        <div class="crumb"><a href="index.html">Portfolio</a> • Izri Meziane • <b>Projets E6</b></div>
+        <h1>Projets scolaires E6</h1>
+        <p>Deux projets réalisés dans l'infrastructure fictive MMT, montée avec mon binôme.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid g-2">
+          <div class="card reveal">
+            <div class="card-head"><div class="icon-tile"><img src="img/pfSense.svg" alt="pfSense" loading="lazy"></div><div><small>Projet 01</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Sécurisation réseau avec pfSense</h3>
+            <p><strong>Contexte :</strong> projet scolaire BTS SIO mené dans l'infrastructure fictive MMT créée avec mon binôme.</p>
+            <p><strong>Actions réalisées :</strong></p>
+            <ul>
+              <li>Création des VLAN Management 192.168.25.0/24 et Utilisateurs 192.168.35.0/24</li>
+              <li>Alias pfSense et règles de filtrage inter-VLAN selon le principe du moindre privilège</li>
+              <li>Flux Active Directory autorisés uniquement entre AD1 et AD2</li>
+              <li>Blocage de l'accès administrateur depuis le VLAN utilisateurs</li>
+              <li>NAT sortant automatique, validé par des tests et la lecture des journaux du pare-feu</li>
+            </ul>
+            <p><strong>Outils :</strong></p>
+            <div class="tags"><span class="tag">pfSense</span><span class="tag">Proxmox</span><span class="tag">NETGEAR GS308E</span><span class="tag">Active Directory</span></div>
+            <p><strong>Compétences :</strong> sécuriser un réseau et maîtriser les flux ; administrer une infrastructure virtualisée ; appliquer une politique de filtrage adaptée aux besoins métiers.</p>
+          </div>
+          <div class="card reveal">
+            <div class="card-head"><div class="icon-tile"><img src="img/zabbix.svg.svg" alt="Zabbix" loading="lazy"></div><div><small>Projet 02</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>Supervision et gestion de parc : Zabbix &amp; GLPI</h3>
+            <p><strong>Contexte :</strong> même environnement MMT, avec une supervision et une gestion de parc pensées pour une exploitation réaliste.</p>
+            <p><strong>Actions réalisées :</strong></p>
+            <ul>
+              <li>Déploiement de Zabbix sur une VM Proxmox (192.168.25.4)</li>
+              <li>Supervision d'AD1, AD2, pfSense et du switch via agent Zabbix et SNMP</li>
+              <li>Alertes : disque &gt; 85 %, CPU élevé, perte de ping &gt; 2 minutes</li>
+              <li>Notifications mail via Exchange</li>
+              <li>GLPI sur VM Proxmox (192.168.25.3) avec profils Admin, Technicien et Utilisateur</li>
+              <li>Inventaire du parc et cycle de ticket validé de bout en bout</li>
+            </ul>
+            <p><strong>Outils :</strong></p>
+            <div class="tags"><span class="tag">Zabbix 7.0.27</span><span class="tag">GLPI</span><span class="tag">Proxmox</span><span class="tag">Exchange</span></div>
+            <p><strong>Compétences :</strong> superviser les services et anticiper les incidents ; gérer le patrimoine et l'inventaire ; assurer un suivi opérationnel avec la gestion des tickets.</p>
+          </div>
+        </div>
+        <div class="download reveal" style="margin-top:1.5rem">
+          <div><strong>📄 Dossier E6 complet</strong><span>🛠️ Dossier en cours de finalisation</span></div>
+          <a class="btn btn-primary" href="IzriMezianeDossierE6.pdf" target="_blank" rel="noopener">Consulter le dossier E6</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Les procédures derrière ces projets</h2>
+          <p>Chaque brique de l'infrastructure est documentée par une procédure.</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="projets.html">Toutes les procédures</a>
+            <a class="btn btn-ghost" href="projets-e5.html">Projets professionnels E5</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">IM</span>
+        <span class="brand-text"><strong>Izri Meziane</strong><span>BTS SIO SISR · IFC Marseille</span></span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="tcs.html">TCS</a></li>
+        <li><a href="bts-sio.html">BTS SIO</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="veilles.html">Veilles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <small>© 2026 Izri Meziane · Fait à Marseille</small>
+    </div>
+  </footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>
