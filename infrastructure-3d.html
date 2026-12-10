@@ -17,6 +17,9 @@
   .lbl.on { border-color: #FDE68A; }
   .lbl.sel, .lbl.on { z-index: 2000 !important; }
   .lbl.hidden { display: none; }
+  .lbl.mini { padding: 2px 6px 3px; }
+  .lbl.mini b { font-size: 11px; }
+  .lbl.mini i { font-style: normal; font-weight: 500; color: #94A3B8; margin-left: 3px; font-variant-numeric: tabular-nums; }
   header { position: fixed; top: 0; left: 0; right: 0; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
            background: linear-gradient(#05070D, rgba(5, 7, 13, 0)); pointer-events: none; }
   header h1 { font-size: 20px; letter-spacing: -.3px; }
@@ -294,7 +297,7 @@
     for (let i = 0; i < 4; i++) box(0.9, 0.05, 0.04, M.dark, 0, 1.3 - i * 0.2, 0.86, g);
     const l = box(0.08, 0.08, 0.04, glowMat(0x34D399, 2.2), 0.45, 0.25, 0.87, g); blinkers.push(l);
     const lab = new THREE.Mesh(new THREE.PlaneGeometry(1.25, 0.3), new THREE.MeshBasicMaterial({ map: textTexture(label, '#' + color.toString(16).padStart(6, '0'), 64, 800, 512, 96, 'center'), transparent: true }));
-    lab.rotation.x = -Math.PI / 2; lab.position.set(0, 2.23, 0.1); g.add(lab);
+    lab.rotation.x = -Math.PI / 2; lab.position.set(0, 2.27, 0.1); g.add(lab);
     makeNode(id, g, info);
   }
   const vms = [
@@ -398,11 +401,17 @@
   floorTag('NIC1 · VLAN 27', '#FB923C', -11.6, 4.0, 3.4);
   floorTag('NIC2 · DMZ igc2', '#22D3EE', -6.9, 4.0, 3.4);
   floorTag('PoE', '#FB923C', 22.2, -1.1, 1.4);
+  // Textes posés sur les machines : priorité de profondeur pour éviter le scintillement (z-fighting)
+  scene.traverse(o => { if (o.isMesh && o.material && o.material.map && o.material.map.isCanvasTexture) {
+    Object.assign(o.material, { polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }); } });
   // ---------- Étiquettes ----------
   const labelsEl = document.getElementById('labels');
+  // VM serrées les unes contre les autres : étiquette compacte (nom + fin d'IP) pour qu'elles ne se chevauchent pas
+  const SHORT = { ad1: 'AD-1', ad2: 'AD-2', glpi: 'GLPI', zbx: 'Zabbix', xivo: 'XiVO', unifi: 'Unifi', art: 'Artica', web1: 'Web1', web2: 'Web2', skd: 'SKUDONET' };
   for (const id in nodes) {
     const n = nodes[id], d = document.createElement('div');
-    d.className = 'lbl'; d.innerHTML = `<b>${n.t}</b><span>${n.ip}</span>`;
+    if (SHORT[id]) { d.className = 'lbl mini'; d.title = n.t + ' · ' + n.ip; d.innerHTML = `<b>${SHORT[id]}<i>.${n.ip.split('.').pop()}</i></b>`; }
+    else { d.className = 'lbl'; d.innerHTML = `<b>${n.t}</b><span>${n.ip}</span>`; }
     d.addEventListener('click', () => { setDemo(false); select(id, true); }); labelsEl.appendChild(d); n.lbl = d;
   }
 
