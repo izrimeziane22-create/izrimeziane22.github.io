@@ -27,7 +27,7 @@
         <li><a href="a-propos.html">À propos <span class="caret">▾</span></a><ul class="submenu"><li><a href="a-propos.html"><strong>À propos de moi</strong><span>Présentation et parcours scolaire</span></a></li><li><a href="stages.html"><strong>Mes stages</strong><span>Mon expérience en entreprise</span></a></li></ul></li>
         <li><a href="tcs.html">TCS</a></li>
         <li><a href="bts-sio.html">BTS SIO</a></li>
-        <li><a href="projets.html" class="active">Projets <span class="caret">▾</span></a><ul class="submenu"><li><a href="infrastructure.html" class="active"><strong>Schéma de l'infrastructure</strong><span>Infra MMT interactive</span></a></li><li><a href="projets.html"><strong>Toutes les procédures</strong><span>Installation et utilisation</span></a></li><li><a href="projets-e5.html"><strong>Projets professionnels E5</strong><span>Réalisations en entreprise</span></a></li><li><a href="projets-e6.html"><strong>Projets scolaires E6</strong><span>Infrastructure MMT</span></a></li></ul></li>
+        <li><a href="projets.html" class="active">Projets <span class="caret">▾</span></a><ul class="submenu"><li><a href="infrastructure.html" class="active"><strong>Schéma de l'infrastructure</strong><span>Infra MMT interactive</span></a></li><li><a href="infrastructure-3d.html"><strong>Infrastructure en 3D</strong><span>Vue 3D interactive</span></a></li><li><a href="projets.html"><strong>Toutes les procédures</strong><span>Installation et utilisation</span></a></li><li><a href="projets-e5.html"><strong>Projets professionnels E5</strong><span>Réalisations en entreprise</span></a></li><li><a href="projets-e6.html"><strong>Projets scolaires E6</strong><span>Infrastructure MMT</span></a></li></ul></li>
         <li><a href="veilles.html">Veilles</a></li>
         <li><a href="contact.html" class="cta-link">Me contacter</a></li>
       </ul>
@@ -40,6 +40,7 @@
         <div class="crumb"><a href="index.html">Portfolio</a> • Izri Meziane • <b>Infrastructure</b></div>
         <h1>Mon infrastructure MMT</h1>
         <p>Le schéma de l'infrastructure de lab que j'administre : pare-feu pfSense, switch Cisco, VLAN 27 pour les serveurs, VLAN 37 pour les postes clients, et DMZ. Cliquez sur un élément pour voir son rôle, ou lancez un scénario pour suivre un paquet.</p>
+        <div class="btns" style="margin-top:1.2rem"><a class="btn btn-primary" href="infrastructure-3d.html">Voir l'infrastructure en 3D →</a></div>
       </div>
     </section>
 
@@ -68,7 +69,7 @@
           <aside class="card infra-panel" id="panel" aria-live="polite">
             <span class="label">Élément sélectionné</span>
             <h3 id="p-title">Cliquez sur un élément</h3>
-            <p id="p-ip" class="mono"></p>
+            <p id="p-ip" style="font-weight:600"></p>
             <p id="p-role">Chaque boîte du schéma est cliquable : pare-feu, switch, serveurs, DMZ, borne Wi-Fi.</p>
             <div id="p-steps"></div>
             <div id="p-links" class="tags"></div>
@@ -90,10 +91,10 @@
       .infra-map:hover { transform: none; }
       #infra { width: 100%; height: auto; display: block; }
       .zone rect { fill: url(#gz1); stroke: rgba(148,163,184,.35); stroke-dasharray: 6 6; }
-      .zone text { fill: #94A3B8; font: 600 14px 'JetBrains Mono', monospace; letter-spacing: 1px; }
+      .zone text { fill: #94A3B8; font: 600 14px 'Inter', sans-serif; letter-spacing: .5px; }
       .link { stroke: rgba(148,163,184,.45); stroke-width: 2; fill: none; }
       .link.on { stroke: #38BDF8; stroke-width: 4; filter: drop-shadow(0 0 6px rgba(56,189,248,.8)); }
-      .port { fill: #38BDF8; font: 500 12.5px 'JetBrains Mono', monospace; }
+      .port { fill: #38BDF8; font: 600 12.5px 'Inter', sans-serif; }
       .node { cursor: pointer; }
       .node rect { fill: #121A2D; stroke: rgba(148,163,184,.4); stroke-width: 1.5; transition: stroke .2s, fill .2s; }
       .node:hover rect, .node.sel rect { stroke: #38BDF8; fill: #17213A; }
@@ -102,7 +103,7 @@
       .node.vm text.t { font-size: 13px; }
       .node text.t { fill: #E5E9F2; font: 600 15.5px 'Space Grotesk', 'Inter', sans-serif; }
       .node.vm text.ip { font-size: 11.5px; }
-      .node text.ip { fill: #94A3B8; font: 400 12.5px 'JetBrains Mono', monospace; }
+      .node text.ip { fill: #94A3B8; font: 500 12.5px 'Inter', sans-serif; }
       .node image { pointer-events: none; }
       .node:focus { outline: none; }
       .node:focus-visible rect { stroke: #FBBF24; }
@@ -129,7 +130,7 @@
         wan:   { x: 130, y: 95,  w: 190, t: 'Internet / WAN', ip: '192.168.100.127/24', logo: null, role: "Accès extérieur. Toute la sortie Internet passe par l'interface WAN de pfSense." },
         pf:    { x: 470, y: 95,  w: 210, t: 'pfSense', ip: 'LAN 10.4.2.1/29', logo: 'img/pfSense.svg', role: "Pare-feu et routeur de l'infrastructure : filtrage entre les réseaux, NAT vers le WAN, passerelle des VLAN 27 et 37 et de la DMZ (port igc2 en 192.168.47.254).", links: [['Procédure pfSense', P('Pfsense Configuration Guide.pdf')]] },
         admin: { x: 130, y: 205, w: 190, t: 'PC admin', ip: '10.4.2.3/29', logo: null, role: "Poste d'administration sur le réseau LAN de pfSense : accès aux interfaces de gestion." },
-        sw:    { x: 470, y: 320, w: 230, t: 'Switch Cisco Catalyst 1200', ip: '10.4.2.2/29', logo: null, role: 'Switch manageable Cisco Catalyst 1200-16P-2G (16 ports Gigabit PoE et 2 ports SFP) : porte les VLAN 27 (serveurs) et 37 (clients), et le lien trunk vers pfSense.' },
+        sw:    { x: 470, y: 320, w: 230, t: 'Switch Cisco Catalyst 1200', ip: '10.4.2.2/29', logo: null, role: 'Cisco Catalyst 1200-16P-2G (16 ports Gigabit PoE, 2 SFP). Ports 1, 3, 5 : VLAN 27. Ports 2, 4, 6 : VLAN 37. Port 8 : trunk vers pfSense igc1. Autres ports : VLAN natif (LAN admin).' },
         hv:    { x: 915, y: 110, w: 200, t: 'Hyper-V', ip: '192.168.47.1', logo: null, role: 'Hôte Windows Hyper-V de la DMZ : héberge les serveurs web et le répartiteur de charge.' },
         web1:  { x: 840, y: 235, w: 140, t: 'Web1', ip: '192.168.47.2', logo: null, role: 'Serveur web 1, derrière le répartiteur SKUDONET.' },
         web2:  { x: 990, y: 235, w: 140, t: 'Web2', ip: '192.168.47.3', logo: null, role: 'Serveur web 2, derrière le répartiteur SKUDONET.' },
