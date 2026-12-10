@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infrastructure MMT en 3D — Izri Meziane</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; background: #05070D; color: #E5E9F2; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; overflow: hidden; }
+  #scene { position: fixed; inset: 0; display: block; }
+  #labels { position: fixed; inset: 0; pointer-events: none; }
+  .lbl { position: absolute; transform: translate(-50%, -100%); padding: 3px 8px 4px; border-radius: 6px; background: rgba(5, 8, 16, .78);
+         border: 1px solid rgba(148, 163, 184, .28); white-space: nowrap; text-align: center; pointer-events: auto; cursor: pointer; transition: border-color .2s; }
+  .lbl b { display: block; font-size: 12px; font-weight: 600; }
+  .lbl span { display: block; font-size: 10.5px; color: #94A3B8; font-variant-numeric: tabular-nums; }
+  .lbl.sel { border-color: #38BDF8; }
+  .lbl.on { border-color: #FDE68A; }
+  .lbl.hidden { display: none; }
+  header { position: fixed; top: 0; left: 0; right: 0; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+           background: linear-gradient(#05070D, rgba(5, 7, 13, 0)); pointer-events: none; }
+  header h1 { font-size: 20px; letter-spacing: -.3px; }
+  header p { font-size: 13px; color: #94A3B8; pointer-events: auto; }
+  header p a { color: #7DD3FC; text-decoration: none; }
+  header p a:hover { text-decoration: underline; }
+  .scn { display: flex; flex-wrap: wrap; gap: 8px; pointer-events: auto; }
+  .scn button { padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(148, 163, 184, .3); background: rgba(15, 20, 35, .85); color: #CBD5E1;
+                font: 500 13px 'Inter', sans-serif; cursor: pointer; transition: all .2s; }
+  .scn button:hover { border-color: #38BDF8; color: #fff; }
+  .scn button.active { background: #FDE68A; border-color: #FDE68A; color: #111; font-weight: 600; }
+  #panel { position: fixed; right: 16px; bottom: 16px; width: 310px; max-height: calc(100% - 130px); overflow: auto; padding: 16px 18px; border-radius: 14px;
+           background: rgba(12, 17, 30, .9); border: 1px solid rgba(148, 163, 184, .22); backdrop-filter: blur(8px); }
+  #panel .k { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: #38BDF8; font-weight: 600; }
+  #panel h2 { font-size: 17px; margin: 6px 0 4px; }
+  #panel .ip { font-weight: 600; color: #CBD5E1; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+  #panel p { font-size: 13.5px; color: #94A3B8; line-height: 1.55; margin-top: 6px; }
+  #panel ol { margin-top: 8px; padding-left: 18px; }
+  #panel li { font-size: 13px; color: #94A3B8; margin: 5px 0; line-height: 1.45; }
+  #panel li.cur { color: #fff; font-weight: 600; }
+  .views { position: fixed; left: 16px; top: 78px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .views button { padding: 6px 12px; border-radius: 8px; border: 1px solid rgba(148,163,184,.3); background: rgba(15,20,35,.85); color: #CBD5E1; font: 500 12.5px 'Inter', sans-serif; cursor: pointer; }
+  .views button.active { background: #38BDF8; border-color: #38BDF8; color: #06101F; font-weight: 600; }
+  .legend { position: fixed; left: 16px; bottom: 16px; display: grid; gap: 5px; font-size: 12px; color: #94A3B8; }
+  .legend i { display: inline-block; width: 18px; height: 3px; border-radius: 2px; margin-right: 8px; vertical-align: middle; box-shadow: 0 0 6px currentColor; }
+  @media (max-width: 760px) { #panel { left: 12px; right: 12px; width: auto; max-height: 36%; } .legend { display: none; } }
+</style>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="labels"></div>
+
+<header>
+  <div><h1>Infrastructure MMT en 3D</h1><p><a href="index.html">← Portfolio d'Izri Meziane</a> · <a href="infrastructure.html">Schéma 2D</a></p></div>
+  <div class="scn" id="scn">
+    <button data-s="client">▶ PC client → Internet</button>
+    <button data-s="web">▶ Visiteur → site web</button>
+    <button data-s="admin">▶ Admin → Proxmox</button>
+    <button data-s="zabbix">▶ Zabbix → pfSense</button>
+    <button id="demo" class="active">⟳ Démo auto</button>
+  </div>
+</header>
+<div class="views" id="views">
+  <button data-v="all" class="active">Tout</button>
+  <button data-v="phys">Physique</button>
+  <button data-v="virt">Virtuel</button>
+  <button id="home">⌂ Vue d'ensemble</button>
+</div>
+
+<aside id="panel">
+  <div class="k">Élément sélectionné</div>
+  <h2 id="p-title">Cliquez sur un équipement</h2>
+  <div class="ip" id="p-ip"></div>
+  <p id="p-role">Glissez pour tourner, molette pour zoomer, clic droit pour vous déplacer. Lancez un scénario pour suivre un paquet dans les câbles.</p>
+  <div id="p-steps"></div>
+</aside>
+
+<div class="legend">
+  <div><i style="color:#E2E8F0;background:#E2E8F0"></i>WAN</div>
+  <div><i style="color:#60A5FA;background:#60A5FA"></i>Trunk igc1 · LAN + igc1.27 + igc1.37</div>
+  <div><i style="color:#FB923C;background:#FB923C"></i>VLAN 27 · Serveurs</div>
+  <div><i style="color:#A78BFA;background:#A78BFA"></i>VLAN 37 · Clients</div>
+  <div><i style="color:#34D399;background:#34D399"></i>LAN admin · VLAN natif</div>
+  <div><i style="color:#22D3EE;background:#22D3EE"></i>DMZ · igc2</div>
+  <div><i style="color:#94A3B8;background:repeating-linear-gradient(90deg,#94A3B8 0 4px,transparent 4px 7px);box-shadow:none"></i>Lien virtuel (VM)</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script>
+(function () {
+  const COL = { wan: 0xE2E8F0, trunk: 0x60A5FA, v27: 0xFB923C, v37: 0xA78BFA, adm: 0x34D399, dmz: 0x22D3EE };
+  const V = (x, y, z) => new THREE.Vector3(x, y, z);
+
+  // ---------- Rendu ----------
+  const canvas = document.getElementById('scene');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x05070D);
+  scene.fog = new THREE.Fog(0x05070D, 55, 110);
+  const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 300);
+  camera.position.set(-5, 31, 38);
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.target.set(2, 0, 2.5); controls.enableDamping = true;
+  controls.maxPolarAngle = Math.PI * 0.47; controls.minDistance = 12; controls.maxDistance = 75;
+  controls.autoRotate = true; controls.autoRotateSpeed = 0.35;
+  const CAM_END = camera.position.clone(); camera.position.set(-38, 62, 85); let intro = 0;
+
+  scene.add(new THREE.HemisphereLight(0xB8C7FF, 0x141826, 1.0));
+  const key = new THREE.DirectionalLight(0xffffff, 1.1);
+  key.position.set(-14, 30, 18); key.castShadow = true;
+  key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, { left: -32, right: 32, top: 26, bottom: -26, near: 1, far: 90 });
+  scene.add(key);
+
+  let composer = null;
+  if (THREE.EffectComposer && THREE.UnrealBloomPass) {
+    composer = new THREE.EffectComposer(renderer);
+    composer.addPass(new THREE.RenderPass(scene, camera));
+    composer.addPass(new THREE.UnrealBloomPass(new THREE.Vector2(256, 256), 0.55, 0.35, 0.55));
+  }
+
+  // ---------- Matériaux et outils ----------
+  const M = {
+    floor: new THREE.MeshBasicMaterial({ color: 0x03050A }),
+    desk: new THREE.MeshStandardMaterial({ color: 0x1E2536, roughness: 0.6, metalness: 0.2 }),
+    steel: new THREE.MeshStandardMaterial({ color: 0x5E6678, roughness: 0.5, metalness: 0.5 }),
+    dark: new THREE.MeshStandardMaterial({ color: 0x2A3040, roughness: 0.55, metalness: 0.45 }),
+    black: new THREE.MeshStandardMaterial({ color: 0x1A1D25, roughness: 0.7, metalness: 0.3 }),
+    port: new THREE.MeshStandardMaterial({ color: 0x050608, roughness: 0.9 }),
+    white: new THREE.MeshStandardMaterial({ color: 0x8E94A0, roughness: 0.5 }),
+    blueCase: new THREE.MeshStandardMaterial({ color: 0x1E3A8A, roughness: 0.45, metalness: 0.5 }),
+  };
+  const glowMat = (c, i = 1) => { const m = new THREE.MeshBasicMaterial({ color: c }); m.color.multiplyScalar(Math.min(1, 0.45 + i * 0.3)); m.userData.base = m.color.clone(); return m; };
+  const setGlow = (m, k) => { m.color.copy(m.userData.base).multiplyScalar(k); };
+  const box = (w, h, d, mat, x = 0, y = 0, z = 0, parent) => {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z);
+    m.castShadow = true; m.receiveShadow = true; if (parent) parent.add(m); return m;
+  };
+  function textTexture(text, color = '#E5E9F2', size = 64, weight = 700, w = 1024, h = 128, align = 'left') {
+    const c = document.createElement('canvas'); c.width = w; c.height = h;
+    const g = c.getContext('2d'); g.font = `${weight} ${size}px Inter, Segoe UI, Arial, sans-serif`;
+    g.fillStyle = color; g.textBaseline = 'middle'; g.textAlign = align;
+    g.fillText(text, align === 'center' ? w / 2 : 8, h / 2);
+    const t = new THREE.CanvasTexture(c); t.anisotropy = 8; return t;
+  }
+  const blinkers = [];
+  function tagTexture(text, color) {
+    const c = document.createElement('canvas'); c.width = 512; c.height = 128; const g = c.getContext('2d');
+    g.strokeStyle = color; g.lineWidth = 6; g.fillStyle = 'rgba(5,8,16,.85)';
+    g.beginPath(); g.roundRect ? g.roundRect(6, 14, 500, 100, 18) : g.rect(6, 14, 500, 100); g.fill(); g.stroke();
+    g.font = '700 50px Inter, Segoe UI, Arial'; g.fillStyle = color; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, 256, 66);
+    return new THREE.CanvasTexture(c);
+  }
+  function floorTag(text, color, x, z, w = 3.2) {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, w / 4), new THREE.MeshBasicMaterial({ map: tagTexture(text, color), transparent: true, depthWrite: false }));
+    m.rotation.x = -Math.PI / 2; m.position.set(x, 0.08, z); scene.add(m); return m;
+  }
+
+  // ---------- Sol, bureau ----------
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(140, 140), M.floor);
+  floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+  const grid = new THREE.GridHelper(140, 70, 0x0F1626, 0x0A0F1A); grid.position.y = 0.005; scene.add(grid);
+  box(26, 0.25, 4.2, M.desk, 3, 3.0, -7.6, scene);                       // plateau de l'étagère
+  [-9.5, 15.5].forEach(x => box(0.3, 3, 3.6, M.desk, x, 1.5, -7.6, scene)); // pieds
+
+  // ---------- Zones néon au sol ----------
+  const zoneMats = [];
+  function zone(x0, z0, x1, z1, color, title, sub, r = 0.9) {
+    const s = new THREE.Shape();
+    s.moveTo(x0 + r, z0); s.lineTo(x1 - r, z0); s.quadraticCurveTo(x1, z0, x1, z0 + r); s.lineTo(x1, z1 - r);
+    s.quadraticCurveTo(x1, z1, x1 - r, z1); s.lineTo(x0 + r, z1); s.quadraticCurveTo(x0, z1, x0, z1 - r);
+    s.lineTo(x0, z0 + r); s.quadraticCurveTo(x0, z0, x0 + r, z0);
+    const fill = new THREE.Mesh(new THREE.ShapeGeometry(s), new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.06, depthWrite: false }));
+    fill.rotation.x = Math.PI / 2; fill.position.y = 0.02; scene.add(fill);
+    const pts = s.getSpacedPoints(160).map(p => V(p.x, 0.05, p.y));
+    const zm = glowMat(color, 0.8); zoneMats.push(zm);
+    const tube = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts, true), 320, 0.045, 6, true), zm);
+    scene.add(tube);
+    const lab = new THREE.Mesh(new THREE.PlaneGeometry(8, 1), new THREE.MeshBasicMaterial({ map: textTexture(title, '#' + color.toString(16).padStart(6, '0'), 62, 800), transparent: true, depthWrite: false }));
+    lab.rotation.x = -Math.PI / 2; lab.position.set(x0 + 0.5 + 4, 0.06, z0 + 0.75); scene.add(lab);
+    if (sub) {
+      const sl = new THREE.Mesh(new THREE.PlaneGeometry(8, 1), new THREE.MeshBasicMaterial({ map: textTexture(sub, '#94A3B8', 48, 600), transparent: true, depthWrite: false }));
+      sl.rotation.x = -Math.PI / 2; sl.position.set(x0 + 0.5 + 4, 0.06, z0 + 1.45); scene.add(sl);
+    }
+  }
+  zone(-18, -3, -1, 12, COL.v27, 'VLAN 27 · SERVEURS', '192.168.27.0/24 · igc1.27');
+  zone(0.5, -3, 12.5, 12, COL.dmz, 'DMZ', '192.168.47.0/24 · IP fixes · igc2');
+  zone(1.6, 3.4, 11.4, 11, COL.dmz, 'HYPER-V', '192.168.47.1', 0.6);
+  zone(13.5, -3, 21, 4.4, COL.v37, 'VLAN 37 · CLIENTS', '192.168.37.0/24 · igc1.37');
+  zone(13.5, 5.2, 21, 12, COL.adm, 'LAN ADMIN', '10.4.2.0/29 · igc1');
+
+  // ---------- Équipements ----------
+  const nodes = {}, pickables = [];
+  function makeNode(id, group, info, anchorY) {
+    group.userData.id = id; scene.add(group); pickables.push(group);
+    group.traverse(o => { if (o.isMesh) o.userData.id = id; });
+    const b = new THREE.Box3().setFromObject(group), size = b.getSize(V()), center = b.getCenter(V());
+    const sel = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(size.x + 0.4, size.y + 0.4, size.z + 0.4)), new THREE.LineBasicMaterial({ color: 0x38BDF8 }));
+    sel.position.copy(center); sel.visible = false; scene.add(sel);
+    nodes[id] = Object.assign({ group, sel, top: V(center.x, b.max.y + 0.35, center.z), center }, info);
+  }
+
+  // pfSense : boîtier fanless à ailettes, 3 ports
+  (function () {
+    const g = new THREE.Group(); g.position.set(-3, 3.12, -7.8);
+    box(4.2, 0.95, 2.6, M.black, 0, 0.48, 0, g);
+    for (let i = 0; i < 9; i++) box(0.12, 0.25, 2.5, M.dark, -1.9 + i * 0.475, 1.08, 0, g);
+    [['igc0 WAN', -1.1], ['igc1 LAN', 0], ['igc2 DMZ', 1.1]].forEach(([n, x], i) => {
+      box(0.55, 0.42, 0.06, M.port, x, 0.45, 1.31, g);
+      const pl = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.2), new THREE.MeshBasicMaterial({ map: textTexture(n, '#CBD5E1', 64, 700, 512, 96, 'center'), transparent: true }));
+      pl.position.set(x, 0.12, 1.32); g.add(pl);
+      const led = box(0.12, 0.08, 0.05, glowMat([0x34D399, 0x60A5FA, 0x22D3EE][i], 2.2), x + 0.2, 0.73, 1.32, g); blinkers.push(led);
+    });
+    const lab = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.3), new THREE.MeshBasicMaterial({ map: textTexture('pfSense', '#E5E9F2', 80, 800, 512, 96), transparent: true }));
+    lab.position.set(-1.25, 0.82, 1.32); g.add(lab);
+    makeNode('pf', g, { t: 'pfSense', ip: 'igc1 10.4.2.1/29 · igc2 192.168.47.254', role: "Pare-feu et routeur. igc0 : WAN. igc1 : LAN 10.4.2.0/29, avec les sous-interfaces VLAN igc1.27 (serveurs) et igc1.37 (clients), toutes passées par un seul câble trunk vers le switch. igc2 : DMZ. pfSense filtre entre ces réseaux et fait le NAT vers le WAN." });
+  })();
+
+  // Switch Cisco Catalyst 1200-16P-2G : 1U, 16 ports + 2 SFP
+  const SW_VLAN = (k) => [1, 3, 5].includes(k) ? COL.v27 : [2, 4, 6].includes(k) ? COL.v37 : k === 8 ? COL.trunk : COL.adm;
+  const swPortX = (k) => { const c = (k - 1) >> 1; return -3.4 + c * 0.62 + (c > 3 ? 0.25 : 0); };
+  (function () {
+    const g = new THREE.Group(); g.position.set(8, 3.12, -7.8);
+    box(9, 0.7, 2.8, M.dark, 0, 0.35, 0, g);
+    box(9.3, 0.7, 0.08, M.steel, 0, 0.35, 1.41, g);
+    // Ports : impairs en haut, pairs en bas (numérotation Cisco)
+    for (let k = 1; k <= 16; k++) {
+      const c = (k - 1) >> 1, top = k % 2 === 1, x = swPortX(k), y = top ? 0.49 : 0.2;
+      const col = SW_VLAN(k);
+      box(0.54, 0.3, 0.03, glowMat(col, 0.7), x, y, 1.445, g);            // liseré couleur du VLAN
+      box(0.46, 0.22, 0.06, M.port, x, y, 1.46, g);
+      const l = box(0.08, 0.05, 0.04, glowMat(0x34D399, 2), x - 0.15, y + 0.15, 1.48, g); blinkers.push(l);
+      const n = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.15), new THREE.MeshBasicMaterial({ map: textTexture(String(k), '#94A3B8', 80, 700, 256, 128, 'center'), transparent: true }));
+      n.position.set(x + 0.12, top ? 0.66 : 0.03, 1.47); g.add(n);
+    }
+    [2.2, 2.85].forEach(x => box(0.5, 0.26, 0.06, M.port, x, 0.35, 1.46, g));
+    const lab = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.26), new THREE.MeshBasicMaterial({ map: textTexture('CISCO  C1200', '#E5E9F2', 72, 800, 512, 96), transparent: true }));
+    lab.position.set(3.6, 0.48, 1.46); g.add(lab);
+    makeNode('sw', g, { t: 'Switch Cisco Catalyst 1200', ip: '10.4.2.2/29 · C1200-16P-2G', role: 'Ports 1, 3 et 5 : VLAN 27 (serveurs). Ports 2, 4 et 6 : VLAN 37 (clients). Port 8 : trunk vers pfSense igc1, qui transporte le LAN natif et les VLAN 27 et 37 tagués. Autres ports : VLAN natif, réseau admin 10.4.2.0/29. Le liseré de chaque port reprend la couleur de son réseau.' });
+  })();
+
+  // Internet : globe filaire
+  (function () {
+    const g = new THREE.Group(); g.position.set(-14, 6.5, -11);
+    g.add(new THREE.Mesh(new THREE.SphereGeometry(1.6, 32, 16), new THREE.MeshBasicMaterial({ color: 0x60A5FA, wireframe: true, transparent: true, opacity: 0.35 })));
+    g.add(new THREE.Mesh(new THREE.SphereGeometry(1.15, 32, 16), new THREE.MeshStandardMaterial({ color: 0x1E3A8A, emissive: 0x1D4ED8, emissiveIntensity: 0.5 })));
+    makeNode('wan', g, { t: 'Internet / WAN', ip: '192.168.100.127/24', role: "Accès extérieur : toute la sortie Internet passe par l'interface WAN de pfSense." });
+  })();
+
+  // Serveur rack (Proxmox, Hyper-V)
+  function rackServer(id, x, z, w, label, color, info) {
+    const g = new THREE.Group(); g.position.set(x, 0, z);
+    box(w, 1.5, 3.6, M.steel, 0, 0.75, 0, g);
+    box(w + 0.3, 1.5, 0.1, M.dark, 0, 0.75, 1.85, g);
+    for (let i = 0; i < 6; i++) { box(0.55, 0.32, 0.06, M.black, -w / 2 + 0.75 + i * 0.66, 1.05, 1.92, g); const l = box(0.06, 0.06, 0.04, glowMat(color, 2.2), -w / 2 + 0.95 + i * 0.66, 1.05, 1.95, g); blinkers.push(l); }
+    for (let i = 0; i < 2; i++) {
+      const fan = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.06, 24), M.black);
+      fan.rotation.x = Math.PI / 2; fan.position.set(w / 2 - 1.6 + i * 0.95, 0.75, 1.93); g.add(fan);
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.035, 8, 32), glowMat(color, 1.6)); ring.position.copy(fan.position); ring.position.z += 0.03; g.add(ring);
+    }
+    box(0.25, 0.12, 0.05, glowMat(color, 2.4), -w / 2 + 0.6, 0.4, 1.94, g);
+    const lab = new THREE.Mesh(new THREE.PlaneGeometry(2, 0.3), new THREE.MeshBasicMaterial({ map: textTexture(label, '#E5E9F2', 80, 800, 512, 96), transparent: true }));
+    lab.position.set(-w / 2 + 1.6, 0.4, 1.92); g.add(lab);
+    if (info.lcd) {
+      const lcd = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 0.36), new THREE.MeshBasicMaterial({ map: tagTexture(info.lcd, '#FB923C') }));
+      lcd.position.set(-w / 2 + 4.3, 0.4, 1.93); g.add(lcd);
+    }
+    makeNode(id, g, info);
+  }
+  rackServer('pmx', -9.5, 0.6, 7, 'PROXMOX', COL.v27, { t: 'Proxmox', lcd: 'PVE · 8 VM', ip: '192.168.27.253:8006', role: 'Hyperviseur physique. Il héberge les VM du VLAN 27 et, sur un second port relié à igc2 de pfSense, la VM Hyper-V de la DMZ (virtualisation imbriquée).' });
+  rackServer('hv', 6.5, 0.6, 5.4, 'HYPER-V · VM', COL.dmz, { t: 'Hyper-V (VM imbriquée)', ip: '192.168.47.1', role: "Machine virtuelle Windows Hyper-V qui tourne DANS Proxmox (virtualisation imbriquée). Elle est reliée à la DMZ par le pont réseau DMZ de Proxmox, et héberge à son tour Web1, Web2 et SKUDONET." });
+  let hvFrame;
+  (function () { // cadre « VM de Proxmox » autour de Hyper-V
+    const fr = hvFrame = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(6.4, 2.3, 4.6)), new THREE.LineDashedMaterial({ color: COL.v27, dashSize: 0.3, gapSize: 0.2 }));
+    fr.position.set(6.5, 1.15, 0.6); fr.computeLineDistances(); scene.add(fr);
+    const t = new THREE.Mesh(new THREE.PlaneGeometry(5, 0.6), new THREE.MeshBasicMaterial({ map: textTexture('VM de Proxmox · virtualisation imbriquée', '#FB923C', 46, 700), transparent: true, depthWrite: false }));
+    t.rotation.x = -Math.PI / 2; t.position.set(6.6, 0.06, -2.0); scene.add(t);
+  })();
+
+  // Tour (VM / serveur)
+  function tower(id, x, z, color, label, info) {
+    const g = new THREE.Group(); g.position.set(x, 0, z);
+    box(1.3, 2.1, 1.7, M.black, 0, 1.05, 0, g);
+    box(1.3, 0.12, 1.7, M.dark, 0, 2.16, 0, g);
+    box(0.9, 0.16, 0.05, glowMat(color, 2.2), 0, 1.75, 0.86, g);
+    for (let i = 0; i < 4; i++) box(0.9, 0.05, 0.04, M.dark, 0, 1.3 - i * 0.2, 0.86, g);
+    const l = box(0.08, 0.08, 0.04, glowMat(0x34D399, 2.2), 0.45, 0.25, 0.87, g); blinkers.push(l);
+    const lab = new THREE.Mesh(new THREE.PlaneGeometry(1.25, 0.3), new THREE.MeshBasicMaterial({ map: textTexture(label, '#' + color.toString(16).padStart(6, '0'), 64, 800, 512, 96, 'center'), transparent: true }));
+    lab.rotation.x = -Math.PI / 2; lab.position.set(0, 2.23, 0.1); g.add(lab);
+    makeNode(id, g, info);
+  }
+  const vms = [
+    ['ad1', -15.5, 5.5, 'AD-1', { t: 'AD-1 / Exchange', ip: '192.168.27.1', role: 'Contrôleur de domaine principal et messagerie Exchange.' }],
+    ['ad2', -12.5, 5.5, 'AD-2', { t: 'AD-2', ip: '192.168.27.2', role: 'Second contrôleur de domaine (redondance).' }],
+    ['glpi', -9.5, 5.5, 'GLPI', { t: 'GLPI', ip: '192.168.27.3', role: 'Gestion de parc et des tickets.' }],
+    ['zbx', -6.5, 5.5, 'ZABBIX', { t: 'Zabbix', ip: '192.168.27.4', role: 'Supervision des serveurs et des équipements réseau.' }],
+    ['xivo', -14, 9.5, 'XIVO', { t: 'XiVO', ip: '192.168.27.5', role: 'Téléphonie IP.' }],
+    ['unifi', -10.5, 9.5, 'UNIFI', { t: 'Contrôleur Unifi', ip: '192.168.27.6', role: 'Configure et supervise la borne Wi-Fi.' }],
+    ['art', -7, 9.5, 'ARTICA', { t: 'Artica', ip: '192.168.27.7', role: 'Proxy et filtrage de la navigation web.' }],
+  ];
+  vms.forEach(v => tower(v[0], v[1], v[2], COL.v27, v[3], v[4]));
+  tower('web1', 3.6, 6.8, COL.dmz, 'WEB 1', { t: 'Web1', ip: '192.168.47.2', role: 'Serveur web 1, derrière le répartiteur SKUDONET.' });
+  tower('web2', 6.5, 6.8, COL.dmz, 'WEB 2', { t: 'Web2', ip: '192.168.47.3', role: 'Serveur web 2, derrière le répartiteur SKUDONET.' });
+  tower('skd', 9.4, 6.8, COL.dmz, 'SKUDONET', { t: 'SKUDONET', ip: '192.168.47.4', role: 'Répartiteur de charge (ex-Zevenet) : distribue les visites entre Web1 et Web2.' });
+
+  // Poste : écran + clavier
+  const screens = [];
+  function pc(id, x, z, color, screenText, info) {
+    const g = new THREE.Group(); g.position.set(x, 0, z);
+    box(3.2, 1.9, 0.14, M.black, 0, 2.05, 0, g);
+    const sc = document.createElement('canvas'); sc.width = 1024; sc.height = 576;
+    const tex = new THREE.CanvasTexture(sc);
+    const scr = new THREE.Mesh(new THREE.PlaneGeometry(2.95, 1.65), new THREE.MeshBasicMaterial({ map: tex }));
+    scr.position.set(0, 2.05, 0.075); g.add(scr);
+    screens.push({ ctx: sc.getContext('2d'), tex, title: screenText, color: '#' + color.toString(16).padStart(6, '0'), lines: info.term, i: 0 });
+    const halo = new THREE.Mesh(new THREE.PlaneGeometry(2.95, 1.65), new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.12 })); halo.position.set(0, 2.05, 0.08); g.add(halo);
+    box(0.25, 1.0, 0.25, M.dark, 0, 0.6, -0.15, g); box(1.2, 0.08, 0.8, M.dark, 0, 0.06, -0.15, g);
+    box(2.6, 0.1, 0.9, M.dark, 0, 0.07, 1.3, g);
+    box(1.2, 2.2, 2, M.black, 2.4, 1.1, -0.2, g);
+    box(0.08, 1.4, 0.05, glowMat(color, 2), 2.4, 1.3, 0.82, g);
+    makeNode(id, g, info);
+  }
+  pc('cli', 17.2, 0.4, COL.v37, 'VLAN 37', { term: ['C:\\> ipconfig', 'IPv4 . . : 192.168.37.x (DHCP)', 'Passerelle : pfSense igc1.37', 'C:\\> ping 8.8.8.8', 'Réponse : temps=14 ms', 'Réponse : temps=13 ms'], t: 'PC clients', ip: '192.168.37.0/24 · DHCP', role: 'Postes utilisateurs du VLAN 37, séparés des serveurs du VLAN 27. Adresses distribuées en DHCP.' });
+  pc('admin', 17.2, 8.4, COL.adm, 'ADMIN', { term: ['$ ssh admin@10.4.2.2', 'SW-C1200# show vlan', '27 SERVEURS   active', '37 CLIENTS    active', '$ curl -k https://192.168.27.253:8006', 'Proxmox VE : OK'], t: 'PC admin', ip: '10.4.2.3/29', role: "Poste d'administration sur le réseau LAN de pfSense : accès aux interfaces de gestion." });
+
+  // Borne Wi-Fi Unifi sur un mât
+  const waves = [];
+  (function () {
+    const g = new THREE.Group(); g.position.set(24, 0, -1.5);
+    box(0.18, 4.2, 0.18, M.dark, 0, 2.1, 0, g);
+    const ap = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.25, 0.32, 48), M.white); ap.position.set(0, 4.4, 0.35); ap.rotation.x = Math.PI / 2; ap.castShadow = true; g.add(ap);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(0.22, 0.045, 8, 32), glowMat(0x3B82F6, 3)); ring.position.set(0, 4.4, 0.53); g.add(ring);
+    for (let i = 0; i < 3; i++) {
+      const w = new THREE.Mesh(new THREE.TorusGeometry(1.4, 0.04, 8, 64), new THREE.MeshBasicMaterial({ color: 0x3B82F6, transparent: true }));
+      w.position.set(0, 4.4, 0.55); g.add(w); waves.push({ m: w, t: i / 3 });
+    }
+    makeNode('wifi', g, { t: 'Borne Wi-Fi Unifi', ip: '192.168.27.106 · VLAN 27', role: 'Point d’accès Wi-Fi Unifi, alimenté en PoE par le switch et géré par le contrôleur Unifi.' });
+  })();
+
+  // ---------- Câbles ----------
+  const links = {}, flows = [];
+  function cable(a, b, pa, pb, color, opts = {}) {
+    const A = pa.clone(), B = pb.clone();
+    let pts;
+    if (opts.points) pts = [A, ...opts.points, B];
+    else {
+      const d = V(B.x - A.x, 0, B.z - A.z).normalize();
+      const fa = opts.outA || d, fb = opts.inB || d.clone().negate();
+      const y = 0.12;
+      pts = [A, A.clone().addScaledVector(fa, 0.9), V(A.x, y, A.z).addScaledVector(fa, 1.8),
+             V(B.x, y, B.z).addScaledVector(fb, 1.8), B.clone().addScaledVector(fb, 0.9), B];
+    }
+    const curve = new THREE.CatmullRomCurve3(pts, false, 'centripetal');
+    const mats = []; const objs = [];
+    if (opts.virt) {                      // lien virtuel : tirets
+      const n = Math.max(8, Math.round(curve.getLength() / 0.55));
+      for (let i = 0; i < n; i += 2) {
+        const sp = [0, 1, 2, 3].map(k => curve.getPointAt((i + k / 3) / n));
+        const m = glowMat(color, 0.9); mats.push(m);
+        const dm = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(sp), 6, 0.06, 6, false), m); scene.add(dm); objs.push(dm);
+      }
+    } else {
+      const m = glowMat(color, 1); mats.push(m);
+      const cm = new THREE.Mesh(new THREE.TubeGeometry(curve, 120, 0.075, 8, false), m); scene.add(cm); objs.push(cm);
+    }
+    links[a + '>' + b] = { curve, mats, color, virt: !!opts.virt, hot: false, objs };
+    const nd = opts.virt ? 1 : 3;
+    for (let i = 0; i < nd; i++) {
+      const dot = new THREE.Mesh(new THREE.SphereGeometry(opts.virt ? 0.09 : 0.11, 12, 8), new THREE.MeshBasicMaterial({ color }));
+      scene.add(dot); objs.push(dot); flows.push({ dot, curve, t: (i / nd + Math.random()) % 1, speed: (opts.virt ? 0.07 : 0.12) + Math.random() * 0.05 });
+    }
+  }
+  const FRONT = V(0, 0, 1), DOWN = V(0, -1, 0);
+  const pfPort = (x) => V(-3 + x, 3.57, -6.45), swPort = (k) => V(8 + swPortX(k), 3.12 + (k % 2 ? 0.49 : 0.2), -6.3);
+  cable('wan', 'pf', V(-14, 6.5, -11), V(-4.1, 3.57, -6.45), COL.wan, { points: [V(-11, 5.6, -9.5), V(-6.5, 4.4, -5.6)] });
+  cable('pf', 'sw', pfPort(0), swPort(8), COL.trunk, { points: [V(-3, 3.45, -5.8), V(2, 3.4, -5.6), V(6.3, 3.4, -5.75)] });
+  cable('pf', 'pmx', pfPort(1.1), V(-7, 0.9, 2.5), COL.dmz, { outA: FRONT, inB: FRONT });
+  cable('pmx', 'hv', V(-6, 0.75, 0.6), V(3.8, 0.75, 0.6), COL.dmz, { virt: true, points: [V(-4.5, 0.15, 0.9), V(-0.5, 0.15, 1.2), V(2.4, 0.15, 0.9)] });
+  cable('sw', 'pmx', swPort(1), V(-10.5, 0.9, 2.5), COL.v27, { outA: FRONT, inB: FRONT });
+  cable('sw', 'cli', swPort(2), V(19.6, 1.1, 0.2), COL.v37, { outA: FRONT });
+  cable('sw', 'admin', swPort(7), V(19.6, 1.1, 8.2), COL.adm, { outA: FRONT });
+  cable('sw', 'wifi', swPort(3), V(24, 0.3, -1.5), COL.v27, { outA: FRONT, inB: V(-1, 0, 0) });
+  vms.forEach(v => cable('pmx', v[0], V(-9.5, 0.3, 2.4), V(v[1], 0.3, v[2] - 0.86), COL.v27, { virt: true, outA: FRONT, inB: V(0, 0, -1) }));
+  cable('hv', 'skd', V(6.5, 0.3, 2.4), V(9.4, 0.3, 5.95), COL.dmz, { virt: true, outA: FRONT, inB: V(0, 0, -1) });
+  cable('hv', 'web1', V(5.5, 0.3, 2.4), V(3.6, 0.3, 5.95), COL.dmz, { virt: true, outA: FRONT, inB: V(0, 0, -1) });
+  cable('hv', 'web2', V(6.5, 0.3, 2.4), V(6.5, 0.3, 5.95), COL.dmz, { virt: true, outA: FRONT, inB: V(0, 0, -1) });
+  cable('skd', 'web1', V(9.4, 0.3, 7.65), V(3.6, 0.3, 7.65), COL.dmz, { virt: true, points: [V(9.4, 0.1, 8.7), V(6.5, 0.1, 9.4), V(3.6, 0.1, 8.7)] });
+  cable('skd', 'web2', V(9.4, 0.3, 7.65), V(6.5, 0.3, 7.65), COL.dmz, { virt: true, points: [V(8.7, 0.1, 8.5), V(7.2, 0.1, 8.5)] });
+
+  floorTag('NIC1 · VLAN 27', '#FB923C', -11.6, 4.0, 3.4);
+  floorTag('NIC2 · DMZ igc2', '#22D3EE', -6.9, 4.0, 3.4);
+  floorTag('PoE', '#FB923C', 22.2, -1.1, 1.4);
+  // ---------- Étiquettes ----------
+  const labelsEl = document.getElementById('labels');
+  for (const id in nodes) {
+    const n = nodes[id], d = document.createElement('div');
+    d.className = 'lbl'; d.innerHTML = `<b>${n.t}</b><span>${n.ip}</span>`;
+    d.addEventListener('click', () => { setDemo(false); select(id, true); }); labelsEl.appendChild(d); n.lbl = d;
+  }
+
+  // ---------- Scénarios ----------
+  const S = {
+    client: { title: 'Un PC client va sur Internet', path: ['cli', 'sw', 'pf', 'wan'], steps: [
+      'Le PC du VLAN 37 reçoit son adresse en DHCP.', 'Le switch reçoit la trame sur un port du VLAN 37 (2, 4 ou 6), l’étiquette et l’envoie sur le port 8 (trunk).',
+      'pfSense la reçoit sur igc1.37, applique les règles du VLAN 37 et fait le NAT.', 'La requête sort par le WAN 192.168.100.127.'] },
+    web: { title: 'Un visiteur consulte le site web', path: ['wan', 'pf', 'pmx', 'hv', 'skd', 'web1'], steps: [
+      'La requête arrive sur le WAN de pfSense.', 'pfSense la redirige vers la DMZ par le câble igc2, branché sur Proxmox.',
+      'Proxmox la fait passer par son pont réseau DMZ.', 'Elle entre dans la VM Hyper-V (virtualisation imbriquée).',
+      'SKUDONET, VM de Hyper-V, choisit un serveur web disponible.', 'Web1 répond à la demande.'] },
+    admin: { title: "L'admin se connecte à Proxmox", path: ['admin', 'sw', 'pf', 'sw', 'pmx'], steps: [
+      "Le PC admin (10.4.2.3) ouvre l'interface Proxmox sur le port 8006.", 'Le switch transmet vers pfSense par le port 8 (trunk).',
+      "pfSense route du LAN 10.4.2.0/29 vers le VLAN 27 si la règle l'autorise.", 'Le switch transmet dans le VLAN 27.',
+      "Proxmox (192.168.27.253) affiche sa page d'administration."] },
+    zabbix: { title: 'Zabbix supervise pfSense', path: ['zbx', 'pmx', 'sw', 'pf'], steps: [
+      'Zabbix (192.168.27.4) interroge pfSense.', 'La requête quitte la VM par le pont réseau de Proxmox.',
+      'Le switch la transmet à pfSense, qui la reçoit sur igc1.27.', "pfSense répond : Zabbix enregistre son état et alerte en cas de problème."] },
+  };
+  const getLink = (a, b) => links[a + '>' + b] ? { l: links[a + '>' + b], rev: false } : { l: links[b + '>' + a], rev: true };
+
+  const $ = (i) => document.getElementById(i);
+  function reset() {
+    for (const id in nodes) { nodes[id].sel.visible = false; nodes[id].lbl.classList.remove('sel', 'on'); }
+    for (const k in links) { links[k].hot = false; links[k].mats.forEach(m => setGlow(m, 1)); }
+  }
+  let run = null;
+  const packet = new THREE.Mesh(new THREE.SphereGeometry(0.32, 20, 12), new THREE.MeshBasicMaterial({ color: 0xFDE68A }));
+  const pLight = new THREE.PointLight(0xFDE68A, 3, 7); packet.add(pLight); packet.visible = false; scene.add(packet);
+
+  function select(id, focus) {
+    stopRun(); reset(); if (focus) flyTo(nodes[id].center);
+    const n = nodes[id]; n.sel.visible = true; n.sel.material.color.set(0x38BDF8); n.lbl.classList.add('sel');
+    $('p-title').textContent = n.t; $('p-ip').textContent = n.ip; $('p-role').textContent = n.role; $('p-steps').innerHTML = '';
+  }
+  function stopRun() { run = null; packet.visible = false; document.querySelectorAll('#scn button[data-s]').forEach(b => b.classList.remove('active')); }
+  function startRun(key, btn) {
+    stopRun(); reset(); btn.classList.add('active');
+    const s = S[key];
+    $('p-title').textContent = s.title; $('p-ip').textContent = ''; $('p-role').textContent = 'Le paquet suit les câbles en surbrillance.';
+    $('p-steps').innerHTML = '<ol>' + s.steps.map(x => `<li>${x}</li>`).join('') + '</ol>';
+    run = { s, seg: 0, t: 0, lis: $('p-steps').querySelectorAll('li') };
+    mark(s.path[0]); run.lis[0] && run.lis[0].classList.add('cur'); packet.visible = true;
+  }
+  function mark(id) { const n = nodes[id]; n.sel.visible = true; n.sel.material.color.set(0xFDE68A); n.lbl.classList.add('on'); }
+  // Vol de caméra
+  let fly = null;
+  function flyTo(center, camPos) {
+    const dir = camera.position.clone().sub(controls.target).normalize();
+    const to = camPos || center.clone().addScaledVector(dir, 15).setY(Math.max(center.y + 9, 9));
+    fly = { t: 0, c0: camera.position.clone(), c1: to, t0: controls.target.clone(), t1: center.clone() };
+    controls.autoRotate = false;
+  }
+  const HOME_T = V(2, 0, 2.5);
+  $('home').addEventListener('click', () => { setDemo(false); reset(); flyTo(HOME_T, CAM_END.clone()); });
+  // Vues physique / virtuelle
+  const VIRT_NODES = ['ad1', 'ad2', 'glpi', 'zbx', 'xivo', 'unifi', 'art', 'hv', 'web1', 'web2', 'skd'];
+  const PHYS_NODES = Object.keys(nodes).filter(k => !VIRT_NODES.includes(k) && k !== 'pmx');
+  let view = 'all';
+  function setView(vw) {
+    view = vw;
+    document.querySelectorAll('#views button[data-v]').forEach(b => b.classList.toggle('active', b.dataset.v === vw));
+    for (const k in links) { const l = links[k], show = vw === 'all' || (vw === 'virt') === l.virt; l.objs.forEach(o => o.visible = show); }
+    VIRT_NODES.forEach(k => { nodes[k].group.visible = vw !== 'phys'; nodes[k].hiddenView = vw === 'phys'; });
+    PHYS_NODES.forEach(k => { nodes[k].group.visible = vw !== 'virt'; nodes[k].hiddenView = vw === 'virt'; });
+    hvFrame.visible = vw !== 'phys';
+  }
+  document.querySelectorAll('#views button[data-v]').forEach(b => b.addEventListener('click', () => { setDemo(false); setView(b.dataset.v); }));
+  let demo = true, demoIdx = 0, demoWait = 3.2;
+  const demoBtn = $('demo');
+  function setDemo(on) { demo = on; demoBtn.classList.toggle('active', on); if (!on) controls.autoRotate = false; if (on) { stopRun(); reset(); setView('all'); demoWait = 0.5; controls.autoRotate = true; } }
+  demoBtn.addEventListener('click', () => setDemo(!demo));
+  document.querySelectorAll('#scn button[data-s]').forEach(b => b.addEventListener('click', () => { setDemo(false); startRun(b.dataset.s, b); }));
+  controls.addEventListener('start', () => { controls.autoRotate = false; intro = 1; });
+
+  const ray = new THREE.Raycaster(), mouse = new THREE.Vector2(); let downAt = null;
+  renderer.domElement.addEventListener('pointerdown', e => { downAt = [e.clientX, e.clientY]; });
+  renderer.domElement.addEventListener('pointerup', e => {
+    if (!downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 5) return;
+    mouse.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1); ray.setFromCamera(mouse, camera);
+    const hit = ray.intersectObjects(pickables, true).find(h => h.object.userData.id);
+    if (hit) { setDemo(false); select(hit.object.userData.id, true); }
+  });
+
+  // ---------- Boucle ----------
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function resize() {
+    renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
+    if (composer) composer.setSize(innerWidth, innerHeight);
+  }
+  addEventListener('resize', resize); resize();
+  const clock = new THREE.Clock(), v = V();
+  let blinkT = 0, time = 0, scrT = 0;
+  function drawScreen(sc) {
+    const g = sc.ctx; g.fillStyle = '#05070D'; g.fillRect(0, 0, 1024, 576);
+    g.fillStyle = sc.color; g.globalAlpha = 0.15; g.fillRect(0, 0, 1024, 90); g.globalAlpha = 1;
+    g.font = '800 58px Inter, Arial'; g.fillText(sc.title, 36, 64);
+    g.font = '500 38px Consolas, monospace';
+    const n = (sc.i % (sc.lines.length + 2)) + 1; sc.i++;
+    sc.lines.slice(0, n).forEach((l, k) => { g.fillStyle = k === n - 1 ? '#FFFFFF' : sc.color; g.fillText(l, 36, 150 + k * 66); });
+    sc.tex.needsUpdate = true;
+  }
+  screens.forEach(drawScreen);
+  const ORDER = ['web', 'client', 'admin', 'zabbix'];
+  if (reduce) { camera.position.copy(CAM_END); intro = 1; controls.autoRotate = false; }
+  function tick() {
+    const dt = Math.min(clock.getDelta(), 0.05); time += dt;
+    if (intro < 1) { // arrivée de la caméra
+      const from = V(-38, 62, 85); intro = Math.min(1, intro + dt / 2.6);
+      const e = 1 - Math.pow(1 - intro, 3); camera.position.lerpVectors(from, CAM_END, e);
+    }
+    if (!reduce) {
+      zoneMats.forEach((m, i) => setGlow(m, 0.7 + 0.3 * Math.sin(time * 1.6 + i * 1.3)));
+      for (const k in links) { const l = links[k]; if (l.virt && !l.hot) l.mats.forEach((m, i) => setGlow(m, 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(time * 6 - i * 0.9)))); }
+    }
+    if (fly) {
+      fly.t = Math.min(1, fly.t + dt / 1.2); const e = 1 - Math.pow(1 - fly.t, 3);
+      camera.position.lerpVectors(fly.c0, fly.c1, e); controls.target.lerpVectors(fly.t0, fly.t1, e);
+      if (fly.t >= 1) fly = null;
+    }
+    if (!reduce) {
+      waves.forEach(w => { w.t = (w.t + dt * 0.45) % 1; const k = 0.4 + w.t * 1.6; w.m.scale.set(k, k, k); w.m.material.opacity = (1 - w.t) * 0.8; });
+      scrT += dt;
+      if (scrT > 0.7) { scrT = 0; screens.forEach(drawScreen); }
+    }
+    if (demo && !run) { demoWait -= dt; if (demoWait <= 0) { const k = ORDER[demoIdx++ % ORDER.length]; startRun(k, document.querySelector(`#scn button[data-s="${k}"]`)); } }
+    if (demo && run && run.seg >= run.s.path.length - 1) { run.hold = (run.hold || 0) + dt; if (run.hold > 2.2) { stopRun(); reset(); demoWait = 0.6; } }
+    if (!reduce) {
+      flows.forEach(f => { f.t = (f.t + dt * f.speed) % 1; f.dot.position.copy(f.curve.getPointAt(f.t)); });
+      blinkT += dt; if (blinkT > 0.18) { blinkT = 0; const b = blinkers[(Math.random() * blinkers.length) | 0]; b.userData.dim = !b.userData.dim; setGlow(b.material, b.userData.dim ? 0.25 : 1); }
+    }
+    if (run && run.seg < run.s.path.length - 1) {
+      const a = run.s.path[run.seg], b = run.s.path[run.seg + 1], { l, rev } = getLink(a, b);
+      l.hot = true; l.mats.forEach(m => m.color.setHex(0xFDE68A));
+      run.t += dt / (reduce ? 0.01 : 1.2);
+      const t = Math.min(run.t, 1);
+      packet.position.copy(l.curve.getPointAt(rev ? 1 - t : t));
+      if (run.t >= 1) {
+        run.seg++; run.t = 0; mark(b);
+        run.lis.forEach(x => x.classList.remove('cur'));
+        const li = run.lis[Math.min(run.seg, run.lis.length - 1)]; li && li.classList.add('cur');
+      }
+    }
+    controls.update();
+    composer ? composer.render() : renderer.render(scene, camera);
+    for (const id in nodes) {
+      const n = nodes[id]; v.copy(n.top).project(camera);
+      const hide = v.z > 1 || n.hiddenView; n.lbl.classList.toggle('hidden', hide);
+      if (!hide) { n.lbl.style.left = ((v.x + 1) / 2 * innerWidth) + 'px'; n.lbl.style.top = ((1 - v.y) / 2 * innerHeight) + 'px'; }
+    }
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+</script>
+</body>
+</html>

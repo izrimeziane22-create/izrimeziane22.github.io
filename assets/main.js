@@ -1,12 +1,15 @@
 // Portfolio Izri Meziane — scripts communs
 (function () {
-  // Lien « Schéma de l'infrastructure » dans le sous-menu Projets, s'il manque sur la page
+  // Liens « Infrastructure » dans le sous-menu Projets, s'ils manquent sur la page
   document.querySelectorAll('.submenu').forEach((ul) => {
-    if (ul.querySelector('a[href="projets-e5.html"]') && !ul.querySelector('a[href="infrastructure.html"]')) {
+    if (!ul.querySelector('a[href="projets-e5.html"]')) return;
+    [['infrastructure-3d.html', 'Infrastructure en 3D', 'Vue 3D interactive'],
+     ['infrastructure.html', "Schéma de l'infrastructure", 'Infra MMT interactive']].forEach(([href, t, sub]) => {
+      if (ul.querySelector(`a[href="${href}"]`)) return;
       const li = document.createElement('li');
-      li.innerHTML = '<a href="infrastructure.html"><strong>Schéma de l\'infrastructure</strong><span>Infra MMT interactive</span></a>';
+      li.innerHTML = `<a href="${href}"><strong>${t}</strong><span>${sub}</span></a>`;
       ul.insertBefore(li, ul.firstChild);
-    }
+    });
   });
 
   // Menu mobile
