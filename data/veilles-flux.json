@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:42:57Z",
+ "updated": "2026-12-11T08:44:48Z",
  "veilles": {
   "tech-perimetre": [
    {
@@ -54,13 +54,6 @@
     "summary": "UserLock ajoute à l'Active Directory la limite de sessions simultanées, des restrictions d'accès, le MFA global y compris à l'ouverture de session Windows. Le post UserLock : MFA sur Windows et contrôle des sessions…"
    },
    {
-    "title": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
-    "link": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
-    "date": "2026-12-09",
-    "source": "IT-Connect",
-    "summary": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveurs…"
-   },
-   {
     "title": "Performances et sécurité à l'ère du Zero Trust, la nouvelle ère des accès distants",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmFaZUFrYnd2eDQtVHJYSVdfcWNvaVBkal9qNERRdDF6UmllcHNXbFhSaTJrZnFOQVcyTTlENzRSVXRZd3YyZ0FWbVVQMmpwNzNXdTAwbGw2ZHhZcFFtVElsZ1VTR25YOXd3NWl1djFVOE0wZHVUWFhRZ21xWkg3NVFPd2hwSFBMcU1yWnMtYXNadUxjV1MtM1dfUGRjeGg4WHhTVXI2bjN5OG5CT3o2VHp4TGlpaXRnVWlaMA?oc=5",
     "date": "2026-11-08",
@@ -87,50 +80,57 @@
     "date": "2026-10-26",
     "source": "Clubic.com",
     "summary": ""
+   },
+   {
+    "title": "Zero-Trust matériel : comment NVIDIA repense la sécurité des agents IA en entreprise",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yQjVhZnV6VlVzNVJMeWtEZkdaMURBVDJUVklJN0xjZzAwdlZUN2I4bWJWY01ZU0NyMFEzR1NxemljWUhxZ2t0Q3NzYkY2N2dEZThnS01wdkpoVnRyRW9nYkZtZTZKdG9tSEdPTVFWNzVyOHBvTHBlZ2d3?oc=5",
+    "date": "2026-09-29",
+    "source": "lebigdata.fr",
+    "summary": ""
    }
   ],
   "jur-rgpd": [
    {
-    "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
-    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
-    "date": "2026-12-10",
-    "source": "RSS - Actualités CNIL",
-    "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:"
-   },
-   {
     "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
     "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
     "date": "2026-12-10",
-    "source": "RSS - Actualités CNIL",
+    "source": "CNIL",
     "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses…"
    },
    {
     "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
     "link": "https://www.cnil.fr/fr/paname",
     "date": "2026-12-08",
-    "source": "RSS - Actualités CNIL",
+    "source": "CNIL",
     "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit…"
    },
    {
-    "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
-    "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
-    "date": "2026-12-04",
-    "source": "RSS - Actualités CNIL",
-    "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à…"
+    "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
+    "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+    "date": "2026-11-27",
+    "source": "CNIL",
+    "summary": "Avec la publication du guide «&nbsp;IA en contexte de soins&nbsp;: accompagner le bon usage&nbsp;» qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les…"
    },
    {
-    "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
-    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
-    "date": "2026-12-03",
-    "source": "RSS - Actualités CNIL",
-    "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:"
+    "title": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
+    "link": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
+    "date": "2026-11-24",
+    "source": "CNIL",
+    "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce…"
    },
    {
-    "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
-    "link": "https://www.cnil.fr/fr/air2026",
-    "date": "2026-12-03",
-    "source": "RSS - Actualités CNIL",
-    "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16&nbsp;novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences."
+    "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
+    "link": "https://www.cnil.fr/fr/trophees-des-classes-2027",
+    "date": "2026-11-23",
+    "source": "CNIL",
+    "summary": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est&nbsp;: «&nbsp;Comment je sécurise mes données personnelles en…"
+   },
+   {
+    "title": "Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d’euros",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ2dRUUl1R19JdTdKRDZ1NFJWMGh5V2FsMmJqTUFxbDJRTVQ3aXFpWkJDTDJnd0xJeHdBakNscXZWcmVaZUdETnRlRFQ3YS1MY1ZJN0ktWElWNFlWUGt5OWNyNW9FYmZZeXFlNjBCMU9RVk9Tc1J1dmxaNUtIUFd3WS1OME1Pd0U?oc=5",
+    "date": "2026-11-18",
+    "source": "CNIL",
+    "summary": ""
    }
   ],
   "jur-nis2": [
@@ -142,17 +142,10 @@
     "summary": ""
    },
    {
-    "title": "NIS2 : guide complet de conformité pour 2025",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTXVZWXE1YklMcF9CR2thVlJ0cWM3RC15X1lYbXpRczQtUDROVEtGUVNYOVc4X21GaWxKMkVOVGwtSlo0VW1iZk9xQmlNcC1HTllTandDZDRBVHI5UnlUMWY2YXpoQkFPd0l0VWgwdkpHeG9WbXdzbEs1WDhBR2F4aWhGVQ?oc=5",
-    "date": "2026-12-01",
-    "source": "sosafe-awareness.com",
-    "summary": ""
-   },
-   {
     "title": "L'Anssi ouvre un parcours gratuit pour préparer les quelque 15 000 entités concernées par NIS 2",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSW05QVRGODBEN0FvTWFRM1NRdC16bDY0WG45VWh5OW9sNTd0VFlBVHNHX2o2RVlGZlNwV1JJUC0wQUVKMU42dlF3bmg0Ql9pcnhaWVJvdnIzVlIwNEdqVDUtSDBBbXQwb3l3Z0RNYkJ6UVBMZ0hibUhEcWNkQUFLelJodm5SU0UxTTRFQVA1dWY0LXhlaV82cWZraGlvVFN2Mkg1LVA5SUplUWQyODBDRlZZT2prQ2VUMy1OVk5jVnpLclJ5UjN0MTBPeWloNHZJZHBoN3lNSW9ZRmw5dzlmZlhNMlg?oc=5",
     "date": "2026-11-24",
-    "source": "it social",
+    "source": "IT Social",
     "summary": ""
    },
    {
@@ -174,6 +167,13 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXVmSXBob3czcGRYZENxM21jMDJhQUMtZnEzRmZXUTFfeGFPb2JJa1luV0hvVERwNWZrcUJoQmZUMWtlUThaVnFuOU5rOERncmR4dU90OGpIQ241djI2d0VoNERWUURpX3NVT0l3cEdMbnJaRjk4c0pTcDd3a3otVjRsY2dNVjhPR25CSU1UM25PY1JtODI0Z2NqR3c3d3c?oc=5",
     "date": "2026-11-18",
     "source": "Solutions-Numeriques",
+    "summary": ""
+   },
+   {
+    "title": "NIS 2 : l’Assemblée adopte le projet de loi Résilience",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14Zk0yb3RXTTcxVnVtck1nckM2bms1Y3E3cWF4ZVJacFNhTnVYZGVJYnpKYUpmTTFWWktnMFJFcE1pTXJrcUlHUnRyQk5iMzVBeF9jUVB5eHdHUnVQTGYtamRsUE1OSjg5Wjh6c29sUVJZaDdYZExKSG44TkNsQQ?oc=5",
+    "date": "2026-11-18",
+    "source": "ITforBusiness.fr",
     "summary": ""
    }
   ]
