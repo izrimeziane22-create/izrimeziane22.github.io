@@ -4,15 +4,51 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Veilles — Izri Meziane | BTS SIO SISR</title>
-  <meta name="description" content="Portfolio d'Izri Meziane, étudiant en BTS SIO option SISR à l'IFC Marseille : procédures, projets E5/E6, stages et veille technologique.">
-  <meta property="og:title" content="Portfolio — Izri Meziane, BTS SIO SISR">
-  <meta property="og:description" content="Portfolio d'Izri Meziane, étudiant en BTS SIO option SISR à l'IFC Marseille : procédures, projets E5/E6, stages et veille technologique.">
+  <meta name="description" content="Veilles technologiques et juridiques d'Izri Meziane, BTS SIO SISR : sécurité du périmètre réseau, Zero Trust, RGPD et données de santé, NIS 2. Reliées aux réalisations du dossier E6.">
+  <meta property="og:title" content="Veilles technologiques et juridiques — Izri Meziane, BTS SIO SISR">
+  <meta property="og:description" content="Deux veilles technologiques et deux veilles juridiques reliées à mes réalisations E6, avec un flux d'actualité mis à jour chaque jour.">
   <meta property="og:image" content="profile.jpg">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2338BDF8'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%2306101F'>IM</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .veille-nav { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.4rem; }
+    .veille-nav a { padding:.45rem .9rem; border-radius:999px; border:1px solid rgba(148,163,184,.25); font-size:14px; text-decoration:none; color:inherit; }
+    .veille-nav a:hover { border-color:#38BDF8; }
+    .veille { scroll-margin-top:90px; }
+    .veille + .veille { margin-top:2.2rem; }
+    .veille-head { display:flex; gap:1rem; align-items:flex-start; }
+    .veille-head .icon-tile { flex:none; }
+    .veille-head h2 { margin:.2rem 0 .3rem; font-size:1.55rem; }
+    .veille-cols { display:grid; grid-template-columns: 1.15fr .85fr; gap:1.2rem; margin-top:1.2rem; }
+    @media (max-width: 900px) { .veille-cols { grid-template-columns: 1fr; } }
+    .veille h3 { font-size:1.05rem; margin:1.1rem 0 .4rem; }
+    .veille ul { margin:.3rem 0 .6rem 1.1rem; padding:0; }
+    .veille li { margin:.25rem 0; }
+    .e6-link { border-left:3px solid #38BDF8; background:rgba(56,189,248,.07); padding:.9rem 1rem; border-radius:10px; margin-top:1rem; }
+    .e6-link strong.t { display:block; margin-bottom:.35rem; color:#7DD3FC; }
+    .flux { border:1px solid rgba(148,163,184,.2); border-radius:12px; padding:1rem; background:rgba(15,23,42,.35); }
+    .flux-title { display:flex; align-items:center; justify-content:space-between; gap:.5rem; margin-bottom:.6rem; }
+    .flux-title b { font-size:.95rem; }
+    .live { display:inline-flex; align-items:center; gap:.35rem; font-size:12px; color:#34D399; }
+    .live i { width:8px; height:8px; border-radius:50%; background:#34D399; box-shadow:0 0 0 0 rgba(52,211,153,.6); animation:pulse-dot 2s infinite; }
+    @keyframes pulse-dot { 0%{box-shadow:0 0 0 0 rgba(52,211,153,.6)} 70%{box-shadow:0 0 0 8px rgba(52,211,153,0)} 100%{box-shadow:0 0 0 0 rgba(52,211,153,0)} }
+    .flux ol { list-style:none; margin:0; padding:0; }
+    .flux li { padding:.55rem 0; border-top:1px solid rgba(148,163,184,.14); margin:0; }
+    .flux li:first-child { border-top:0; }
+    .flux a { color:inherit; text-decoration:none; font-weight:600; font-size:.93rem; line-height:1.35; }
+    .flux a:hover { color:#38BDF8; }
+    .flux .meta { display:block; font-size:12px; opacity:.7; margin-top:.15rem; }
+    .flux .empty { font-size:.9rem; opacity:.7; }
+    .matrix { width:100%; border-collapse:collapse; font-size:.93rem; }
+    .matrix th, .matrix td { border:1px solid rgba(148,163,184,.2); padding:.6rem .7rem; text-align:left; vertical-align:top; }
+    .matrix th { background:rgba(56,189,248,.1); }
+    .matrix td:first-child { font-family:inherit; color:inherit; }
+    .matrix td.c { text-align:center; font-weight:700; color:#34D399; }
+    .updated { font-size:13px; opacity:.75; margin-top:.8rem; }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -38,28 +74,198 @@
     <section class="page-header grid-bg">
       <div class="container">
         <div class="crumb"><a href="index.html">Portfolio</a> • Izri Meziane • <b>Veilles</b></div>
-        <h1>Veille technologique</h1>
-        <p>Les sujets de cybersécurité que je suis pour rester à jour sur les menaces et les bonnes pratiques.</p>
+        <h1>Veilles technologiques et juridiques</h1>
+        <p>Deux veilles technologiques et deux veilles juridiques, choisies parce qu'elles touchent directement l'infrastructure que j'ai mise en place pour MMT dans mon dossier E6. Chaque veille a son flux d'actualité, mis à jour automatiquement chaque jour.</p>
+        <div class="veille-nav">
+          <a href="#tech-perimetre">🛡️ Sécurité du périmètre</a>
+          <a href="#tech-zerotrust">🧩 Zero Trust et segmentation</a>
+          <a href="#jur-rgpd">⚖️ RGPD et données de santé</a>
+          <a href="#jur-nis2">🇪🇺 Directive NIS 2</a>
+          <a href="#lien-e6">🔗 Lien avec l'E6</a>
+        </div>
       </div>
     </section>
 
+    <!-- ===================== VEILLES TECHNOLOGIQUES ===================== -->
     <section>
       <div class="container">
-        <div class="grid g-2">
-          <div class="card reveal">
-            <div class="card-head"><div class="icon-tile emoji" aria-hidden="true">🎣</div><div><small>Cybersécurité · juin 2026</small><span class="badge badge-info">Menace</span></div></div>
-            <h3>Les attaques par phishing en 2026</h3>
-            <p>Le phishing reste la principale menace en 2026, représentant plus de 80 % des cyberattaques. Les attaquants ciblent de plus en plus les entreprises via des e-mails imitant des services connus comme Microsoft ou Orange.</p>
-            <p><strong>Source :</strong> ANSSI</p>
-            <a class="more" href="https://www.cert.ssi.gouv.fr/cti/CERTFR-2026-CTI-002/" target="_blank" rel="noopener">Voir le rapport ANSSI →</a>
+        <div class="eyebrow">Veilles technologiques</div>
+        <h2 class="section-title">Ce qui change dans les techniques et les menaces</h2>
+
+        <article class="card veille reveal" id="tech-perimetre">
+          <div class="veille-head">
+            <div class="icon-tile emoji" aria-hidden="true">🛡️</div>
+            <div><span class="badge badge-info">Veille technologique 1</span>
+              <h2>Pare-feu et VPN : les attaques sur le périmètre du réseau</h2>
+              <small>Sources : CERT-FR, CERT Santé, ANSSI, presse spécialisée</small></div>
           </div>
-          <div class="card reveal">
-            <div class="card-head"><div class="icon-tile emoji" aria-hidden="true">🛡️</div><div><small>Cybersécurité · juin 2026</small><span class="badge badge-info">Architecture</span></div></div>
-            <h3>Zero Trust : le nouveau standard réseau</h3>
-            <p>Le modèle Zero Trust s'impose comme référence en sécurité réseau : aucun utilisateur ni équipement n'est considéré comme fiable par défaut, même à l'intérieur du réseau. Les entreprises migrent progressivement vers cette architecture.</p>
-            <p><strong>Sources :</strong> Microsoft, ANSSI</p>
-            <a class="more" href="https://www.digitemis.com/strategie-cybersecurite-2026-les-nouveaux-piliers-de-la-resilience/" target="_blank" rel="noopener">Voir l'analyse →</a>
+          <div class="veille-cols">
+            <div>
+              <h3>Le sujet</h3>
+              <p>Les pare-feu et les passerelles VPN sont les équipements qui font la jonction entre le réseau de l'entreprise et Internet. Ce sont aujourd'hui les premières cibles des attaquants : une seule faille non corrigée sur ces boîtiers permet d'entrer dans tout le réseau.</p>
+              <h3>Ce que je retiens de l'actualité</h3>
+              <ul>
+                <li>En 2026, les failles exploitées se sont enchaînées sur les grandes marques : Check Point, Stormshield, Ivanti, SonicWall, Citrix… Le CERT-FR a publié plusieurs alertes prioritaires.</li>
+                <li>Les attaques visent surtout les interfaces d'administration et les portails VPN laissés accessibles depuis Internet.</li>
+                <li>Corriger ne suffit pas toujours : il faut aussi vérifier les journaux pour voir si l'équipement a déjà été compromis.</li>
+              </ul>
+              <div class="e6-link">
+                <strong class="t">🔗 Lien avec mon E6 — Réalisation 2</strong>
+                <ul>
+                  <li><b>pfSense</b> : interface d'administration accessible uniquement depuis le LAN admin (10.4.2.0/29), jamais depuis le WAN, et mises à jour suivies.</li>
+                  <li><b>VPN OpenVPN</b> : certificats + identifiant, accès limité au VLAN 27.</li>
+                  <li><b>Snort</b> sur l'interface WAN : détecte et bloque les tentatives d'exploitation.</li>
+                  <li><b>Zabbix</b> : surveille pfSense et prévient en cas d'anomalie.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="flux" data-veille="tech-perimetre">
+              <div class="flux-title"><b>Flux d'actualité</b><span class="live"><i></i>mis à jour chaque jour</span></div>
+              <ol><li class="empty">Chargement…</li></ol>
+            </div>
           </div>
+        </article>
+
+        <article class="card veille reveal" id="tech-zerotrust">
+          <div class="veille-head">
+            <div class="icon-tile emoji" aria-hidden="true">🧩</div>
+            <div><span class="badge badge-info">Veille technologique 2</span>
+              <h2>Zero Trust et segmentation du réseau</h2>
+              <small>Sources : ANSSI (guide « Modèle Zero Trust »), IT-Connect, presse spécialisée</small></div>
+          </div>
+          <div class="veille-cols">
+            <div>
+              <h3>Le sujet</h3>
+              <p>Le modèle Zero Trust part d'un principe simple : on ne fait confiance à personne par défaut, même à l'intérieur du réseau. Chaque accès est vérifié, et le réseau est découpé en zones qui ne communiquent qu'avec ce dont elles ont besoin. Si un poste est infecté, l'attaquant ne peut pas se déplacer partout.</p>
+              <h3>Ce que je retiens de l'actualité</h3>
+              <ul>
+                <li>L'ANSSI recommande d'y aller progressivement, en complément de la défense en profondeur, pas de tout refaire d'un coup.</li>
+                <li>Pour une PME, les étapes concrètes sont : savoir qui accède à quoi, authentification forte, segmentation du réseau, puis contrôle des postes.</li>
+                <li>Le VPN classique est de plus en plus complété par du ZTNA, qui donne accès à une application précise plutôt qu'à tout le réseau.</li>
+              </ul>
+              <div class="e6-link">
+                <strong class="t">🔗 Lien avec mon E6 — Réalisations 1 et 2</strong>
+                <ul>
+                  <li><b>VLAN 27 / VLAN 37</b> : serveurs et postes clients séparés, règles pfSense entre les deux (Réa 1).</li>
+                  <li><b>LAN admin</b> en 10.4.2.0/29 : seul réseau qui peut administrer les équipements (Réa 1).</li>
+                  <li><b>Groupes AD et GPO</b> : chaque service n'accède qu'à son partage (Réa 1).</li>
+                  <li><b>DMZ</b> : les serveurs web ne peuvent pas joindre le réseau interne (Réa 2).</li>
+                  <li><b>VPN</b> limité au VLAN 27 ; piste d'amélioration : ajouter le MFA (Réa 2).</li>
+                </ul>
+              </div>
+            </div>
+            <div class="flux" data-veille="tech-zerotrust">
+              <div class="flux-title"><b>Flux d'actualité</b><span class="live"><i></i>mis à jour chaque jour</span></div>
+              <ol><li class="empty">Chargement…</li></ol>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== VEILLES JURIDIQUES ===================== -->
+    <section class="section-alt">
+      <div class="container">
+        <div class="eyebrow">Veilles juridiques</div>
+        <h2 class="section-title">Ce que la loi impose à un système d'information</h2>
+
+        <article class="card veille reveal" id="jur-rgpd">
+          <div class="veille-head">
+            <div class="icon-tile emoji" aria-hidden="true">⚖️</div>
+            <div><span class="badge badge-wip">Veille juridique 1</span>
+              <h2>RGPD et sécurité des données de santé</h2>
+              <small>Sources : CNIL, texte du RGPD (article 32), presse juridique</small></div>
+          </div>
+          <div class="veille-cols">
+            <div>
+              <h3>Le sujet</h3>
+              <p>Le RGPD oblige toute entreprise qui traite des données personnelles à les protéger avec des mesures de sécurité adaptées (article 32). MMT transporte des patients : elle manipule des données de santé, qui sont des données sensibles. En cas de fuite, l'entreprise doit prévenir la CNIL et peut être sanctionnée.</p>
+              <h3>Ce que je retiens de l'actualité</h3>
+              <ul>
+                <li>La CNIL sanctionne de plus en plus le manque de sécurité, pas seulement les problèmes de consentement.</li>
+                <li>Elle a renforcé son travail sur la santé, avec la HAS, et publié une recommandation sur les outils de cybersécurité conformes au RGPD.</li>
+                <li>La sécurité doit être pensée dès la conception (droits d'accès, journalisation, chiffrement).</li>
+              </ul>
+              <div class="e6-link">
+                <strong class="t">🔗 Lien avec mon E6 — Réalisations 1 et 2</strong>
+                <ul>
+                  <li><b>Active Directory</b> : comptes nominatifs et groupes par service, donc chacun n'accède qu'aux données dont il a besoin (Réa 1).</li>
+                  <li><b>GPO</b> : paramètres de sécurité appliqués à tous les postes (Réa 1).</li>
+                  <li><b>Artica</b> : filtrage web et journaux de navigation, à conserver pour une durée limitée (Réa 2).</li>
+                  <li><b>Zabbix + Snort</b> : détecter vite un incident pour pouvoir notifier la CNIL sous 72 h en cas de violation (Réa 2).</li>
+                </ul>
+              </div>
+            </div>
+            <div class="flux" data-veille="jur-rgpd">
+              <div class="flux-title"><b>Flux d'actualité</b><span class="live"><i></i>mis à jour chaque jour</span></div>
+              <ol><li class="empty">Chargement…</li></ol>
+            </div>
+          </div>
+        </article>
+
+        <article class="card veille reveal" id="jur-nis2">
+          <div class="veille-head">
+            <div class="icon-tile emoji" aria-hidden="true">🇪🇺</div>
+            <div><span class="badge badge-wip">Veille juridique 2</span>
+              <h2>Directive NIS 2 et loi « Résilience »</h2>
+              <small>Sources : ANSSI, Assemblée nationale, Sénat, presse juridique</small></div>
+          </div>
+          <div class="veille-cols">
+            <div>
+              <h3>Le sujet</h3>
+              <p>La directive européenne NIS 2 impose des règles de cybersécurité à beaucoup plus d'organisations qu'avant, dont le secteur de la santé et des transports : gestion des risques, détection des incidents, déclaration à l'ANSSI, sécurité des accès. En France, elle passe par le projet de loi « relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité ».</p>
+              <h3>Où en est-on (décembre 2026)</h3>
+              <ul>
+                <li>La France devait transposer la directive avant le 17 octobre 2024 : elle a pris deux ans de retard.</li>
+                <li>Le 8 juillet 2026, la Commission européenne a saisi la Cour de justice de l'UE contre la France pour non-transposition.</li>
+                <li>Le texte, déjà voté par le Sénat, a été adopté par l'Assemblée nationale le 17 novembre 2026, avec des modifications. La suite de la procédure est à suivre dans le flux.</li>
+              </ul>
+              <div class="e6-link">
+                <strong class="t">🔗 Lien avec mon E6 — Réalisations 1 et 2</strong>
+                <p style="margin:.2rem 0 .4rem">Selon sa taille, MMT ne sera pas forcément concernée directement, mais les mesures demandées sont celles que j'ai mises en place :</p>
+                <ul>
+                  <li><b>Supervision</b> continue avec Zabbix et <b>détection</b> des intrusions avec Snort (Réa 2).</li>
+                  <li><b>Segmentation</b> du réseau : VLAN et DMZ (Réa 1 et 2).</li>
+                  <li><b>Gestion des identités et des accès</b> : Active Directory, GPO, VPN avec certificats (Réa 1 et 2).</li>
+                  <li><b>Continuité de service</b> : deux contrôleurs de domaine, répartition de charge SKUDONET (Réa 1 et 2).</li>
+                </ul>
+              </div>
+            </div>
+            <div class="flux" data-veille="jur-nis2">
+              <div class="flux-title"><b>Flux d'actualité</b><span class="live"><i></i>mis à jour chaque jour</span></div>
+              <ol><li class="empty">Chargement…</li></ol>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== LIEN AVEC L'E6 ===================== -->
+    <section id="lien-e6">
+      <div class="container">
+        <div class="eyebrow">Lien avec mon dossier E6</div>
+        <h2 class="section-title">Quelle veille pour quelle réalisation</h2>
+        <div class="card reveal table-wrap" style="margin-top:1.2rem; overflow-x:auto">
+          <table class="matrix">
+            <thead>
+              <tr><th>Élément de mon infrastructure</th><th>Réalisation</th><th>Pare-feu / VPN</th><th>Zero Trust</th><th>RGPD</th><th>NIS 2</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>VLAN 27 / 37 et règles inter-VLAN (pfSense, switch Cisco)</td><td>Réa 1</td><td class="c">✓</td><td class="c">✓</td><td></td><td class="c">✓</td></tr>
+              <tr><td>Active Directory (AD-1, AD-2), groupes et OU</td><td>Réa 1</td><td></td><td class="c">✓</td><td class="c">✓</td><td class="c">✓</td></tr>
+              <tr><td>GPO (lecteur réseau, paramètres des postes)</td><td>Réa 1</td><td></td><td class="c">✓</td><td class="c">✓</td><td></td></tr>
+              <tr><td>Wi-Fi UniFi dans le VLAN 37</td><td>Réa 1</td><td></td><td class="c">✓</td><td></td><td></td></tr>
+              <tr><td>DMZ (SKUDONET, Web1, Web2)</td><td>Réa 2</td><td class="c">✓</td><td class="c">✓</td><td></td><td class="c">✓</td></tr>
+              <tr><td>VPN OpenVPN sur pfSense</td><td>Réa 2</td><td class="c">✓</td><td class="c">✓</td><td class="c">✓</td><td class="c">✓</td></tr>
+              <tr><td>Snort (détection d'intrusion)</td><td>Réa 2</td><td class="c">✓</td><td></td><td class="c">✓</td><td class="c">✓</td></tr>
+              <tr><td>Artica (proxy, filtrage, journaux)</td><td>Réa 2</td><td></td><td></td><td class="c">✓</td><td></td></tr>
+              <tr><td>Zabbix (supervision, alertes e-mail)</td><td>Réa 2</td><td class="c">✓</td><td></td><td class="c">✓</td><td class="c">✓</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="btns" style="margin-top:1.2rem">
+          <a class="btn btn-primary" href="projets-e6.html">Voir mes réalisations E6</a>
+          <a class="btn btn-ghost" href="IzriMezianeDossierE6.pdf" target="_blank" rel="noopener">Ouvrir le dossier E6 (PDF)</a>
         </div>
       </div>
     </section>
@@ -69,23 +275,11 @@
         <div class="eyebrow">Méthode</div>
         <h2 class="section-title">Comment je mène ma veille</h2>
         <div class="grid g-3" style="margin-top:1.5rem">
-          <div class="card reveal"><span class="label">1 · Collecter</span><h3>Sources fiables</h3><p>Bulletins du CERT-FR et de l'ANSSI, éditeurs (Microsoft) et sites spécialisés.</p></div>
-          <div class="card reveal"><span class="label">2 · Analyser</span><h3>Trier et comprendre</h3><p>Identifier l'impact concret pour une infrastructure comme celle de mes projets.</p></div>
-          <div class="card reveal"><span class="label">3 · Appliquer</span><h3>Mettre en pratique</h3><p>Relier la veille à mes configurations : filtrage pfSense, segmentation VLAN, droits AD.</p></div>
+          <div class="card reveal"><span class="label">1 · Collecter</span><h3>Flux automatiques</h3><p>Chaque jour, un script récupère les flux RSS du CERT-FR, du CERT Santé, de la CNIL, de l'ANSSI et de la presse spécialisée, et les classe par veille.</p></div>
+          <div class="card reveal"><span class="label">2 · Analyser</span><h3>Trier et comprendre</h3><p>Je garde ce qui concerne une infrastructure comme celle de MMT : équipements utilisés, obligations légales, nouvelles recommandations.</p></div>
+          <div class="card reveal"><span class="label">3 · Appliquer</span><h3>Mettre en pratique</h3><p>Je relie chaque information à mes configurations : règles pfSense, VLAN, droits AD, supervision Zabbix, détection Snort.</p></div>
         </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="cta-band reveal">
-          <h2>Échangeons sur ces sujets</h2>
-          <p>La cybersécurité vous intéresse aussi ? Écrivez-moi.</p>
-          <div class="btns">
-            <a class="btn btn-primary" href="contact.html">Me contacter</a>
-            <a class="btn btn-ghost" href="projets.html">Voir mes projets</a>
-          </div>
-        </div>
+        <p class="updated" id="flux-updated"></p>
       </div>
     </section>
   </main>
@@ -109,5 +303,44 @@
     </div>
   </footer>
   <script src="assets/main.js"></script>
+  <script>
+  (function () {
+    var MOIS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
+    function dateFr(s) {
+      if (!s) return '';
+      var p = s.split('-');
+      return p.length === 3 ? (+p[2]) + ' ' + MOIS[+p[1] - 1] + ' ' + p[0] : s;
+    }
+    function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; }
+    function render(data) {
+      document.querySelectorAll('.flux[data-veille]').forEach(function (box) {
+        var list = box.querySelector('ol'), items = (data.veilles || {})[box.dataset.veille] || [];
+        list.textContent = '';
+        if (!items.length) { list.appendChild(el('li', 'empty', 'Pas encore d’actualité pour cette veille.')); return; }
+        items.forEach(function (it) {
+          var li = el('li'), a = el('a', null, it.title);
+          a.href = it.link; a.target = '_blank'; a.rel = 'noopener';
+          li.appendChild(a);
+          li.appendChild(el('span', 'meta', [it.source, dateFr(it.date)].filter(Boolean).join(' · ')));
+          list.appendChild(li);
+        });
+      });
+      if (data.updated) {
+        var d = new Date(data.updated);
+        document.getElementById('flux-updated').textContent = 'Flux d’actualité mis à jour le ' +
+          d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) + ' à ' +
+          d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }) + '.';
+      }
+    }
+    fetch('data/veilles-flux.json?v=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(render)
+      .catch(function () {
+        document.querySelectorAll('.flux ol').forEach(function (l) {
+          l.textContent = ''; l.appendChild(el('li', 'empty', 'Le flux n’a pas pu être chargé. Réessayez plus tard.'));
+        });
+      });
+  })();
+  </script>
 </body>
 </html>
