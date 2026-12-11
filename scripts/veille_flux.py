@@ -65,10 +65,13 @@ KEYWORDS = {
                   "sonicwall", "ivanti", "stormshield", "palo alto", "check point", "citrix", "openvpn",
                   "snort", "windows server", "active directory", "zabbix", "proxmox", "glpi", "ubiquiti",
                   "unifi", "exchange", "routeur", "commutateur", "switch"],
-    "ZEROTRUST": ["zero trust", "ztna", "segmentation", "vlan", "mfa", "authentification", "moindre privilège",
+    "ZEROTRUST": ["zero trust", "ztna", "segmentation", "vlan", "mfa", "moindre privilège",
                   "microsegmentation", "sase"],
     "NIS2": ["nis 2", "nis2", "résilience", "directive", "monespacenis2"],
 }
+
+# Articles sans intérêt pour la veille (agenda, rediffusions…)
+EXCLUDE = ["ordre du jour", "rediffusion", "webinaire", "journée rgpd", "séance plénière", "recrute", "guide complet de conformité pour 2025"]
 
 UA = "Mozilla/5.0 (veille portfolio BTS SIO; +https://github.com/)"
 
@@ -130,6 +133,8 @@ def parse_feed(data, default_source):
         source = default_source
         if "source" in f and (f["source"].text or "").strip():
             source = f["source"].text.strip()
+            if source.lower().startswith("rss"):
+                source = default_source
             # Google Actualités ajoute « - Source » à la fin du titre
             title = re.sub(r"\s+-\s+" + re.escape(source) + r"$", "", title)
         if summary and title and summary.startswith(title[:40]):
@@ -160,6 +165,7 @@ def main():
             if kw:
                 words = KEYWORDS[kw]
                 items = [i for i in items if any(w in (i["title"] + " " + i["summary"]).lower() for w in words)]
+            items = [i for i in items if not any(x in i["title"].lower() for x in EXCLUDE)]
             found.extend(items)
 
         seen, uniq = set(), []
