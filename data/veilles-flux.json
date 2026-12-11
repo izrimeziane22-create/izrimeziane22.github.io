@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-11T08:00:00Z",
+ "veilles": {
+  "tech-perimetre": [
+   {"title": "SonicWall : la vulnérabilité CVE-2026-19868 de SonicOS est exploitée", "link": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-sonicwall-av26-1133", "date": "2026-11-06", "source": "Centre canadien pour la cybersécurité", "summary": "Faille du pare-feu SonicOS ajoutée au catalogue des vulnérabilités exploitées de la CISA."},
+   {"title": "CERTFR-2026-ALE-013 : trois vulnérabilités Ivanti Connect Secure exploitées", "link": "https://ayinedjimi-consultants.fr/news/ivanti-connect-secure-cert-fr-3-failles-exploitees-certfr-2026-ale-013", "date": "2026-11-02", "source": "Ayi NEDJIMI Consultants", "summary": "Alerte prioritaire du CERT-FR sur des passerelles VPN Ivanti."},
+   {"title": "Zero-day F5 et Citrix : corriger les appliances réseau", "link": "https://tech-insider.org/zero-day-f5-citrix-corriger-appliances-reseau-2026/", "date": "2026-09-28", "source": "Tech Insider", "summary": "Passerelles VPN, ADC et pare-feu de périmètre visés par des zero-days."},
+   {"title": "Stormshield SNS : faille RCE sans authentification (CERTFR-2026-ALS-006)", "link": "https://ayinedjimi-consultants.fr/news/stormshield-sns-rce-sans-auth-cvss-9-1-certfr-als-006", "date": "2026-05-26", "source": "Ayi NEDJIMI Consultants", "summary": "Pare-feu exposant l'interface d'administration ou le portail VPN SSL sur Internet."}
+  ],
+  "tech-zerotrust": [
+   {"title": "Modèle Zero Trust : les fondamentaux (ANSSI)", "link": "https://cyber.gouv.fr/sites/default/files/document/anssi-fondamentaux-zero-trust-v1.0.pdf", "date": "2025-06-20", "source": "ANSSI", "summary": "Guide de l'ANSSI pour mettre en œuvre le Zero Trust progressivement, en défense en profondeur."},
+   {"title": "Zero Trust pour PME et ETI : mise en œuvre en 2026", "link": "https://ayinedjimi-consultants.fr/articles/zero-trust-pme-eti-implementation-2026", "date": "", "source": "Ayi NEDJIMI Consultants", "summary": "Cartographie des accès, authentification forte, segmentation du réseau, contrôle des terminaux."},
+   {"title": "Architecture Zero Trust : pourquoi chaque entreprise en a besoin en 2026", "link": "https://tech-insider.org/fr/architecture-zero-trust-pourquoi-chaque-entreprise-en-a-besoin-en-2026/", "date": "", "source": "Tech Insider", "summary": "Découpage du réseau en zones isolées qui ne communiquent qu'avec le strict nécessaire."}
+  ],
+  "jur-rgpd": [
+   {"title": "Rapport annuel : le bilan et les actions marquantes de la CNIL en 2025", "link": "https://cnil.fr/fr/node/168494", "date": "", "source": "CNIL", "summary": "La sécurité des données est une obligation de l'article 32 du RGPD."},
+   {"title": "Numérique en santé : la CNIL et la HAS s'engagent pour renforcer les bonnes pratiques", "link": "https://cnil.fr/fr/actualites?page=2", "date": "2026-03-11", "source": "CNIL", "summary": ""},
+   {"title": "La CNIL publie une recommandation sur les solutions de cybersécurité conformes au RGPD", "link": "https://www.cnil.fr/fr/actualites?page=2", "date": "2026-03-09", "source": "CNIL", "summary": ""}
+  ],
+  "jur-nis2": [
+   {"title": "L'Assemblée adopte enfin le projet de loi cybersécurité (NIS 2, REC, DORA)", "link": "https://www.dalloz-actualite.fr/flash/l-assemblee-adopte-enfin-projet-de-loi-cybersecurite", "date": "2026-11-18", "source": "Dalloz actualité", "summary": "Adoption avec deux ans de retard du projet de loi résilience."},
+   {"title": "NIS2 : l'Assemblée adopte enfin la transposition, et la réécrit", "link": "https://www.journaldunet.com/cybersecurite/1557881-nis2-l-assemblee-adopte-enfin-la-transposition-et-la-reecrit", "date": "", "source": "Journal du Net", "summary": ""},
+   {"title": "La transposition de NIS2 à l'ordre du jour de l'Assemblée nationale", "link": "https://next.ink/brief-article/alleluia-la-transposition-de-nis2-est-enfin-a-lordre-du-jour-de-lassemblee-nationale/", "date": "2026-09-23", "source": "Next", "summary": ""},
+   {"title": "NIS2 en France : la Commission saisit la CJUE pour non-transposition", "link": "https://www.openkritis.de/eu/eu-nis-2-france.html", "date": "2026-07-08", "source": "OpenKRITIS", "summary": ""}
+  ]
+ }
+}
