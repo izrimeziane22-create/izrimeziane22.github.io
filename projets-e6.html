@@ -39,7 +39,7 @@
       <div class="container">
         <div class="crumb"><a href="index.html">Portfolio</a> • Izri Meziane • <b>Projets E6</b></div>
         <h1>Projets scolaires E6</h1>
-        <p>Deux projets réalisés dans l'infrastructure fictive MMT, montée avec mon binôme.</p>
+        <p>Deux réalisations menées dans l’infrastructure de Méditerranée Médical Transport (MMT), présentées dans mon dossier E6.</p>
       </div>
     </section>
 
@@ -47,42 +47,47 @@
       <div class="container">
         <div class="grid g-2">
           <div class="card reveal">
-            <div class="card-head"><div class="icon-tile"><img src="img/pfSense.svg" alt="pfSense" loading="lazy"></div><div><small>Projet 01</small><span class="badge badge-ok">Terminé</span></div></div>
-            <h3>Sécurisation réseau avec pfSense</h3>
-            <p><strong>Contexte :</strong> projet scolaire BTS SIO mené dans l'infrastructure fictive MMT créée avec mon binôme.</p>
+            <div class="card-head"><div class="icon-tile"><img src="img/AD1.png" alt="Active Directory" loading="lazy"></div><div><small>Réalisation 1</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>VLAN, Active Directory, GPO et Wi-Fi UniFi</h3>
+            <p><strong>Contexte :</strong> MMT avait un réseau plat, sans domaine ni gestion centralisée. Il fallait poser les bases d’une infrastructure propre et sécurisée.</p>
             <p><strong>Actions réalisées :</strong></p>
             <ul>
-              <li>Création des VLAN 27 Serveurs 192.168.27.0/24 et VLAN 37 Clients 192.168.37.0/24</li>
-              <li>Alias pfSense et règles de filtrage inter-VLAN selon le principe du moindre privilège</li>
-              <li>Flux Active Directory autorisés uniquement entre AD1 et AD2</li>
-              <li>Blocage de l'accès administrateur depuis le VLAN utilisateurs</li>
-              <li>NAT sortant automatique, validé par des tests et la lecture des journaux du pare-feu</li>
+              <li>Segmentation en VLAN sur pfSense et le switch Cisco Catalyst 1200 : VLAN 27 serveurs (192.168.27.0/24), VLAN 37 clients (192.168.37.0/24), trunk 802.1Q, LAN admin 10.4.2.0/29</li>
+              <li>DHCP du VLAN 37 et règles de filtrage entre les VLAN</li>
+              <li>Domaine MMT.local avec deux contrôleurs : AD-1 (192.168.27.1) et AD-2 (192.168.27.2)</li>
+              <li>Unités d’organisation et groupes par service</li>
+              <li>GPO : lecteur réseau automatique et fond d’écran imposé</li>
+              <li>Wi-Fi : contrôleur UniFi (192.168.27.6) et borne U7 Lite en PoE (192.168.27.106) dans le VLAN 37</li>
             </ul>
             <p><strong>Outils :</strong></p>
-            <div class="tags"><span class="tag">pfSense</span><span class="tag">Proxmox</span><span class="tag">NETGEAR GS308E</span><span class="tag">Active Directory</span></div>
-            <p><strong>Compétences :</strong> sécuriser un réseau et maîtriser les flux ; administrer une infrastructure virtualisée ; appliquer une politique de filtrage adaptée aux besoins métiers.</p>
+            <div class="tags"><span class="tag">pfSense</span><span class="tag">Cisco Catalyst 1200</span><span class="tag">Windows Server</span><span class="tag">Active Directory</span><span class="tag">GPO</span><span class="tag">UniFi</span><span class="tag">Proxmox</span></div>
+            <p><strong>Compétences :</strong> concevoir un réseau segmenté ; installer et configurer des services d’annuaire ; assurer la continuité de service ; gérer les postes avec des stratégies de groupe ; déployer un réseau sans fil géré.</p>
           </div>
           <div class="card reveal">
-            <div class="card-head"><div class="icon-tile"><img src="img/zabbix.svg.svg" alt="Zabbix" loading="lazy"></div><div><small>Projet 02</small><span class="badge badge-ok">Terminé</span></div></div>
-            <h3>Supervision et gestion de parc : Zabbix &amp; GLPI</h3>
-            <p><strong>Contexte :</strong> même environnement MMT, avec une supervision et une gestion de parc pensées pour une exploitation réaliste.</p>
+            <div class="card-head"><div class="icon-tile"><img src="img/pfSense.svg" alt="pfSense" loading="lazy"></div><div><small>Réalisation 2</small><span class="badge badge-ok">Terminé</span></div></div>
+            <h3>DMZ, VPN, Snort, Artica et supervision Zabbix</h3>
+            <p><strong>Contexte :</strong> une fois le réseau interne en place, il fallait le protéger, publier un site web sans exposer le réseau interne et surveiller les équipements.</p>
             <p><strong>Actions réalisées :</strong></p>
             <ul>
-              <li>Déploiement de Zabbix sur une VM Proxmox (192.168.27.4)</li>
-              <li>Supervision d'AD1, AD2, pfSense et du switch via agent Zabbix et SNMP</li>
-              <li>Alertes : disque &gt; 85 %, CPU élevé, perte de ping &gt; 2 minutes</li>
-              <li>Notifications mail via Exchange</li>
-              <li>GLPI sur VM Proxmox (192.168.27.3) avec profils Admin, Technicien et Utilisateur</li>
-              <li>Inventaire du parc et cycle de ticket validé de bout en bout</li>
+              <li>DMZ sur l’interface igc2 (192.168.47.0/24), isolée du réseau interne</li>
+              <li>Répartition de charge SKUDONET (192.168.47.4) entre Web1 et Web2, sur une VM Hyper-V imbriquée dans Proxmox</li>
+              <li>VPN OpenVPN sur pfSense avec autorité de certification et certificats utilisateurs</li>
+              <li>Détection d’intrusion Snort sur l’interface WAN</li>
+              <li>Proxy et filtrage web Artica (192.168.27.7)</li>
+              <li>Supervision Zabbix (192.168.27.4) d’AD-1, AD-2 et pfSense, avec alertes par e-mail via Exchange</li>
             </ul>
             <p><strong>Outils :</strong></p>
-            <div class="tags"><span class="tag">Zabbix 7.0.27</span><span class="tag">GLPI</span><span class="tag">Proxmox</span><span class="tag">Exchange</span></div>
-            <p><strong>Compétences :</strong> superviser les services et anticiper les incidents ; gérer le patrimoine et l'inventaire ; assurer un suivi opérationnel avec la gestion des tickets.</p>
+            <div class="tags"><span class="tag">pfSense</span><span class="tag">SKUDONET</span><span class="tag">Hyper-V</span><span class="tag">OpenVPN</span><span class="tag">Snort</span><span class="tag">Artica</span><span class="tag">Zabbix</span></div>
+            <p><strong>Compétences :</strong> mettre en place une DMZ et des règles de filtrage ; assurer la haute disponibilité d’un service web ; sécuriser les accès distants ; détecter les intrusions ; superviser les ressources du système d’information.</p>
           </div>
         </div>
         <div class="download reveal" style="margin-top:1.5rem">
-          <div><strong>📄 Dossier E6 complet</strong><span>🛠️ Dossier en cours de finalisation</span></div>
+          <div><strong>📄 Dossier E6 complet</strong><span>Schéma, présentation des équipements, contexte MMT et détail des deux réalisations</span></div>
           <a class="btn btn-primary" href="IzriMezianeDossierE6.pdf" target="_blank" rel="noopener">Consulter le dossier E6</a>
+        </div>
+        <div class="btns" style="margin-top:1rem">
+          <a class="btn btn-ghost" href="infrastructure.html">Voir le schéma de l’infrastructure</a>
+          <a class="btn btn-ghost" href="veilles.html#lien-e6">Mes veilles liées à l’E6</a>
         </div>
       </div>
     </section>
