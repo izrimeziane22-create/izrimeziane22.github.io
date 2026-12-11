@@ -56,15 +56,15 @@
               <div class="node"><b>VLAN 27 · Serveurs</b><span>192.168.27.0/24</span></div>
               <div class="node"><b>VLAN 37 · Clients</b><span>192.168.37.0/24</span></div>
               <div class="link">│</div>
-              <div class="node"><b>Proxmox</b><span>AD1 · AD2 · GLPI · Zabbix</span></div>
+              <div class="node"><b>Proxmox</b><span>AD1 · AD2 · GLPI · Zabbix · XiVO · UniFi · Artica</span></div>
             </div>
           </div>
           <div class="content">
             <div><span class="badge badge-ok">Terminé</span></div>
             <h3 style="font-size:1.5rem">Infrastructure réseau MMT</h3>
-            <small class="mono" style="color:var(--muted)">Projet scolaire E6 · en binôme</small>
-            <p>Une infrastructure d'entreprise fictive complète : segmentation en VLAN, filtrage au moindre privilège avec pfSense, annuaire Active Directory redondé, supervision Zabbix et gestion de parc GLPI, le tout virtualisé sur Proxmox.</p>
-            <div class="tags"><span class="tag">pfSense</span><span class="tag">VLAN</span><span class="tag">Active Directory</span><span class="tag">GLPI</span><span class="tag">Zabbix</span><span class="tag">Exchange</span><span class="tag">Proxmox</span></div>
+            <small class="mono" style="color:var(--muted)">Projet scolaire E6 · 2 réalisations</small>
+            <p>L'infrastructure complète de MMT : segmentation en VLAN avec pfSense et un switch Cisco, annuaire Active Directory redondé et GPO, Wi-Fi UniFi, DMZ avec répartition de charge, VPN, détection d'intrusion Snort, proxy Artica et supervision Zabbix, le tout virtualisé sur Proxmox.</p>
+            <div class="tags"><span class="tag">pfSense</span><span class="tag">Cisco</span><span class="tag">VLAN</span><span class="tag">Active Directory</span><span class="tag">UniFi</span><span class="tag">DMZ</span><span class="tag">Snort</span><span class="tag">Zabbix</span><span class="tag">Proxmox</span></div>
             <div class="btns" style="margin-top:0.8rem">
               <a class="btn btn-primary" href="projets-e6.html">Voir le projet E6</a>
               <a class="btn btn-ghost" href="IzriMezianeDossierE6.pdf" target="_blank" rel="noopener">📄 Dossier E6</a>
@@ -134,13 +134,6 @@
             <div class="tags"><span class="tag">XiVO</span><span class="tag">VoIP</span><span class="tag">SIP</span></div>
             <a class="more" href="procedure%20xivo%20utilisation.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
           </div>
-          <div class="card reveal" data-cat="utilisation securite">
-            <div class="card-head"><div class="icon-tile"><img src="img/Artica.jpg" alt="Procédure Artica Proxy" loading="lazy"></div><div><small>Utilisation</small><span class="badge badge-ok">Terminé</span></div></div>
-            <h3>Procédure Artica Proxy</h3>
-            <p>Utilisation du proxy Artica : règles de filtrage web et suivi de la navigation.</p>
-            <div class="tags"><span class="tag">Artica</span><span class="tag">Proxy</span><span class="tag">Filtrage web</span></div>
-            <a class="more" href="procedure%20artica.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
-          </div>
           <div class="card reveal" data-cat="installation systemes">
             <div class="card-head"><div class="icon-tile"><img src="img/AD1.png" alt="Installation Active Directory — AD1" loading="lazy"></div><div><small>Installation</small><span class="badge badge-ok">Terminé</span></div></div>
             <h3>Installation Active Directory — AD1</h3>
@@ -174,7 +167,7 @@
             <h3>Installation XiVO</h3>
             <p>Installation du serveur de téléphonie IP XiVO.</p>
             <div class="tags"><span class="tag">XiVO</span><span class="tag">VoIP</span><span class="tag">Linux</span></div>
-            <a class="more" href="install/IzriMezianeE6ProcedureXivo.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
+            <a class="more" href="procedure%20xivo%20installation.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
           </div>
           <div class="card reveal" data-cat="installation systemes">
             <div class="card-head"><div class="icon-tile"><img src="img/Exchange.svg.svg" alt="Installation Exchange" loading="lazy"></div><div><small>Installation</small><span class="badge badge-ok">Terminé</span></div></div>
@@ -197,12 +190,19 @@
             <div class="tags"><span class="tag">Zabbix</span><span class="tag">Linux</span></div>
             <a class="more" href="install/IzriMezianeE6Procedurezabbix.pdf" target="_blank" rel="noopener">📄 Ouvrir le PDF →</a>
           </div>
+          <div class="card reveal" data-cat="installation reseau">
+            <div class="card-head"><div class="icon-tile emoji" aria-hidden="true">📶</div><div><small>Installation</small><span class="badge badge-wip">En cours</span></div></div>
+            <h3>Contrôleur et Wi-Fi UniFi</h3>
+            <p>Contrôleur UniFi Network sur Proxmox, réseau du VLAN 37 et adoption de la borne U7 Lite en PoE.</p>
+            <div class="tags"><span class="tag">UniFi</span><span class="tag">Wi-Fi</span><span class="tag">VLAN</span><span class="tag">PoE</span></div>
+            <span class="more" style="opacity:.7">📝 PDF bientôt disponible</span>
+          </div>
         </div>
 
         <div class="stats" style="margin-top:3rem">
-          <div class="stat reveal"><strong>16</strong><span>Procédures techniques</span></div>
+          <div class="stat reveal"><strong>15</strong><span>Procédures techniques</span></div>
           <div class="stat reveal"><strong>8</strong><span>Procédures d'installation</span></div>
-          <div class="stat reveal"><strong>8</strong><span>Procédures d'utilisation</span></div>
+          <div class="stat reveal"><strong>7</strong><span>Procédures d'utilisation</span></div>
           <div class="stat reveal"><strong>17</strong><span>Technologies manipulées</span></div>
         </div>
       </div>
