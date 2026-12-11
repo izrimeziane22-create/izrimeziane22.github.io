@@ -1,27 +1,181 @@
 {
- "updated": "2026-12-11T08:00:00Z",
+ "updated": "2026-12-11T08:42:57Z",
  "veilles": {
   "tech-perimetre": [
-   {"title": "SonicWall : la vulnérabilité CVE-2026-19868 de SonicOS est exploitée", "link": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-sonicwall-av26-1133", "date": "2026-11-06", "source": "Centre canadien pour la cybersécurité", "summary": "Faille du pare-feu SonicOS ajoutée au catalogue des vulnérabilités exploitées de la CISA."},
-   {"title": "CERTFR-2026-ALE-013 : trois vulnérabilités Ivanti Connect Secure exploitées", "link": "https://ayinedjimi-consultants.fr/news/ivanti-connect-secure-cert-fr-3-failles-exploitees-certfr-2026-ale-013", "date": "2026-11-02", "source": "Ayi NEDJIMI Consultants", "summary": "Alerte prioritaire du CERT-FR sur des passerelles VPN Ivanti."},
-   {"title": "Zero-day F5 et Citrix : corriger les appliances réseau", "link": "https://tech-insider.org/zero-day-f5-citrix-corriger-appliances-reseau-2026/", "date": "2026-09-28", "source": "Tech Insider", "summary": "Passerelles VPN, ADC et pare-feu de périmètre visés par des zero-days."},
-   {"title": "Stormshield SNS : faille RCE sans authentification (CERTFR-2026-ALS-006)", "link": "https://ayinedjimi-consultants.fr/news/stormshield-sns-rce-sans-auth-cvss-9-1-certfr-als-006", "date": "2026-05-26", "source": "Ayi NEDJIMI Consultants", "summary": "Pare-feu exposant l'interface d'administration ou le portail VPN SSL sur Internet."}
+   {
+    "title": "Faille d’IIS, 3e correctif en 3 jours, mais il ne protège toujours pas les applications à formulaire de connexion",
+    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQb2xtLUFfTGxHbTFSVThfb2FVNUR6aDRMNkZaU1RXbVFJWkJ4R1hYeGJnVGhzM19XNlhKclVyZnNQWWlOb0xUYWVFYUlLaEZ6OXpneU9RblhBRG9JdS1mVG1Ub1Fkek1VRzBGVTBLNzREQlJYWENXcDJpZDlpdi1yTHBTYklEdnROMTVwTzB2UW9FajloTkF0TW9saXdUWlc2ZUZ1aS1ZTEhnTHVCOVJJRV9FYzlBSTZ3a2J2MnBIM1BxVzBqall5UDdISUc3dEZOcDZDTkRqNldjb2RBeG9TN2lRTk0tN01xQU1GNmE4YUZTNE9TTEFIbmt3TktUUTMtMklfTjhzR2ZpeVJTdUE3Qk55dmdQMnJ5?oc=5",
+    "date": "2026-12-11",
+    "source": "it social",
+    "summary": ""
+   },
+   {
+    "title": "CVE-2026-0342 : PAN-OS SAML Faille de Déni de Service",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQjMyQ21qMGlFaUtxSGVPMi1tcm5Ga3lEZWhQd1N0QVNtbVI5cVk1UFlCZW5waE41bG05TTRqbi1kTjY2Ym5sNWdCRWxVbWh4Z2xITXBiOEpXOFdiSnlGQjhPbTFzNDFCQ21HNnpXWDRkamRBbVdocGE0dmFXX3NzQ1Fac1RtaVUwSThudm1uLVhlQ0M1emRmQ3RaOXAzQ2p6eG5jMFVSWXFWNzV2M3poZE1KRnlxYU9ZV1dOOUtKWVA2UFFTc0xzUFRDaDZTNF9MelZxc1hlTVZQekFBQ192cndUZ2RBdXRoUzVwaURjMU41dGNE?oc=5",
+    "date": "2026-12-10",
+    "source": "SOC Prime",
+    "summary": ""
+   },
+   {
+    "title": "Faille .NET NemesIIS CVE-2026-142748 : correctif du 8 décembre, serveurs IIS attaqués",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSy1iOV9wX0NQaVpzSzZ3UkNBWlZsR25BeGxoaWpCY0lWeHVGVmNrRDl5dkNrdURkdzM2Y1VSTm5Ya011bGhHNkV2TnBXSE5HWUY0bWFwNWRiUk8tVzBkYVZEd0Nra0JfempkcXhycWZUQVQ0UEdmOE1mcDZaUUZ2b05R?oc=5",
+    "date": "2026-12-10",
+    "source": "dpo partage",
+    "summary": ""
+   },
+   {
+    "title": "WatchGuard - CVE-2026-133164",
+    "link": "https://cyberveille.esante.gouv.fr/alertes/watchguard-cve-2026-133164-2026-12-10",
+    "date": "2026-12-10",
+    "source": "CERT Santé",
+    "summary": "Il s'agit d'une vulnérabilité dans le démon IKE (iked) de WatchGuard Fireware OS . Fireware OS est le système d'exploitation des pare-feu WatchGuard Firebox. Il fournit le filtrage..."
+   },
+   {
+    "title": "Cisco - CVE-2026-131530",
+    "link": "https://cyberveille.esante.gouv.fr/alertes/cisco-cve-2026-131530-2026-12-10",
+    "date": "2026-12-10",
+    "source": "CERT Santé",
+    "summary": "Il s'agit d'une vulnérabilité dans le moteur Anti-Spam de Cisco AsyncOS pour Cisco Secure Email Gateway. Cisco Secure Email Gateway est une passerelle de messagerie, anciennement..."
+   },
+   {
+    "title": "Palo Alto Networks - CVE-2026-0342",
+    "link": "https://cyberveille.esante.gouv.fr/alertes/palo-alto-networks-cve-2026-0342-2026-12-10",
+    "date": "2026-12-10",
+    "source": "CERT Santé",
+    "summary": "Il s'agit d'une vulnérabilité dans la fonction d' authentification SAML de PAN-OS . PAN-OS est le système d'exploitation des pare-feu Palo Alto Networks des séries PA et VM et de la..."
+   }
   ],
   "tech-zerotrust": [
-   {"title": "Modèle Zero Trust : les fondamentaux (ANSSI)", "link": "https://cyber.gouv.fr/sites/default/files/document/anssi-fondamentaux-zero-trust-v1.0.pdf", "date": "2025-06-20", "source": "ANSSI", "summary": "Guide de l'ANSSI pour mettre en œuvre le Zero Trust progressivement, en défense en profondeur."},
-   {"title": "Zero Trust pour PME et ETI : mise en œuvre en 2026", "link": "https://ayinedjimi-consultants.fr/articles/zero-trust-pme-eti-implementation-2026", "date": "", "source": "Ayi NEDJIMI Consultants", "summary": "Cartographie des accès, authentification forte, segmentation du réseau, contrôle des terminaux."},
-   {"title": "Architecture Zero Trust : pourquoi chaque entreprise en a besoin en 2026", "link": "https://tech-insider.org/fr/architecture-zero-trust-pourquoi-chaque-entreprise-en-a-besoin-en-2026/", "date": "", "source": "Tech Insider", "summary": "Découpage du réseau en zones isolées qui ne communiquent qu'avec le strict nécessaire."}
+   {
+    "title": "UserLock : MFA sur Windows et contrôle des sessions Active Directory",
+    "link": "https://www.it-connect.fr/userlock-mfa-sessions-active-directory/",
+    "date": "2026-12-10",
+    "source": "IT-Connect",
+    "summary": "UserLock ajoute à l'Active Directory la limite de sessions simultanées, des restrictions d'accès, le MFA global y compris à l'ouverture de session Windows. Le post UserLock : MFA sur Windows et contrôle des sessions…"
+   },
+   {
+    "title": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
+    "link": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
+    "date": "2026-12-09",
+    "source": "IT-Connect",
+    "summary": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveurs…"
+   },
+   {
+    "title": "Performances et sécurité à l'ère du Zero Trust, la nouvelle ère des accès distants",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmFaZUFrYnd2eDQtVHJYSVdfcWNvaVBkal9qNERRdDF6UmllcHNXbFhSaTJrZnFOQVcyTTlENzRSVXRZd3YyZ0FWbVVQMmpwNzNXdTAwbGw2ZHhZcFFtVElsZ1VTR25YOXd3NWl1djFVOE0wZHVUWFhRZ21xWkg3NVFPd2hwSFBMcU1yWnMtYXNadUxjV1MtM1dfUGRjeGg4WHhTVXI2bjN5OG5CT3o2VHp4TGlpaXRnVWlaMA?oc=5",
+    "date": "2026-11-08",
+    "source": "Le Monde Informatique",
+    "summary": ""
+   },
+   {
+    "title": "Top 10 des solutions ZTNA: évaluations, taille et tarification",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlbjQ4S1FZV1doM2NxSFVUZHhvOW5RQ1lEWGk0SHlRTGlFWXVyU3EtLVZGZzNTd1ZHNHZaSlJDVDM2QW5KY3ZaRktyU3Vqd1RUeEE?oc=5",
+    "date": "2026-11-04",
+    "source": "AIMultiple",
+    "summary": ""
+   },
+   {
+    "title": "Top 8 des outils de segmentation réseau",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nSUM0eVF3UnZEZk02WXVRLTZNX1VvRW1CWVFvTG5IMkx1VzhjQmQwTXpHNWhJTG1nNjhiamtYaGdDcUo2QWxIOGFnS2V3UEp3bDNhSEY5MWs1RjFHTjExX2pB?oc=5",
+    "date": "2026-11-03",
+    "source": "AIMultiple",
+    "summary": ""
+   },
+   {
+    "title": "Zero Trust : la doctrine de sécurité des grandes entreprises est-elle vraiment applicable dans une PME de 20 personnes ?",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSGpCSmItcGpKa2hxT19URl9PeGd0WEFCeGhhRC1jVFBHU0RMbTNMOGlnNzJrTTZ5QW9JNjFFZFNLSkthQjhEb2xJYWNCdjBxWWdVclNIRVIwT2F2cEpPaklDMkZUU2hJNGZSSUc0Wl9iaWYwUTFWUnRyc21PMHQxNGUyTWNpXzlJU1NNcmJ3bHBiNVdVZkpLSkF0Z25jcWtPYjJjekJia0pJalB4eTlabF9aTUdyS3NicU5YTllYMEZrcDdpVVlDbXc4UXlQaE1IbnBQNDZPdlFPaTlCVDNQLXJBb2RyX0k2M05hQjNPVlg?oc=5",
+    "date": "2026-10-26",
+    "source": "Clubic.com",
+    "summary": ""
+   }
   ],
   "jur-rgpd": [
-   {"title": "Rapport annuel : le bilan et les actions marquantes de la CNIL en 2025", "link": "https://cnil.fr/fr/node/168494", "date": "", "source": "CNIL", "summary": "La sécurité des données est une obligation de l'article 32 du RGPD."},
-   {"title": "Numérique en santé : la CNIL et la HAS s'engagent pour renforcer les bonnes pratiques", "link": "https://cnil.fr/fr/actualites?page=2", "date": "2026-03-11", "source": "CNIL", "summary": ""},
-   {"title": "La CNIL publie une recommandation sur les solutions de cybersécurité conformes au RGPD", "link": "https://www.cnil.fr/fr/actualites?page=2", "date": "2026-03-09", "source": "CNIL", "summary": ""}
+   {
+    "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
+    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
+    "date": "2026-12-10",
+    "source": "RSS - Actualités CNIL",
+    "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:"
+   },
+   {
+    "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+    "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+    "date": "2026-12-10",
+    "source": "RSS - Actualités CNIL",
+    "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses…"
+   },
+   {
+    "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+    "link": "https://www.cnil.fr/fr/paname",
+    "date": "2026-12-08",
+    "source": "RSS - Actualités CNIL",
+    "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit…"
+   },
+   {
+    "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+    "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+    "date": "2026-12-04",
+    "source": "RSS - Actualités CNIL",
+    "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à…"
+   },
+   {
+    "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
+    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+    "date": "2026-12-03",
+    "source": "RSS - Actualités CNIL",
+    "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:"
+   },
+   {
+    "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+    "link": "https://www.cnil.fr/fr/air2026",
+    "date": "2026-12-03",
+    "source": "RSS - Actualités CNIL",
+    "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16&nbsp;novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences."
+   }
   ],
   "jur-nis2": [
-   {"title": "L'Assemblée adopte enfin le projet de loi cybersécurité (NIS 2, REC, DORA)", "link": "https://www.dalloz-actualite.fr/flash/l-assemblee-adopte-enfin-projet-de-loi-cybersecurite", "date": "2026-11-18", "source": "Dalloz actualité", "summary": "Adoption avec deux ans de retard du projet de loi résilience."},
-   {"title": "NIS2 : l'Assemblée adopte enfin la transposition, et la réécrit", "link": "https://www.journaldunet.com/cybersecurite/1557881-nis2-l-assemblee-adopte-enfin-la-transposition-et-la-reecrit", "date": "", "source": "Journal du Net", "summary": ""},
-   {"title": "La transposition de NIS2 à l'ordre du jour de l'Assemblée nationale", "link": "https://next.ink/brief-article/alleluia-la-transposition-de-nis2-est-enfin-a-lordre-du-jour-de-lassemblee-nationale/", "date": "2026-09-23", "source": "Next", "summary": ""},
-   {"title": "NIS2 en France : la Commission saisit la CJUE pour non-transposition", "link": "https://www.openkritis.de/eu/eu-nis-2-france.html", "date": "2026-07-08", "source": "OpenKRITIS", "summary": ""}
+   {
+    "title": "Loi Résilience NIS2 : seuils et prestataires au Sénat (2026)",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRU94UWl5UUFJMzRDRWVfU1g3WUs1dF9pMy0tZ0ZXWmNzLUkxZEJXbzJwanN2Yk43WEc3RXhScTZFUEV5V3RoZTMzbUtNdFJWMHZLS2x1UFpFZksybkJxWHhpSU95VlRHMFhtdjNKdFpDZXBLSUM3MGRYZ1RrZFNIaWdDaGZiOTVJWnpv?oc=5",
+    "date": "2026-12-05",
+    "source": "dpo partage",
+    "summary": ""
+   },
+   {
+    "title": "NIS2 : guide complet de conformité pour 2025",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTXVZWXE1YklMcF9CR2thVlJ0cWM3RC15X1lYbXpRczQtUDROVEtGUVNYOVc4X21GaWxKMkVOVGwtSlo0VW1iZk9xQmlNcC1HTllTandDZDRBVHI5UnlUMWY2YXpoQkFPd0l0VWgwdkpHeG9WbXdzbEs1WDhBR2F4aWhGVQ?oc=5",
+    "date": "2026-12-01",
+    "source": "sosafe-awareness.com",
+    "summary": ""
+   },
+   {
+    "title": "L'Anssi ouvre un parcours gratuit pour préparer les quelque 15 000 entités concernées par NIS 2",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSW05QVRGODBEN0FvTWFRM1NRdC16bDY0WG45VWh5OW9sNTd0VFlBVHNHX2o2RVlGZlNwV1JJUC0wQUVKMU42dlF3bmg0Ql9pcnhaWVJvdnIzVlIwNEdqVDUtSDBBbXQwb3l3Z0RNYkJ6UVBMZ0hibUhEcWNkQUFLelJodm5SU0UxTTRFQVA1dWY0LXhlaV82cWZraGlvVFN2Mkg1LVA5SUplUWQyODBDRlZZT2prQ2VUMy1OVk5jVnpLclJ5UjN0MTBPeWloNHZJZHBoN3lNSW9ZRmw5dzlmZlhNMlg?oc=5",
+    "date": "2026-11-24",
+    "source": "it social",
+    "summary": ""
+   },
+   {
+    "title": "NIS2 et loi Résilience : pourquoi attendre est un risque pour les entreprises et nos données",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUzJGSzhkVkR2aEtOSGJLd1BnRnY0NHpTbjlUeWlrWklEQl9OX1JsbnBITlhNQkpqTnBXa1lEUkxuejc4Qk04S2d2eEFYOUFGcm5HeWV0eHFqLW1pVkdsQ3Z5ZDBNeFVyNC1zbGtjNXdBNnVYc3pFM19jb0k2b3RhcmZrajhEQmV4VFNrOXEwX0pZU2JXbTE2eEZieVRoV3daMF9nWmNHdWE0QnFUUm50bzNMQlVVVHpSRGZVTzN1QjNwS0ZQNDRhaS00bzhCTlZlemVKTVVjNWFUQQ?oc=5",
+    "date": "2026-11-20",
+    "source": "JDN",
+    "summary": ""
+   },
+   {
+    "title": "« La cybersécurité devient un enjeu de souveraineté » : Les députés votent le projet de loi de transposition de NIS 2 et renforcent les exigences pour les organisations",
+    "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPT3U3aVh5SFgwSURLSk9DVmhkaHZNZDRJU3oyT3JXVVk0aVFPeEhYbVc1Mlczajl2QjFRbUZTek5SRzAyS2pZc25UTW5OeEx4X1VLSFZJSU52R3UydVNVZE1yTUkySS12V3p6MDVmdXI3NGFoM1J6UmlSdDVod0xsdG9UUllxYm9zNU1WRlRuWDM4YmdneDF5QWd6RElHWnllUEI0TzhIWmV3ek9aMmJDYjVsZDBUY1ZtYjlvSVBWNElqcUwxaFFlZWlDQlBaTDVUOV9LX3gyNHFXWmVacXljRF9jLWUxYmRiMTRqQkRvVmxmXzRzU2VxOGx1UjdiZ0Ffb1dBZVRRaF9aLVN5REhSXzlkYlh6RTdMQkdPa1JvQWp0MHl3dHBEX1ZOVk11MkdHdEthbVpDbGxBODh6eFczc2ltajA1a0duYXRWUUlkMGVxM2FXYkQzVDJ3?oc=5",
+    "date": "2026-11-18",
+    "source": "L'Usine Digitale",
+    "summary": ""
+   },
+   {
+    "title": "Loi Résilience : l’Assemblée adopte la transposition de NIS2 par 464 voix contre 64",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXVmSXBob3czcGRYZENxM21jMDJhQUMtZnEzRmZXUTFfeGFPb2JJa1luV0hvVERwNWZrcUJoQmZUMWtlUThaVnFuOU5rOERncmR4dU90OGpIQ241djI2d0VoNERWUURpX3NVT0l3cEdMbnJaRjk4c0pTcDd3a3otVjRsY2dNVjhPR25CSU1UM25PY1JtODI0Z2NqR3c3d3c?oc=5",
+    "date": "2026-11-18",
+    "source": "Solutions-Numeriques",
+    "summary": ""
+   }
   ]
  }
 }
