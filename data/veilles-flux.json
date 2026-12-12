@@ -1,20 +1,34 @@
 {
- "updated": "2026-12-11T08:44:48Z",
+ "updated": "2026-12-12T20:44:38Z",
  "veilles": {
   "tech-perimetre": [
    {
-    "title": "Faille d’IIS, 3e correctif en 3 jours, mais il ne protège toujours pas les applications à formulaire de connexion",
+    "title": "Faille d’IIS, 3e correctif en 3 jours, mais il ne protège toujours pas les connexions",
     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQb2xtLUFfTGxHbTFSVThfb2FVNUR6aDRMNkZaU1RXbVFJWkJ4R1hYeGJnVGhzM19XNlhKclVyZnNQWWlOb0xUYWVFYUlLaEZ6OXpneU9RblhBRG9JdS1mVG1Ub1Fkek1VRzBGVTBLNzREQlJYWENXcDJpZDlpdi1yTHBTYklEdnROMTVwTzB2UW9FajloTkF0TW9saXdUWlc2ZUZ1aS1ZTEhnTHVCOVJJRV9FYzlBSTZ3a2J2MnBIM1BxVzBqall5UDdISUc3dEZOcDZDTkRqNldjb2RBeG9TN2lRTk0tN01xQU1GNmE4YUZTNE9TTEFIbmt3TktUUTMtMklfTjhzR2ZpeVJTdUE3Qk55dmdQMnJ5?oc=5",
     "date": "2026-12-11",
     "source": "it social",
     "summary": ""
    },
    {
-    "title": "CVE-2026-0342 : PAN-OS SAML Faille de Déni de Service",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQjMyQ21qMGlFaUtxSGVPMi1tcm5Ga3lEZWhQd1N0QVNtbVI5cVk1UFlCZW5waE41bG05TTRqbi1kTjY2Ym5sNWdCRWxVbWh4Z2xITXBiOEpXOFdiSnlGQjhPbTFzNDFCQ21HNnpXWDRkamRBbVdocGE0dmFXX3NzQ1Fac1RtaVUwSThudm1uLVhlQ0M1emRmQ3RaOXAzQ2p6eG5jMFVSWXFWNzV2M3poZE1KRnlxYU9ZV1dOOUtKWVA2UFFTc0xzUFRDaDZTNF9MelZxc1hlTVZQekFBQ192cndUZ2RBdXRoUzVwaURjMU41dGNE?oc=5",
-    "date": "2026-12-10",
-    "source": "SOC Prime",
-    "summary": ""
+    "title": "Fortinet - CVE-2026-147577",
+    "link": "https://cyberveille.esante.gouv.fr/alertes/fortinet-cve-2026-147577-2026-12-11",
+    "date": "2026-12-11",
+    "source": "CERT Santé",
+    "summary": "Il s'agit d'une vulnérabilité de contournement d'authentification dans l' interface d'administration web (GUI) de FortiAnalyzer , FortiManager et de leurs déclinaisons Cloud de..."
+   },
+   {
+    "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+    "date": "2026-12-11",
+    "source": "CERT-FR",
+    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…"
+   },
+   {
+    "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+    "date": "2026-12-11",
+    "source": "CERT-FR",
+    "summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS)."
    },
    {
     "title": "Faille .NET NemesIIS CVE-2026-142748 : correctif du 8 décembre, serveurs IIS attaqués",
@@ -29,20 +43,6 @@
     "date": "2026-12-10",
     "source": "CERT Santé",
     "summary": "Il s'agit d'une vulnérabilité dans le démon IKE (iked) de WatchGuard Fireware OS . Fireware OS est le système d'exploitation des pare-feu WatchGuard Firebox. Il fournit le filtrage..."
-   },
-   {
-    "title": "Cisco - CVE-2026-131530",
-    "link": "https://cyberveille.esante.gouv.fr/alertes/cisco-cve-2026-131530-2026-12-10",
-    "date": "2026-12-10",
-    "source": "CERT Santé",
-    "summary": "Il s'agit d'une vulnérabilité dans le moteur Anti-Spam de Cisco AsyncOS pour Cisco Secure Email Gateway. Cisco Secure Email Gateway est une passerelle de messagerie, anciennement..."
-   },
-   {
-    "title": "Palo Alto Networks - CVE-2026-0342",
-    "link": "https://cyberveille.esante.gouv.fr/alertes/palo-alto-networks-cve-2026-0342-2026-12-10",
-    "date": "2026-12-10",
-    "source": "CERT Santé",
-    "summary": "Il s'agit d'une vulnérabilité dans la fonction d' authentification SAML de PAN-OS . PAN-OS est le système d'exploitation des pare-feu Palo Alto Networks des séries PA et VM et de la..."
    }
   ],
   "tech-zerotrust": [
@@ -91,6 +91,20 @@
   ],
   "jur-rgpd": [
    {
+    "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+    "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+    "date": "2026-12-11",
+    "source": "CNIL",
+    "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences…"
+   },
+   {
+    "title": "Petite amende CNIL : 61 sanctions simplifiées en 2026 et des montants voisins chez les autres autorités européennes",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94UXkyZWppeGV0a2FsR19WX3dlb0RHU3cwMktkLVEwVElvRWZwS3o0cmgtN1JCZGRBZ2NCeXMzVVNLdzdHbHhkTGp5aTc4SFd0dXhLd3h3eVE5TGFnQy1XT3Zmck1HSkd0ck8wZERXLUNQQldOSERObTRlRFd3Zw?oc=5",
+    "date": "2026-12-11",
+    "source": "dpo partage",
+    "summary": ""
+   },
+   {
     "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
     "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
     "date": "2026-12-10",
@@ -117,35 +131,21 @@
     "date": "2026-11-24",
     "source": "CNIL",
     "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce…"
-   },
-   {
-    "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
-    "link": "https://www.cnil.fr/fr/trophees-des-classes-2027",
-    "date": "2026-11-23",
-    "source": "CNIL",
-    "summary": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est&nbsp;: «&nbsp;Comment je sécurise mes données personnelles en…"
-   },
-   {
-    "title": "Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d’euros",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ2dRUUl1R19JdTdKRDZ1NFJWMGh5V2FsMmJqTUFxbDJRTVQ3aXFpWkJDTDJnd0xJeHdBakNscXZWcmVaZUdETnRlRFQ3YS1MY1ZJN0ktWElWNFlWUGt5OWNyNW9FYmZZeXFlNjBCMU9RVk9Tc1J1dmxaNUtIUFd3WS1OME1Pd0U?oc=5",
-    "date": "2026-11-18",
-    "source": "CNIL",
-    "summary": ""
    }
   ],
   "jur-nis2": [
    {
-    "title": "Loi Résilience NIS2 : seuils et prestataires au Sénat (2026)",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRU94UWl5UUFJMzRDRWVfU1g3WUs1dF9pMy0tZ0ZXWmNzLUkxZEJXbzJwanN2Yk43WEc3RXhScTZFUEV5V3RoZTMzbUtNdFJWMHZLS2x1UFpFZksybkJxWHhpSU95VlRHMFhtdjNKdFpDZXBLSUM3MGRYZ1RrZFNIaWdDaGZiOTVJWnpv?oc=5",
-    "date": "2026-12-05",
-    "source": "dpo partage",
+    "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTNzanVQUWZvV1JOd3NhaW9uOUVuSXhaamNKZHg0cW4tTy1feWlGQTRoOFlrR2VaaEJXVmk0dEFhQ2VTXzBUX01XWE1kZlN5RHU3OWM2ZGZfWW9RbW45UVhTUUJPV3dKVzVjNVp3Ml9Sd2ExLV8xenRTYUVDdG9tU2ZiVHBWN2lWZWdoSUFWcHZ1UEkyZ1RpcGpYc0d2MDZCY1lLbkVEV3k5UmtYQ1gyV1B4UkZlX1lrSi1Yb3d2elBKSW15cmhIVjlhZmJWdw?oc=5",
+    "date": "2026-12-11",
+    "source": "Le Monde Informatique",
     "summary": ""
    },
    {
     "title": "L'Anssi ouvre un parcours gratuit pour préparer les quelque 15 000 entités concernées par NIS 2",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSW05QVRGODBEN0FvTWFRM1NRdC16bDY0WG45VWh5OW9sNTd0VFlBVHNHX2o2RVlGZlNwV1JJUC0wQUVKMU42dlF3bmg0Ql9pcnhaWVJvdnIzVlIwNEdqVDUtSDBBbXQwb3l3Z0RNYkJ6UVBMZ0hibUhEcWNkQUFLelJodm5SU0UxTTRFQVA1dWY0LXhlaV82cWZraGlvVFN2Mkg1LVA5SUplUWQyODBDRlZZT2prQ2VUMy1OVk5jVnpLclJ5UjN0MTBPeWloNHZJZHBoN3lNSW9ZRmw5dzlmZlhNMlg?oc=5",
     "date": "2026-11-24",
-    "source": "IT Social",
+    "source": "it social",
     "summary": ""
    },
    {
