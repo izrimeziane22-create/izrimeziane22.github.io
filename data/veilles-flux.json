@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-13T19:55:38Z",
+ "updated": "2026-12-14T22:38:22Z",
  "veilles": {
   "tech-perimetre": [
+   {
+    "title": "D-Link - CVE-2026-151066",
+    "link": "https://cyberveille.esante.gouv.fr/alertes/d-link-cve-2026-151066-2026-12-14",
+    "date": "2026-12-14",
+    "source": "CERT Santé",
+    "summary": "Il s'agit d'une vulnérabilité de traversée de répertoires dans le serveur web jjhttpd du routeur D-Link DIR-820L ( révision matérielle B1 ). Le D-Link DIR-820L est un routeur Wi-Fi po..."
+   },
    {
     "title": "Faille d’IIS, 3e correctif en 3 jours, mais il ne protège toujours pas les connexions",
     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQb2xtLUFfTGxHbTFSVThfb2FVNUR6aDRMNkZaU1RXbVFJWkJ4R1hYeGJnVGhzM19XNlhKclVyZnNQWWlOb0xUYWVFYUlLaEZ6OXpneU9RblhBRG9JdS1mVG1Ub1Fkek1VRzBGVTBLNzREQlJYWENXcDJpZDlpdi1yTHBTYklEdnROMTVwTzB2UW9FajloTkF0TW9saXdUWlc2ZUZ1aS1ZTEhnTHVCOVJJRV9FYzlBSTZ3a2J2MnBIM1BxVzBqall5UDdISUc3dEZOcDZDTkRqNldjb2RBeG9TN2lRTk0tN01xQU1GNmE4YUZTNE9TTEFIbmt3TktUUTMtMklfTjhzR2ZpeVJTdUE3Qk55dmdQMnJ5?oc=5",
@@ -36,23 +43,9 @@
     "date": "2026-12-10",
     "source": "dpo partage",
     "summary": ""
-   },
-   {
-    "title": "WatchGuard - CVE-2026-133164",
-    "link": "https://cyberveille.esante.gouv.fr/alertes/watchguard-cve-2026-133164-2026-12-10",
-    "date": "2026-12-10",
-    "source": "CERT Santé",
-    "summary": "Il s'agit d'une vulnérabilité dans le démon IKE (iked) de WatchGuard Fireware OS . Fireware OS est le système d'exploitation des pare-feu WatchGuard Firebox. Il fournit le filtrage..."
    }
   ],
   "tech-zerotrust": [
-   {
-    "title": "UserLock : MFA sur Windows et contrôle des sessions Active Directory",
-    "link": "https://www.it-connect.fr/userlock-mfa-sessions-active-directory/",
-    "date": "2026-12-10",
-    "source": "IT-Connect",
-    "summary": "UserLock ajoute à l'Active Directory la limite de sessions simultanées, des restrictions d'accès, le MFA global y compris à l'ouverture de session Windows. Le post UserLock : MFA sur Windows et contrôle des sessions…"
-   },
    {
     "title": "Performances et sécurité à l'ère du Zero Trust, la nouvelle ère des accès distants",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmFaZUFrYnd2eDQtVHJYSVdfcWNvaVBkal9qNERRdDF6UmllcHNXbFhSaTJrZnFOQVcyTTlENzRSVXRZd3YyZ0FWbVVQMmpwNzNXdTAwbGw2ZHhZcFFtVElsZ1VTR25YOXd3NWl1djFVOE0wZHVUWFhRZ21xWkg3NVFPd2hwSFBMcU1yWnMtYXNadUxjV1MtM1dfUGRjeGg4WHhTVXI2bjN5OG5CT3o2VHp4TGlpaXRnVWlaMA?oc=5",
@@ -87,9 +80,30 @@
     "date": "2026-09-29",
     "source": "lebigdata.fr",
     "summary": ""
+   },
+   {
+    "title": "Cloudflare Tunnel : Zero Trust en 12 Étapes, 60 Min [2026]",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ekxjVUI2bGlENXphTFByXzU0bkRxeEl3MGJLLTY0YkxuTlUyazhXUHkzV2dxRWs5aThpc0VoWjk1dHM3TjJIVmhacFBlSE5VbHhhUGZ2UXhwUUc4Y0RNMmI5WFJEbkk2YmlzVW5BalJvYVpseGc?oc=5",
+    "date": "2026-08-28",
+    "source": "shattered.io",
+    "summary": ""
    }
   ],
   "jur-rgpd": [
+   {
+    "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
+    "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
+    "date": "2026-12-14",
+    "source": "CNIL",
+    "summary": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier. La CNIL et VIGINUM publient 8…"
+   },
+   {
+    "title": "Mots de passe trop faibles, cookies illégaux, la CNIL sanctionne 38 organismes",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPajFfODRkZm9UMmtjS2p4RXZxc3NLUjFPWkRSM0c0VC0tZjc3ZGtIbGthUDd1QjVqWXpTaURYMW1BQ1k5eVV1WHA3QnN6M0JabFhOUlFzeXd0c0psMUowVVN6N0tYY3NUd3dHN2NnRWJENFlDay1fYUMtN2FVaXVyTWlPU19wcGZuZXJpQ3FGMFh0UTZaZFVFTDg0SVNMSFBlNlRsMkhfOTUwTTVw?oc=5",
+    "date": "2026-12-13",
+    "source": "FrenchBreaches",
+    "summary": ""
+   },
    {
     "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
     "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
@@ -105,7 +119,7 @@
     "summary": ""
    },
    {
-    "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+    "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)",
     "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
     "date": "2026-12-10",
     "source": "CNIL",
@@ -117,23 +131,16 @@
     "date": "2026-12-08",
     "source": "CNIL",
     "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit…"
-   },
-   {
-    "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
-    "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
-    "date": "2026-11-27",
-    "source": "CNIL",
-    "summary": "Avec la publication du guide «&nbsp;IA en contexte de soins&nbsp;: accompagner le bon usage&nbsp;» qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les…"
-   },
-   {
-    "title": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
-    "link": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
-    "date": "2026-11-24",
-    "source": "CNIL",
-    "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce…"
    }
   ],
   "jur-nis2": [
+   {
+    "title": "Comprendre la directive NIS2, ses seuils et obligations en France",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR1RUQ0VncVpJNlhHOF9kbkljeVpuM1NxZTJ2ay0wTy02TlJEZmdZZWFSNHg2VHpwLVo3NWtOTUNTZ2wzS19VMjZOMmpOVWhhZzNSc1JBTjd6Uk40VS1lb2RqU0FUZWkxN3R3Q0NrbWRHNVhFV3JrWFVleU5penBFMlBBUVh4TjRGNkE?oc=5",
+    "date": "2026-12-13",
+    "source": "Linformatique.org",
+    "summary": ""
+   },
    {
     "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTNzanVQUWZvV1JOd3NhaW9uOUVuSXhaamNKZHg0cW4tTy1feWlGQTRoOFlrR2VaaEJXVmk0dEFhQ2VTXzBUX01XWE1kZlN5RHU3OWM2ZGZfWW9RbW45UVhTUUJPV3dKVzVjNVp3Ml9Sd2ExLV8xenRTYUVDdG9tU2ZiVHBWN2lWZWdoSUFWcHZ1UEkyZ1RpcGpYc0d2MDZCY1lLbkVEV3k5UmtYQ1gyV1B4UkZlX1lrSi1Yb3d2elBKSW15cmhIVjlhZmJWdw?oc=5",
@@ -167,13 +174,6 @@
     "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPT3U3aVh5SFgwSURLSk9DVmhkaHZNZDRJU3oyT3JXVVk0aVFPeEhYbVc1Mlczajl2QjFRbUZTek5SRzAyS2pZc25UTW5OeEx4X1VLSFZJSU52R3UydVNVZE1yTUkySS12V3p6MDVmdXI3NGFoM1J6UmlSdDVod0xsdG9UUllxYm9zNU1WRlRuWDM4YmdneDF5QWd6RElHWnllUEI0TzhIWmV3ek9aMmJDYjVsZDBUY1ZtYjlvSVBWNElqcUwxaFFlZWlDQlBaTDVUOV9LX3gyNHFXWmVacXljRF9jLWUxYmRiMTRqQkRvVmxmXzRzU2VxOGx1UjdiZ0Ffb1dBZVRRaF9aLVN5REhSXzlkYlh6RTdMQkdPa1JvQWp0MHl3dHBEX1ZOVk11MkdHdEthbVpDbGxBODh6eFczc2ltajA1a0duYXRWUUlkMGVxM2FXYkQzVDJ3?oc=5",
     "date": "2026-11-18",
     "source": "L'Usine Digitale",
-    "summary": ""
-   },
-   {
-    "title": "Loi Résilience : l’Assemblée adopte la transposition de NIS2 par 464 voix contre 64",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXVmSXBob3czcGRYZENxM21jMDJhQUMtZnEzRmZXUTFfeGFPb2JJa1luV0hvVERwNWZrcUJoQmZUMWtlUThaVnFuOU5rOERncmR4dU90OGpIQ241djI2d0VoNERWUURpX3NVT0l3cEdMbnJaRjk4c0pTcDd3a3otVjRsY2dNVjhPR25CSU1UM25PY1JtODI0Z2NqR3c3d3c?oc=5",
-    "date": "2026-11-18",
-    "source": "Solutions-Numeriques",
     "summary": ""
    }
   ]
