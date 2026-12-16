@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-14T22:38:22Z",
+ "updated": "2026-12-16T01:10:27Z",
  "veilles": {
   "tech-perimetre": [
+   {
+    "title": "Serveurs Windows : 3 000 machines déjà piratées malgré les patchs déployés en urgence",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWl9USlJmeTFldlUyWFMxemZIZkt6QUtOQmpvSTNqMzRmdnBwd0lpU0JZb2x3djdFcWxLSEJ1YnZKaFNCWkRfR2VOTUNiMGRtbkpaZUZtZnU4ZW1oYkdjQVp2QjJjajVHb0RTNU9JX3hRLWxUcHNtYjlxdFc1UDMyWHVqbXpBV2FMR0dRYnNrbjZwOHFERXBJSW5oVk5MNUpNVjFjZnJB0gGrAUFVX3lxTFBId09MSy1FNTdnV2NvNGkyc0Vyb2hjQmt4VWZrOFNVNDlDampHRzBxcXJDTUpvbmtRMlVZX2FOdlBlTU93aXpPa0ZVZ19LT1BoR1ROUXpUVml5aDVuZXdHMmx3STZHS2JDZDl5M01WbEpFcXJqbXNMTVRuNHZmYVFRaTZsTXNlQUtPZEU0UmZEeUhTSkpNdjU1N2RkMDVHZmRQZmI4NGdma3BTcw?oc=5",
+    "date": "2026-12-15",
+    "source": "Génération NT",
+    "summary": ""
+   },
    {
     "title": "D-Link - CVE-2026-151066",
     "link": "https://cyberveille.esante.gouv.fr/alertes/d-link-cve-2026-151066-2026-12-14",
@@ -36,16 +43,23 @@
     "date": "2026-12-11",
     "source": "CERT-FR",
     "summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS)."
-   },
-   {
-    "title": "Faille .NET NemesIIS CVE-2026-142748 : correctif du 8 décembre, serveurs IIS attaqués",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSy1iOV9wX0NQaVpzSzZ3UkNBWlZsR25BeGxoaWpCY0lWeHVGVmNrRDl5dkNrdURkdzM2Y1VSTm5Ya011bGhHNkV2TnBXSE5HWUY0bWFwNWRiUk8tVzBkYVZEd0Nra0JfempkcXhycWZUQVQ0UEdmOE1mcDZaUUZ2b05R?oc=5",
-    "date": "2026-12-10",
-    "source": "dpo partage",
-    "summary": ""
    }
   ],
   "tech-zerotrust": [
+   {
+    "title": "ZTNA : 4 offres comparées face au VPN dès 0 $",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUpieXRicXllUHNNY1YyNXdZQXU3ZWpvdU1BV0IzNlpDWk5GZ3B2LWFTY251anF6cE9NT1VRa1l4VXhpdDJhWmZPVWt5eWs5UVpIZVIyNlEyZzBKSzYtTUszU1R5TG9aLWt1V0VjYjRLMmtlUFJ2Rl83eDFZcDZJSFdHVjBmbzF0Zkl4VERWZXdZRGFUd0RvVElsdW05alBOQXVCN0twdmRRdw?oc=5",
+    "date": "2026-12-15",
+    "source": "shattered.io",
+    "summary": ""
+   },
+   {
+    "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZWtRNEgxRE1SSy16SE9xTnVtTENodWJoN3Rid0hVX0ZHUkIzVkQwT0hXOXdOUjVSRUl1YnM4cHNRXzdWZzdSZTFMVkpkMXR0UWRHR1lQRTF0N2RGWWZLakp1V1FZNHlFSDIyZTNMdjlkX2tpVk1fRWFZby1QMmJXdEZZSVlYVUxkbmJtbmZjSmF1ckhkbGpPU0VMajJOQ1lwUGJFdnBfaUxRTzYzSy1rMHhRZlVfVFk1Z19IbjYzejNIcEdtUWVBRHMyUXViTEk4UW1UMkNSLUNkbjZ2aldtUjJxWjhoRTdhYzI1Tw?oc=5",
+    "date": "2026-12-10",
+    "source": "ZDNET",
+    "summary": ""
+   },
    {
     "title": "Performances et sécurité à l'ère du Zero Trust, la nouvelle ère des accès distants",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmFaZUFrYnd2eDQtVHJYSVdfcWNvaVBkal9qNERRdDF6UmllcHNXbFhSaTJrZnFOQVcyTTlENzRSVXRZd3YyZ0FWbVVQMmpwNzNXdTAwbGw2ZHhZcFFtVElsZ1VTR25YOXd3NWl1djFVOE0wZHVUWFhRZ21xWkg3NVFPd2hwSFBMcU1yWnMtYXNadUxjV1MtM1dfUGRjeGg4WHhTVXI2bjN5OG5CT3o2VHp4TGlpaXRnVWlaMA?oc=5",
@@ -73,23 +87,16 @@
     "date": "2026-10-26",
     "source": "Clubic.com",
     "summary": ""
-   },
-   {
-    "title": "Zero-Trust matériel : comment NVIDIA repense la sécurité des agents IA en entreprise",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yQjVhZnV6VlVzNVJMeWtEZkdaMURBVDJUVklJN0xjZzAwdlZUN2I4bWJWY01ZU0NyMFEzR1NxemljWUhxZ2t0Q3NzYkY2N2dEZThnS01wdkpoVnRyRW9nYkZtZTZKdG9tSEdPTVFWNzVyOHBvTHBlZ2d3?oc=5",
-    "date": "2026-09-29",
-    "source": "lebigdata.fr",
-    "summary": ""
-   },
-   {
-    "title": "Cloudflare Tunnel : Zero Trust en 12 Étapes, 60 Min [2026]",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ekxjVUI2bGlENXphTFByXzU0bkRxeEl3MGJLLTY0YkxuTlUyazhXUHkzV2dxRWs5aThpc0VoWjk1dHM3TjJIVmhacFBlSE5VbHhhUGZ2UXhwUUc4Y0RNMmI5WFJEbkk2YmlzVW5BalJvYVpseGc?oc=5",
-    "date": "2026-08-28",
-    "source": "shattered.io",
-    "summary": ""
    }
   ],
   "jur-rgpd": [
+   {
+    "title": "Rapport social unique",
+    "link": "https://www.cnil.fr/fr/rapport-social-unique",
+    "date": "2026-12-15",
+    "source": "CNIL",
+    "summary": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL."
+   },
    {
     "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
     "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
@@ -112,28 +119,35 @@
     "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences…"
    },
    {
+    "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55c25BMmVhTkpTZjdUZTBHaHRzT29WRjRfby0wRGdPYVg3N0Qyc0ktU294YzRLVHJsZkszcm1hTEdDZWNYeUVEMTdJRWtlV1BUTGFkVVVqVQ?oc=5",
+    "date": "2026-12-11",
+    "source": "CNIL",
+    "summary": ""
+   },
+   {
     "title": "Petite amende CNIL : 61 sanctions simplifiées en 2026 et des montants voisins chez les autres autorités européennes",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94UXkyZWppeGV0a2FsR19WX3dlb0RHU3cwMktkLVEwVElvRWZwS3o0cmgtN1JCZGRBZ2NCeXMzVVNLdzdHbHhkTGp5aTc4SFd0dXhLd3h3eVE5TGFnQy1XT3Zmck1HSkd0ck8wZERXLUNQQldOSERObTRlRFd3Zw?oc=5",
     "date": "2026-12-11",
     "source": "dpo partage",
     "summary": ""
-   },
-   {
-    "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)",
-    "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
-    "date": "2026-12-10",
-    "source": "CNIL",
-    "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses…"
-   },
-   {
-    "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-    "link": "https://www.cnil.fr/fr/paname",
-    "date": "2026-12-08",
-    "source": "CNIL",
-    "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit…"
    }
   ],
   "jur-nis2": [
+   {
+    "title": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkt5QkxndXloYVlQZlBBWXh0aUlGWUVfSS13YUtKdXZycWkta2FpNGNaTkc0cHFIZmQ3LTlETGo4OTFZdGFFcGdfQ1JOYjFEbkc1cDZSdEIwcTRJelNEdGNvU3M5MGFsVnVnMnRROHZLYVM0RmZGcmxhdnRfMlZUaGNTaC1hcFUtTHl2ZWRYZk1VcFVEVDhnOHptMXBkcUJVR3JiWDJReHpsMWNJ0gGyAUFVX3lxTFBkNHdUa1R1RlNxMTdLSndrQk44bEd4emplOTdBdkVOUXFuYWpLOWtNTks4S2VmaWtkUE5OMjRxWlVkNVlGX19wT1lnekEycUZPcEVTYVlUR1NNLUdPVzEzVkhzOVFvYkxxbHpNVkphTlRXY3ZaWTlIVi00Q19vUlBCOXZBTkY2dTJwM05KZTh1eEFDcTBKNV9iSjZKSE9HN0JiVnpHVHBPVFNWTkFaM1ZBMlE?oc=5",
+    "date": "2026-12-15",
+    "source": "Silicon.fr",
+    "summary": ""
+   },
+   {
+    "title": "NIS 2 enfin adopté : ce qui s’applique immédiatement et le reste",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdDRTUHlrdUJkRXp2QzQ5Mi1MNDFjZmFxUVRzdzhjank2aVk5WXRva09nODl4X1lQeFN4QnhLQ0pVb2R1T2Vibk9hLTc2cDcwaFlnOTJkZ1h4TjZCMkU1MFhaWDVqY3A4SnZldW90RndNY3o5bU9XcFFQeDRyakF3cWtuMDZacnc?oc=5",
+    "date": "2026-12-15",
+    "source": "ITforBusiness.fr",
+    "summary": ""
+   },
    {
     "title": "Comprendre la directive NIS2, ses seuils et obligations en France",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR1RUQ0VncVpJNlhHOF9kbkljeVpuM1NxZTJ2ay0wTy02TlJEZmdZZWFSNHg2VHpwLVo3NWtOTUNTZ2wzS19VMjZOMmpOVWhhZzNSc1JBTjd6Uk40VS1lb2RqU0FUZWkxN3R3Q0NrbWRHNVhFV3JrWFVleU5penBFMlBBUVh4TjRGNkE?oc=5",
@@ -160,20 +174,6 @@
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSW05QVRGODBEN0FvTWFRM1NRdC16bDY0WG45VWh5OW9sNTd0VFlBVHNHX2o2RVlGZlNwV1JJUC0wQUVKMU42dlF3bmg0Ql9pcnhaWVJvdnIzVlIwNEdqVDUtSDBBbXQwb3l3Z0RNYkJ6UVBMZ0hibUhEcWNkQUFLelJodm5SU0UxTTRFQVA1dWY0LXhlaV82cWZraGlvVFN2Mkg1LVA5SUplUWQyODBDRlZZT2prQ2VUMy1OVk5jVnpLclJ5UjN0MTBPeWloNHZJZHBoN3lNSW9ZRmw5dzlmZlhNMlg?oc=5",
     "date": "2026-11-24",
     "source": "it social",
-    "summary": ""
-   },
-   {
-    "title": "NIS2 et loi Résilience : pourquoi attendre est un risque pour les entreprises et nos données",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUzJGSzhkVkR2aEtOSGJLd1BnRnY0NHpTbjlUeWlrWklEQl9OX1JsbnBITlhNQkpqTnBXa1lEUkxuejc4Qk04S2d2eEFYOUFGcm5HeWV0eHFqLW1pVkdsQ3Z5ZDBNeFVyNC1zbGtjNXdBNnVYc3pFM19jb0k2b3RhcmZrajhEQmV4VFNrOXEwX0pZU2JXbTE2eEZieVRoV3daMF9nWmNHdWE0QnFUUm50bzNMQlVVVHpSRGZVTzN1QjNwS0ZQNDRhaS00bzhCTlZlemVKTVVjNWFUQQ?oc=5",
-    "date": "2026-11-20",
-    "source": "JDN",
-    "summary": ""
-   },
-   {
-    "title": "« La cybersécurité devient un enjeu de souveraineté » : Les députés votent le projet de loi de transposition de NIS 2 et renforcent les exigences pour les organisations",
-    "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPT3U3aVh5SFgwSURLSk9DVmhkaHZNZDRJU3oyT3JXVVk0aVFPeEhYbVc1Mlczajl2QjFRbUZTek5SRzAyS2pZc25UTW5OeEx4X1VLSFZJSU52R3UydVNVZE1yTUkySS12V3p6MDVmdXI3NGFoM1J6UmlSdDVod0xsdG9UUllxYm9zNU1WRlRuWDM4YmdneDF5QWd6RElHWnllUEI0TzhIWmV3ek9aMmJDYjVsZDBUY1ZtYjlvSVBWNElqcUwxaFFlZWlDQlBaTDVUOV9LX3gyNHFXWmVacXljRF9jLWUxYmRiMTRqQkRvVmxmXzRzU2VxOGx1UjdiZ0Ffb1dBZVRRaF9aLVN5REhSXzlkYlh6RTdMQkdPa1JvQWp0MHl3dHBEX1ZOVk11MkdHdEthbVpDbGxBODh6eFczc2ltajA1a0duYXRWUUlkMGVxM2FXYkQzVDJ3?oc=5",
-    "date": "2026-11-18",
-    "source": "L'Usine Digitale",
     "summary": ""
    }
   ]
