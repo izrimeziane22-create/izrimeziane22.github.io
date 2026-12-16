@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:10:27Z",
+ "updated": "2026-12-16T15:58:20Z",
  "veilles": {
   "tech-perimetre": [
    {
@@ -20,7 +20,7 @@
     "title": "Faille d’IIS, 3e correctif en 3 jours, mais il ne protège toujours pas les connexions",
     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQb2xtLUFfTGxHbTFSVThfb2FVNUR6aDRMNkZaU1RXbVFJWkJ4R1hYeGJnVGhzM19XNlhKclVyZnNQWWlOb0xUYWVFYUlLaEZ6OXpneU9RblhBRG9JdS1mVG1Ub1Fkek1VRzBGVTBLNzREQlJYWENXcDJpZDlpdi1yTHBTYklEdnROMTVwTzB2UW9FajloTkF0TW9saXdUWlc2ZUZ1aS1ZTEhnTHVCOVJJRV9FYzlBSTZ3a2J2MnBIM1BxVzBqall5UDdISUc3dEZOcDZDTkRqNldjb2RBeG9TN2lRTk0tN01xQU1GNmE4YUZTNE9TTEFIbmt3TktUUTMtMklfTjhzR2ZpeVJTdUE3Qk55dmdQMnJ5?oc=5",
     "date": "2026-12-11",
-    "source": "it social",
+    "source": "IT Social",
     "summary": ""
    },
    {
@@ -91,6 +91,13 @@
   ],
   "jur-rgpd": [
    {
+    "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+    "link": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+    "date": "2026-12-16",
+    "source": "CNIL",
+    "summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux. Avec 81 000…"
+   },
+   {
     "title": "Rapport social unique",
     "link": "https://www.cnil.fr/fr/rapport-social-unique",
     "date": "2026-12-15",
@@ -124,16 +131,37 @@
     "date": "2026-12-11",
     "source": "CNIL",
     "summary": ""
-   },
-   {
-    "title": "Petite amende CNIL : 61 sanctions simplifiées en 2026 et des montants voisins chez les autres autorités européennes",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94UXkyZWppeGV0a2FsR19WX3dlb0RHU3cwMktkLVEwVElvRWZwS3o0cmgtN1JCZGRBZ2NCeXMzVVNLdzdHbHhkTGp5aTc4SFd0dXhLd3h3eVE5TGFnQy1XT3Zmck1HSkd0ck8wZERXLUNQQldOSERObTRlRFd3Zw?oc=5",
-    "date": "2026-12-11",
-    "source": "dpo partage",
-    "summary": ""
    }
   ],
   "jur-nis2": [
+   {
+    "title": "NIS 2 : la France adopte enfin son texte, mais en a-t-elle les moyens ?",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHZNZXpTNGVVc05LU2hvQXgwSms3OHJFSGRSUW1jVkZEajBGdFNIUDhMMmp0V0R6d1ROT3FDVThoSjZOaDVCai02Q3NqRmZMWEF2bTc1YjlnRmx0LVRzdUt3SUZpYnl1VS1XalMxZ2JDYmRSZGdDZFpBWU10dkY1VHNsZEgtMGpWZWhNZXFn?oc=5",
+    "date": "2026-12-16",
+    "source": "InformatiqueNews",
+    "summary": ""
+   },
+   {
+    "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3Z0UxTnhwNlRmVVdfOXB4QWRLcTNNWERQWjN5R0ZsdTQ1QWltZHVhRHVYQTVWM0lyZlRuLTdreUZpMkV6N1kzVTZ5TGQtVmFEUTlRMkstaUUtejA4Ql9tUE00UXlPUQ?oc=5",
+    "date": "2026-12-16",
+    "source": "IT-Connect",
+    "summary": ""
+   },
+   {
+    "title": "NIS2 : la loi Résilience définitivement adoptée, 15 000 organisations concernées",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3VGUDN2TU5SMlEycXpoOG5EWE5IYndqY3FxQU4zaGFOWHVJNFJJbmU1SmF4UnltWGg4NmI0WjJoa0lZckJDR0hFNXczNjBOR3VibkhwZnJ0MW9rUlJCQnN5SXRpYlhkQ3hQVzZmcFNaYTNiRzlRMW5IdkY1U1I0OGpTT3JiWXZTN3N3bnUyU3BVZmJTWVBHcG1xVGcxRlNlWElBMThuako1UFEwa3hKNnROSi01QQ?oc=5",
+    "date": "2026-12-16",
+    "source": "Solutions-Numeriques",
+    "summary": ""
+   },
+   {
+    "title": "Loi Résilience adoptée, quelque 15 000 entités entrent dans le champ de la directive européenne NIS 2",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnB6NDNEdDlhMFRMSGI4NGhMclZTYjBwZ2RZRHA3SEVHZWZWRWlXWUMyNUpMSjVjOXJZZFZPLUZfLTFNSl9aaFpLazZuOEh2ZHZEaEh2SWg5dlFaTzVSX2w0WXlzWXc3cEgySXFrenhoaU43Q2huZmJfRFhHWVRMQVZOQmdrWDJWTnR5WlN2N1ZQN0hMdDVsQUF6LVlnc1ZhLXVlOGhkdnNxaFRBdURyYUJtckY1MzNWdzJtaGI5dWtvLXZQeTR5YktweWFpSWdyeXkwZlZZYzI5MGxxN2pmZktxMDE2ZDRsNG9PVDlYQQ?oc=5",
+    "date": "2026-12-16",
+    "source": "IT Social",
+    "summary": ""
+   },
    {
     "title": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkt5QkxndXloYVlQZlBBWXh0aUlGWUVfSS13YUtKdXZycWkta2FpNGNaTkc0cHFIZmQ3LTlETGo4OTFZdGFFcGdfQ1JOYjFEbkc1cDZSdEIwcTRJelNEdGNvU3M5MGFsVnVnMnRROHZLYVM0RmZGcmxhdnRfMlZUaGNTaC1hcFUtTHl2ZWRYZk1VcFVEVDhnOHptMXBkcUJVR3JiWDJReHpsMWNJ0gGyAUFVX3lxTFBkNHdUa1R1RlNxMTdLSndrQk44bEd4emplOTdBdkVOUXFuYWpLOWtNTks4S2VmaWtkUE5OMjRxWlVkNVlGX19wT1lnekEycUZPcEVTYVlUR1NNLUdPVzEzVkhzOVFvYkxxbHpNVkphTlRXY3ZaWTlIVi00Q19vUlBCOXZBTkY2dTJwM05KZTh1eEFDcTBKNV9iSjZKSE9HN0JiVnpHVHBPVFNWTkFaM1ZBMlE?oc=5",
@@ -146,34 +174,6 @@
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdDRTUHlrdUJkRXp2QzQ5Mi1MNDFjZmFxUVRzdzhjank2aVk5WXRva09nODl4X1lQeFN4QnhLQ0pVb2R1T2Vibk9hLTc2cDcwaFlnOTJkZ1h4TjZCMkU1MFhaWDVqY3A4SnZldW90RndNY3o5bU9XcFFQeDRyakF3cWtuMDZacnc?oc=5",
     "date": "2026-12-15",
     "source": "ITforBusiness.fr",
-    "summary": ""
-   },
-   {
-    "title": "Comprendre la directive NIS2, ses seuils et obligations en France",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR1RUQ0VncVpJNlhHOF9kbkljeVpuM1NxZTJ2ay0wTy02TlJEZmdZZWFSNHg2VHpwLVo3NWtOTUNTZ2wzS19VMjZOMmpOVWhhZzNSc1JBTjd6Uk40VS1lb2RqU0FUZWkxN3R3Q0NrbWRHNVhFV3JrWFVleU5penBFMlBBUVh4TjRGNkE?oc=5",
-    "date": "2026-12-13",
-    "source": "Linformatique.org",
-    "summary": ""
-   },
-   {
-    "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTNzanVQUWZvV1JOd3NhaW9uOUVuSXhaamNKZHg0cW4tTy1feWlGQTRoOFlrR2VaaEJXVmk0dEFhQ2VTXzBUX01XWE1kZlN5RHU3OWM2ZGZfWW9RbW45UVhTUUJPV3dKVzVjNVp3Ml9Sd2ExLV8xenRTYUVDdG9tU2ZiVHBWN2lWZWdoSUFWcHZ1UEkyZ1RpcGpYc0d2MDZCY1lLbkVEV3k5UmtYQ1gyV1B4UkZlX1lrSi1Yb3d2elBKSW15cmhIVjlhZmJWdw?oc=5",
-    "date": "2026-12-11",
-    "source": "Le Monde Informatique",
-    "summary": ""
-   },
-   {
-    "title": "Loi Résilience NIS2 : seuils et prestataires au Sénat (2026)",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRU94UWl5UUFJMzRDRWVfU1g3WUs1dF9pMy0tZ0ZXWmNzLUkxZEJXbzJwanN2Yk43WEc3RXhScTZFUEV5V3RoZTMzbUtNdFJWMHZLS2x1UFpFZksybkJxWHhpSU95VlRHMFhtdjNKdFpDZXBLSUM3MGRYZ1RrZFNIaWdDaGZiOTVJWnpv?oc=5",
-    "date": "2026-12-05",
-    "source": "dpo partage",
-    "summary": ""
-   },
-   {
-    "title": "L'Anssi ouvre un parcours gratuit pour préparer les quelque 15 000 entités concernées par NIS 2",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSW05QVRGODBEN0FvTWFRM1NRdC16bDY0WG45VWh5OW9sNTd0VFlBVHNHX2o2RVlGZlNwV1JJUC0wQUVKMU42dlF3bmg0Ql9pcnhaWVJvdnIzVlIwNEdqVDUtSDBBbXQwb3l3Z0RNYkJ6UVBMZ0hibUhEcWNkQUFLelJodm5SU0UxTTRFQVA1dWY0LXhlaV82cWZraGlvVFN2Mkg1LVA5SUplUWQyODBDRlZZT2prQ2VUMy1OVk5jVnpLclJ5UjN0MTBPeWloNHZJZHBoN3lNSW9ZRmw5dzlmZlhNMlg?oc=5",
-    "date": "2026-11-24",
-    "source": "it social",
     "summary": ""
    }
   ]
