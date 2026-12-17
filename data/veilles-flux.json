@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-16T15:58:20Z",
+ "updated": "2026-12-17T11:40:37Z",
  "veilles": {
   "tech-perimetre": [
+   {
+    "title": "Cisco ASA et FTD : une faille critique exploitée activement",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2FkaFRTelJpVjNWVm5ELWswNkNEOU5jVEVxV1AwRGJhbU82Mkc1ZFJTU3JnSVlZQ3J4TlZjb1BOTGFKUVZRa2Foc01NQWZBMTJMTTMtU3BidThkYXZzSzlaVnR2NUZrV292aU92R1R5ekg0bjlLNVBXN2x3djUycWczZzJObmFRN3NMbXozZjR4OWl4SHZKNzhTRXBxbEZpOGtlaVJBOWx6eVNsaFJJOGtKTXRJVEg0OWZPQzRrRQ?oc=5",
+    "date": "2026-12-17",
+    "source": "KarloBag.eu",
+    "summary": ""
+   },
+   {
+    "title": "Cisco ASA et FTD CVE-2026-131524, faille VPN CVSS 10.0 déjà exploitée",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2YzOGd5UjhBVDBQMV8zeEQwc2g2U3N0OUh1MEtYdTVNQmhnQUdlbHd0MFZvaXktY3NKOVVBQWh4QVBjMGlHdjJBUC11eGVDeV9fZWxyVkxIV2pQc0h6Y2xxSTNacWR2WUxNVjV3eTdoelpNLVAybnZrVWdOdlN1emNpZnN1VzhsOE15TW1RRkNXQzFMbENGWHZaSTlkbEVo?oc=5",
+    "date": "2026-12-17",
+    "source": "Meteora Web",
+    "summary": ""
+   },
    {
     "title": "Serveurs Windows : 3 000 machines déjà piratées malgré les patchs déployés en urgence",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWl9USlJmeTFldlUyWFMxemZIZkt6QUtOQmpvSTNqMzRmdnBwd0lpU0JZb2x3djdFcWxLSEJ1YnZKaFNCWkRfR2VOTUNiMGRtbkpaZUZtZnU4ZW1oYkdjQVp2QjJjajVHb0RTNU9JX3hRLWxUcHNtYjlxdFc1UDMyWHVqbXpBV2FMR0dRYnNrbjZwOHFERXBJSW5oVk5MNUpNVjFjZnJB0gGrAUFVX3lxTFBId09MSy1FNTdnV2NvNGkyc0Vyb2hjQmt4VWZrOFNVNDlDampHRzBxcXJDTUpvbmtRMlVZX2FOdlBlTU93aXpPa0ZVZ19LT1BoR1ROUXpUVml5aDVuZXdHMmx3STZHS2JDZDl5M01WbEpFcXJqbXNMTVRuNHZmYVFRaTZsTXNlQUtPZEU0UmZEeUhTSkpNdjU1N2RkMDVHZmRQZmI4NGdma3BTcw?oc=5",
@@ -10,25 +24,11 @@
     "summary": ""
    },
    {
-    "title": "D-Link - CVE-2026-151066",
-    "link": "https://cyberveille.esante.gouv.fr/alertes/d-link-cve-2026-151066-2026-12-14",
-    "date": "2026-12-14",
-    "source": "CERT Santé",
-    "summary": "Il s'agit d'une vulnérabilité de traversée de répertoires dans le serveur web jjhttpd du routeur D-Link DIR-820L ( révision matérielle B1 ). Le D-Link DIR-820L est un routeur Wi-Fi po..."
-   },
-   {
     "title": "Faille d’IIS, 3e correctif en 3 jours, mais il ne protège toujours pas les connexions",
     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQb2xtLUFfTGxHbTFSVThfb2FVNUR6aDRMNkZaU1RXbVFJWkJ4R1hYeGJnVGhzM19XNlhKclVyZnNQWWlOb0xUYWVFYUlLaEZ6OXpneU9RblhBRG9JdS1mVG1Ub1Fkek1VRzBGVTBLNzREQlJYWENXcDJpZDlpdi1yTHBTYklEdnROMTVwTzB2UW9FajloTkF0TW9saXdUWlc2ZUZ1aS1ZTEhnTHVCOVJJRV9FYzlBSTZ3a2J2MnBIM1BxVzBqall5UDdISUc3dEZOcDZDTkRqNldjb2RBeG9TN2lRTk0tN01xQU1GNmE4YUZTNE9TTEFIbmt3TktUUTMtMklfTjhzR2ZpeVJTdUE3Qk55dmdQMnJ5?oc=5",
     "date": "2026-12-11",
     "source": "IT Social",
     "summary": ""
-   },
-   {
-    "title": "Fortinet - CVE-2026-147577",
-    "link": "https://cyberveille.esante.gouv.fr/alertes/fortinet-cve-2026-147577-2026-12-11",
-    "date": "2026-12-11",
-    "source": "CERT Santé",
-    "summary": "Il s'agit d'une vulnérabilité de contournement d'authentification dans l' interface d'administration web (GUI) de FortiAnalyzer , FortiManager et de leurs déclinaisons Cloud de..."
    },
    {
     "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
@@ -51,13 +51,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUpieXRicXllUHNNY1YyNXdZQXU3ZWpvdU1BV0IzNlpDWk5GZ3B2LWFTY251anF6cE9NT1VRa1l4VXhpdDJhWmZPVWt5eWs5UVpIZVIyNlEyZzBKSzYtTUszU1R5TG9aLWt1V0VjYjRLMmtlUFJ2Rl83eDFZcDZJSFdHVjBmbzF0Zkl4VERWZXdZRGFUd0RvVElsdW05alBOQXVCN0twdmRRdw?oc=5",
     "date": "2026-12-15",
     "source": "shattered.io",
-    "summary": ""
-   },
-   {
-    "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZWtRNEgxRE1SSy16SE9xTnVtTENodWJoN3Rid0hVX0ZHUkIzVkQwT0hXOXdOUjVSRUl1YnM4cHNRXzdWZzdSZTFMVkpkMXR0UWRHR1lQRTF0N2RGWWZLakp1V1FZNHlFSDIyZTNMdjlkX2tpVk1fRWFZby1QMmJXdEZZSVlYVUxkbmJtbmZjSmF1ckhkbGpPU0VMajJOQ1lwUGJFdnBfaUxRTzYzSy1rMHhRZlVfVFk1Z19IbjYzejNIcEdtUWVBRHMyUXViTEk4UW1UMkNSLUNkbjZ2aldtUjJxWjhoRTdhYzI1Tw?oc=5",
-    "date": "2026-12-10",
-    "source": "ZDNET",
     "summary": ""
    },
    {
@@ -86,6 +79,13 @@
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSGpCSmItcGpKa2hxT19URl9PeGd0WEFCeGhhRC1jVFBHU0RMbTNMOGlnNzJrTTZ5QW9JNjFFZFNLSkthQjhEb2xJYWNCdjBxWWdVclNIRVIwT2F2cEpPaklDMkZUU2hJNGZSSUc0Wl9iaWYwUTFWUnRyc21PMHQxNGUyTWNpXzlJU1NNcmJ3bHBiNVdVZkpLSkF0Z25jcWtPYjJjekJia0pJalB4eTlabF9aTUdyS3NicU5YTllYMEZrcDdpVVlDbXc4UXlQaE1IbnBQNDZPdlFPaTlCVDNQLXJBb2RyX0k2M05hQjNPVlg?oc=5",
     "date": "2026-10-26",
     "source": "Clubic.com",
+    "summary": ""
+   },
+   {
+    "title": "Zero-Trust matériel : comment NVIDIA repense la sécurité des agents IA en entreprise",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yQjVhZnV6VlVzNVJMeWtEZkdaMURBVDJUVklJN0xjZzAwdlZUN2I4bWJWY01ZU0NyMFEzR1NxemljWUhxZ2t0Q3NzYkY2N2dEZThnS01wdkpoVnRyRW9nYkZtZTZKdG9tSEdPTVFWNzVyOHBvTHBlZ2d3?oc=5",
+    "date": "2026-09-29",
+    "source": "lebigdata.fr",
     "summary": ""
    }
   ],
@@ -135,6 +135,13 @@
   ],
   "jur-nis2": [
    {
+    "title": "NIS 2 : le Parlement français adopte enfin la loi Résilience",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZTFuaDFPR3ZtVHVqTkxDM0x6SDJ0ZlZlVTNQOFU3SFNsN3lrbkJxcWJzeEczWGRSMVdUYkk3MkpJT08wM08zVDdtZlF6eGR6VXJaMFZpMThHZ2FDWHQ0S1dSaFE1S1NKSUlDVDlLS2h4cmF6VDY4WUhsZThpSXpXR2FZeU9kOVZWeFNCS0ZHd28?oc=5",
+    "date": "2026-12-16",
+    "source": "incyber news",
+    "summary": ""
+   },
+   {
     "title": "NIS 2 : la France adopte enfin son texte, mais en a-t-elle les moyens ?",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHZNZXpTNGVVc05LU2hvQXgwSms3OHJFSGRSUW1jVkZEajBGdFNIUDhMMmp0V0R6d1ROT3FDVThoSjZOaDVCai02Q3NqRmZMWEF2bTc1YjlnRmx0LVRzdUt3SUZpYnl1VS1XalMxZ2JDYmRSZGdDZFpBWU10dkY1VHNsZEgtMGpWZWhNZXFn?oc=5",
     "date": "2026-12-16",
@@ -149,6 +156,13 @@
     "summary": ""
    },
    {
+    "title": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXA5VEJXdGFKZktEZ0x2NDB5YlM0ZU9WZ0ZQUEtwUWxId0xGcEZIaUhRYlUzTkxsN1V4QnJDMzN2SmI0elZmcmMtWW9UNTJCLTFuUnRGWFVwNGJLWTRPNVhJYzk2ZFk3Z1ZTQkp4TThqYjJ2SDBUQkhubXRfUkJZUDJaOUJ3T1Y5NmpSYUtNSWJnVFdWSnFWUUd2QkxqN2NoYW9kcldhdDR3anZ3Sk5YRGpCdUhpUQ?oc=5",
+    "date": "2026-12-16",
+    "source": "Le Monde Informatique",
+    "summary": ""
+   },
+   {
     "title": "NIS2 : la loi Résilience définitivement adoptée, 15 000 organisations concernées",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3VGUDN2TU5SMlEycXpoOG5EWE5IYndqY3FxQU4zaGFOWHVJNFJJbmU1SmF4UnltWGg4NmI0WjJoa0lZckJDR0hFNXczNjBOR3VibkhwZnJ0MW9rUlJCQnN5SXRpYlhkQ3hQVzZmcFNaYTNiRzlRMW5IdkY1U1I0OGpTT3JiWXZTN3N3bnUyU3BVZmJTWVBHcG1xVGcxRlNlWElBMThuako1UFEwa3hKNnROSi01QQ?oc=5",
     "date": "2026-12-16",
@@ -160,20 +174,6 @@
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnB6NDNEdDlhMFRMSGI4NGhMclZTYjBwZ2RZRHA3SEVHZWZWRWlXWUMyNUpMSjVjOXJZZFZPLUZfLTFNSl9aaFpLazZuOEh2ZHZEaEh2SWg5dlFaTzVSX2w0WXlzWXc3cEgySXFrenhoaU43Q2huZmJfRFhHWVRMQVZOQmdrWDJWTnR5WlN2N1ZQN0hMdDVsQUF6LVlnc1ZhLXVlOGhkdnNxaFRBdURyYUJtckY1MzNWdzJtaGI5dWtvLXZQeTR5YktweWFpSWdyeXkwZlZZYzI5MGxxN2pmZktxMDE2ZDRsNG9PVDlYQQ?oc=5",
     "date": "2026-12-16",
     "source": "IT Social",
-    "summary": ""
-   },
-   {
-    "title": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkt5QkxndXloYVlQZlBBWXh0aUlGWUVfSS13YUtKdXZycWkta2FpNGNaTkc0cHFIZmQ3LTlETGo4OTFZdGFFcGdfQ1JOYjFEbkc1cDZSdEIwcTRJelNEdGNvU3M5MGFsVnVnMnRROHZLYVM0RmZGcmxhdnRfMlZUaGNTaC1hcFUtTHl2ZWRYZk1VcFVEVDhnOHptMXBkcUJVR3JiWDJReHpsMWNJ0gGyAUFVX3lxTFBkNHdUa1R1RlNxMTdLSndrQk44bEd4emplOTdBdkVOUXFuYWpLOWtNTks4S2VmaWtkUE5OMjRxWlVkNVlGX19wT1lnekEycUZPcEVTYVlUR1NNLUdPVzEzVkhzOVFvYkxxbHpNVkphTlRXY3ZaWTlIVi00Q19vUlBCOXZBTkY2dTJwM05KZTh1eEFDcTBKNV9iSjZKSE9HN0JiVnpHVHBPVFNWTkFaM1ZBMlE?oc=5",
-    "date": "2026-12-15",
-    "source": "Silicon.fr",
-    "summary": ""
-   },
-   {
-    "title": "NIS 2 enfin adopté : ce qui s’applique immédiatement et le reste",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdDRTUHlrdUJkRXp2QzQ5Mi1MNDFjZmFxUVRzdzhjank2aVk5WXRva09nODl4X1lQeFN4QnhLQ0pVb2R1T2Vibk9hLTc2cDcwaFlnOTJkZ1h4TjZCMkU1MFhaWDVqY3A4SnZldW90RndNY3o5bU9XcFFQeDRyakF3cWtuMDZacnc?oc=5",
-    "date": "2026-12-15",
-    "source": "ITforBusiness.fr",
     "summary": ""
    }
   ]
