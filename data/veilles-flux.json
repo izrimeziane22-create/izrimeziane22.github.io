@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-17T11:40:37Z",
+ "updated": "2026-12-18T11:18:48Z",
  "veilles": {
   "tech-perimetre": [
    {
-    "title": "Cisco ASA et FTD : une faille critique exploitée activement",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2FkaFRTelJpVjNWVm5ELWswNkNEOU5jVEVxV1AwRGJhbU82Mkc1ZFJTU3JnSVlZQ3J4TlZjb1BOTGFKUVZRa2Foc01NQWZBMTJMTTMtU3BidThkYXZzSzlaVnR2NUZrV292aU92R1R5ekg0bjlLNVBXN2x3djUycWczZzJObmFRN3NMbXozZjR4OWl4SHZKNzhTRXBxbEZpOGtlaVJBOWx6eVNsaFJJOGtKTXRJVEg0OWZPQzRrRQ?oc=5",
+    "title": "Cisco et Fortinet : la CISA recense deux failles exploitées",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOTV1TFU3Z0cyREcxSVdBVG5SLW1IRlJSeHoxd0Z4cUFxR1NWQm1MM2xGc2p4Y1d6WjFHV0xSR2p3b1lmNi1COW5uaTBzM2xpMUY0bE1vNXh4SG03VlgzSDBVdU9Ga3pNeXlSQW9ZSkN6VjZJZmo1VjkxTzkyM1VKNDdDa3ZhdnVXUENF?oc=5",
+    "date": "2026-12-18",
+    "source": "NeoTeo",
+    "summary": ""
+   },
+   {
+    "title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEhVVW9xY1puWm8xZ3hUd3I0X3FCeThfaTMyQ1g2UlpPQzgzLUFLeTFqVXV1aVBNOGVvTHgzQkhyaDVFd19PU29GeTBhVkJuaVNraHVuWjlQMF9DeW1QeWRRaUd4UWFwd1VmcXA3amNTS21FVjR6VW1yUTB0cVN6WGE4cjlER0xfZjlwN2VNZklnSTNBTmV2eEJrVVFDWDlxaVoyR2dwLTc2ZHRsdEk2ZEJxb3AteHJDV1RXSF9HQ1BSOEVEb01wREZxajV4UFY5OElaYUF1NzFGWlhx?oc=5",
     "date": "2026-12-17",
-    "source": "KarloBag.eu",
+    "source": "Le Monde Informatique",
     "summary": ""
    },
    {
-    "title": "Cisco ASA et FTD CVE-2026-131524, faille VPN CVSS 10.0 déjà exploitée",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2YzOGd5UjhBVDBQMV8zeEQwc2g2U3N0OUh1MEtYdTVNQmhnQUdlbHd0MFZvaXktY3NKOVVBQWh4QVBjMGlHdjJBUC11eGVDeV9fZWxyVkxIV2pQc0h6Y2xxSTNacWR2WUxNVjV3eTdoelpNLVAybnZrVWdOdlN1emNpZnN1VzhsOE15TW1RRkNXQzFMbENGWHZaSTlkbEVo?oc=5",
+    "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPODMzVkc4bUxCSGFYelhLVHNKMnMyOTlNbkNncEJ6dVo5Zzl4d0ozeS1NMTdrTktQZ0dmb1BMdEltYmdoR0VNR1ZBSU80YW50eVNuamxCUlRna0hZUm8xWEQyc3MteF9pRnR3RjJfSjhpUkVtVFRjbkl6M2FxTEpkaDhKeHJWVk5wUmJYRkZ0Ny1DcTR1TTlZVDhzQUx4SW5aZkc1VUhQWTBrUXFUejh6UURfNXNJUFQ1R3dGeTh3M1BKdlNjR0RZYlZTRlFvX0pVODlMaXUwd0VmT1kwV1llNDl3TGlkeEZranc?oc=5",
     "date": "2026-12-17",
-    "source": "Meteora Web",
+    "source": "Le Monde Informatique",
     "summary": ""
    },
    {
-    "title": "Serveurs Windows : 3 000 machines déjà piratées malgré les patchs déployés en urgence",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWl9USlJmeTFldlUyWFMxemZIZkt6QUtOQmpvSTNqMzRmdnBwd0lpU0JZb2x3djdFcWxLSEJ1YnZKaFNCWkRfR2VOTUNiMGRtbkpaZUZtZnU4ZW1oYkdjQVp2QjJjajVHb0RTNU9JX3hRLWxUcHNtYjlxdFc1UDMyWHVqbXpBV2FMR0dRYnNrbjZwOHFERXBJSW5oVk5MNUpNVjFjZnJB0gGrAUFVX3lxTFBId09MSy1FNTdnV2NvNGkyc0Vyb2hjQmt4VWZrOFNVNDlDampHRzBxcXJDTUpvbmtRMlVZX2FOdlBlTU93aXpPa0ZVZ19LT1BoR1ROUXpUVml5aDVuZXdHMmx3STZHS2JDZDl5M01WbEpFcXJqbXNMTVRuNHZmYVFRaTZsTXNlQUtPZEU0UmZEeUhTSkpNdjU1N2RkMDVHZmRQZmI4NGdma3BTcw?oc=5",
-    "date": "2026-12-15",
-    "source": "Génération NT",
+    "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWjQ0Tjdaa0E0QjVvTWVXbnIwVnpmbVJKVE90Y0ZicmRTVWVqWjgwa2UyWG4tV0NGNFVkMTJ4LVZjb2JNNmtOck84QWZUVGgyQTB5d0pUYVEyMVhCNXFVMHZ3NldRU1QzTm9mZ3oySEhvdG5Sd1BHUWR4SEZLNWJBS2RiRTZFOVNuNld0U21VeEJkaDBBcmZBcm5VMlBNVFg1bVE2YlRVSUhSRmhQZGFPRDF1V2JvZ092TmxNYzc3dXN1TFE?oc=5",
+    "date": "2026-12-17",
+    "source": "Le Monde Informatique",
     "summary": ""
    },
    {
-    "title": "Faille d’IIS, 3e correctif en 3 jours, mais il ne protège toujours pas les connexions",
-    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQb2xtLUFfTGxHbTFSVThfb2FVNUR6aDRMNkZaU1RXbVFJWkJ4R1hYeGJnVGhzM19XNlhKclVyZnNQWWlOb0xUYWVFYUlLaEZ6OXpneU9RblhBRG9JdS1mVG1Ub1Fkek1VRzBGVTBLNzREQlJYWENXcDJpZDlpdi1yTHBTYklEdnROMTVwTzB2UW9FajloTkF0TW9saXdUWlc2ZUZ1aS1ZTEhnTHVCOVJJRV9FYzlBSTZ3a2J2MnBIM1BxVzBqall5UDdISUc3dEZOcDZDTkRqNldjb2RBeG9TN2lRTk0tN01xQU1GNmE4YUZTNE9TTEFIbmt3TktUUTMtMklfTjhzR2ZpeVJTdUE3Qk55dmdQMnJ5?oc=5",
-    "date": "2026-12-11",
-    "source": "IT Social",
+    "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTnFwVmZpX3R5dDVqaC1uVVFIRE9WaTJweDRkVWJpaGhJZFB4OWZwS1gzZk5vVUNrWkFuVFdEWU9kd3B6aHdKbzVCb1ZPc2dVaVJzRV9jUW0tbzNzcjJTdW5mbzVzT2pFdlY5N05ualdfbUpYNE9XZGI3MnA0X25LZmQ1SGFUUWxoOEdxaUdXSkNxUWJDZEQxeGZxdUVvOTZkNXJiMjd3c1BsZG0yT1ltOG5BR0s5UGJjUnBVOFZn?oc=5",
+    "date": "2026-12-17",
+    "source": "Le Monde Informatique",
     "summary": ""
    },
    {
-    "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
-    "date": "2026-12-11",
-    "source": "CERT-FR",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…"
-   },
-   {
-    "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
-    "date": "2026-12-11",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS)."
+    "title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGVMWXlLRXBZd3FSaUlrUHd3OVJ6NmhQQmN5STFyRmxYZTVhYmw2Q3Nsay15NzIxdWw4NzVGN1ZHSlZwNXhFNExKRExxNEpVSXZwYUFCUC1tTF9HMXdCQnNCSEtrejliRFR4dzN1cTRiSE5UNkg4RjI5Z1pYYlJnVnNwUUk2em1XR3JwaDRHOVZ1dzhJcHNHMEFzSWkyR1Y4bkp1ZlRGTkxtNmNVbnRzNUFtU1NrUU1WS0pJdUZhZUlISXNhQ3NjYXBpdWhxZw?oc=5",
+    "date": "2026-12-17",
+    "source": "Le Monde Informatique",
+    "summary": ""
    }
   ],
   "tech-zerotrust": [
@@ -61,20 +61,6 @@
     "summary": ""
    },
    {
-    "title": "Top 10 des solutions ZTNA: évaluations, taille et tarification",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlbjQ4S1FZV1doM2NxSFVUZHhvOW5RQ1lEWGk0SHlRTGlFWXVyU3EtLVZGZzNTd1ZHNHZaSlJDVDM2QW5KY3ZaRktyU3Vqd1RUeEE?oc=5",
-    "date": "2026-11-04",
-    "source": "AIMultiple",
-    "summary": ""
-   },
-   {
-    "title": "Top 8 des outils de segmentation réseau",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nSUM0eVF3UnZEZk02WXVRLTZNX1VvRW1CWVFvTG5IMkx1VzhjQmQwTXpHNWhJTG1nNjhiamtYaGdDcUo2QWxIOGFnS2V3UEp3bDNhSEY5MWs1RjFHTjExX2pB?oc=5",
-    "date": "2026-11-03",
-    "source": "AIMultiple",
-    "summary": ""
-   },
-   {
     "title": "Zero Trust : la doctrine de sécurité des grandes entreprises est-elle vraiment applicable dans une PME de 20 personnes ?",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSGpCSmItcGpKa2hxT19URl9PeGd0WEFCeGhhRC1jVFBHU0RMbTNMOGlnNzJrTTZ5QW9JNjFFZFNLSkthQjhEb2xJYWNCdjBxWWdVclNIRVIwT2F2cEpPaklDMkZUU2hJNGZSSUc0Wl9iaWYwUTFWUnRyc21PMHQxNGUyTWNpXzlJU1NNcmJ3bHBiNVdVZkpLSkF0Z25jcWtPYjJjekJia0pJalB4eTlabF9aTUdyS3NicU5YTllYMEZrcDdpVVlDbXc4UXlQaE1IbnBQNDZPdlFPaTlCVDNQLXJBb2RyX0k2M05hQjNPVlg?oc=5",
     "date": "2026-10-26",
@@ -86,6 +72,20 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yQjVhZnV6VlVzNVJMeWtEZkdaMURBVDJUVklJN0xjZzAwdlZUN2I4bWJWY01ZU0NyMFEzR1NxemljWUhxZ2t0Q3NzYkY2N2dEZThnS01wdkpoVnRyRW9nYkZtZTZKdG9tSEdPTVFWNzVyOHBvTHBlZ2d3?oc=5",
     "date": "2026-09-29",
     "source": "lebigdata.fr",
+    "summary": ""
+   },
+   {
+    "title": "Cloudflare Tunnel : Zero Trust en 12 Étapes, 60 Min [2026]",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ekxjVUI2bGlENXphTFByXzU0bkRxeEl3MGJLLTY0YkxuTlUyazhXUHkzV2dxRWs5aThpc0VoWjk1dHM3TjJIVmhacFBlSE5VbHhhUGZ2UXhwUUc4Y0RNMmI5WFJEbkk2YmlzVW5BalJvYVpseGc?oc=5",
+    "date": "2026-08-28",
+    "source": "shattered.io",
+    "summary": ""
+   },
+   {
+    "title": "un Leader des Magic Quadrant™ 2026 de Gartner® dédiés au SSE et au SASE",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rMEt0SzNlU0FIOXhBemlMcWNVSjhRS1AxTlJxYzFsZE9Vb09qSWR0QndYZk5pRUV2QzhVamw0QjhUN01UOU94THNtbENRWWt5eFpBTVN5SlNXMnY0czUxelJYLXBkSDFCYWc?oc=5",
+    "date": "2026-08-04",
+    "source": "Zscaler",
     "summary": ""
    }
   ],
@@ -126,10 +126,10 @@
     "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences…"
    },
    {
-    "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55c25BMmVhTkpTZjdUZTBHaHRzT29WRjRfby0wRGdPYVg3N0Qyc0ktU294YzRLVHJsZkszcm1hTEdDZWNYeUVEMTdJRWtlV1BUTGFkVVVqVQ?oc=5",
+    "title": "Petite amende CNIL : 61 sanctions simplifiées en 2026 et des montants voisins chez les autres autorités européennes",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94UXkyZWppeGV0a2FsR19WX3dlb0RHU3cwMktkLVEwVElvRWZwS3o0cmgtN1JCZGRBZ2NCeXMzVVNLdzdHbHhkTGp5aTc4SFd0dXhLd3h3eVE5TGFnQy1XT3Zmck1HSkd0ck8wZERXLUNQQldOSERObTRlRFd3Zw?oc=5",
     "date": "2026-12-11",
-    "source": "CNIL",
+    "source": "dpo partage",
     "summary": ""
    }
   ],
