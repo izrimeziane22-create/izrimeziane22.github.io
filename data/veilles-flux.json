@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:49:59Z",
+ "updated": "2026-12-21T12:58:11Z",
  "veilles": {
   "tech-perimetre": [
    {
@@ -8,13 +8,6 @@
     "date": "2026-12-18",
     "source": "CERT Santé",
     "summary": "Il s'agit d'un débordement de tampon dans le tas, dans le serveur web VPN de Cisco Secure Firewall ASA et FTD, Cisco Secure Firewall Adaptive Security Appliance et Secure Firewall..."
-   },
-   {
-    "title": "Cisco et Fortinet : la CISA recense deux failles exploitées",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOTV1TFU3Z0cyREcxSVdBVG5SLW1IRlJSeHoxd0Z4cUFxR1NWQm1MM2xGc2p4Y1d6WjFHV0xSR2p3b1lmNi1COW5uaTBzM2xpMUY0bE1vNXh4SG03VlgzSDBVdU9Ga3pNeXlSQW9ZSkN6VjZJZmo1VjkxTzkyM1VKNDdDa3ZhdnVXUENF?oc=5",
-    "date": "2026-12-18",
-    "source": "NeoTeo",
-    "summary": ""
    },
    {
     "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
@@ -31,18 +24,25 @@
     "summary": ""
    },
    {
-    "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPODMzVkc4bUxCSGFYelhLVHNKMnMyOTlNbkNncEJ6dVo5Zzl4d0ozeS1NMTdrTktQZ0dmb1BMdEltYmdoR0VNR1ZBSU80YW50eVNuamxCUlRna0hZUm8xWEQyc3MteF9pRnR3RjJfSjhpUkVtVFRjbkl6M2FxTEpkaDhKeHJWVk5wUmJYRkZ0Ny1DcTR1TTlZVDhzQUx4SW5aZkc1VUhQWTBrUXFUejh6UURfNXNJUFQ1R3dGeTh3M1BKdlNjR0RZYlZTRlFvX0pVODlMaXUwd0VmT1kwV1llNDl3TGlkeEZranc?oc=5",
+    "title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGVMWXlLRXBZd3FSaUlrUHd3OVJ6NmhQQmN5STFyRmxYZTVhYmw2Q3Nsay15NzIxdWw4NzVGN1ZHSlZwNXhFNExKRExxNEpVSXZwYUFCUC1tTF9HMXdCQnNCSEtrejliRFR4dzN1cTRiSE5UNkg4RjI5Z1pYYlJnVnNwUUk2em1XR3JwaDRHOVZ1dzhJcHNHMEFzSWkyR1Y4bkp1ZlRGTkxtNmNVbnRzNUFtU1NrUU1WS0pJdUZhZUlISXNhQ3NjYXBpdWhxZw?oc=5",
     "date": "2026-12-17",
     "source": "Le Monde Informatique",
     "summary": ""
    },
    {
-    "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWjQ0Tjdaa0E0QjVvTWVXbnIwVnpmbVJKVE90Y0ZicmRTVWVqWjgwa2UyWG4tV0NGNFVkMTJ4LVZjb2JNNmtOck84QWZUVGgyQTB5d0pUYVEyMVhCNXFVMHZ3NldRU1QzTm9mZ3oySEhvdG5Sd1BHUWR4SEZLNWJBS2RiRTZFOVNuNld0U21VeEJkaDBBcmZBcm5VMlBNVFg1bVE2YlRVSUhSRmhQZGFPRDF1V2JvZ092TmxNYzc3dXN1TFE?oc=5",
+    "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
     "date": "2026-12-17",
-    "source": "Le Monde Informatique",
-    "summary": ""
+    "source": "CERT-FR",
+    "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure…"
+   },
+   {
+    "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+    "date": "2026-12-17",
+    "source": "CERT-FR",
+    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité."
    }
   ],
   "tech-zerotrust": [
@@ -91,6 +91,27 @@
   ],
   "jur-rgpd": [
    {
+    "title": "Indemnisation fuite de données : pourquoi l'amende CNIL va à l'État et comment joue l'article 82 du RGPD",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZGtIeVpIcGlDMU15VXVCWFJKTFFWYlpGcXV1TW8xVmhLSjRzdGpyQ19iMktPS2pERmt5eFBoYlhQQ1FCb081NW9seHo0Q0Fyd0taQVZHMmlSdnRXN0lzMVZvbFNfNFkyUUQyVFFWYnkzajB0NUtPaGg0YXlycVR6M3ZPSlRrenI3UVQyUUtQRQ?oc=5",
+    "date": "2026-12-21",
+    "source": "dpo partage",
+    "summary": ""
+   },
+   {
+    "title": "Notification violation de données CNIL : même pour 1 personne",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbldzaElJTEFBZGlwQlBmT3E5TVczcnd1RVNfUUhOcks1TzlpdVdyOUZoMnFnaVBLWldWMnBfSnJHSFRBWHp6V09RbV9xZFZtcEV0R0tCenRqOVpSSGg4VTRkVlFwckZZcXU0YWJuSzFHdURETUt2dzRJaGZCNkZ5bWdfZzNmcnZZZUF4ZHcxV2Y?oc=5",
+    "date": "2026-12-20",
+    "source": "dpo partage",
+    "summary": ""
+   },
+   {
+    "title": "IA et RGPD en PME : deux idées reçues sur la CNIL et l’anonymisation des prompts",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ1BPZC1oNW13Ul9rUV9JV09yNTNjTHhNdzBadmoybE5kOTBIVEhfX0FCcm84ZmFXWDdNMV80N0p0ckpJOFVUVXc3R1M3a29kYTVxZE5KZ1doWTZXcHBIUUJFUEowem85QXRMUjg2Y1RObU5vSEFaTWQtTEE0NU42Umhzc2U?oc=5",
+    "date": "2026-12-20",
+    "source": "dpo partage",
+    "summary": ""
+   },
+   {
     "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
     "link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
     "date": "2026-12-18",
@@ -110,30 +131,16 @@
     "date": "2026-12-15",
     "source": "CNIL",
     "summary": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL."
-   },
-   {
-    "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
-    "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
-    "date": "2026-12-14",
-    "source": "CNIL",
-    "summary": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier. La CNIL et VIGINUM publient 8…"
-   },
-   {
-    "title": "Mots de passe trop faibles, cookies illégaux, la CNIL sanctionne 38 organismes",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPajFfODRkZm9UMmtjS2p4RXZxc3NLUjFPWkRSM0c0VC0tZjc3ZGtIbGthUDd1QjVqWXpTaURYMW1BQ1k5eVV1WHA3QnN6M0JabFhOUlFzeXd0c0psMUowVVN6N0tYY3NUd3dHN2NnRWJENFlDay1fYUMtN2FVaXVyTWlPU19wcGZuZXJpQ3FGMFh0UTZaZFVFTDg0SVNMSFBlNlRsMkhfOTUwTTVw?oc=5",
-    "date": "2026-12-13",
-    "source": "FrenchBreaches",
-    "summary": ""
-   },
-   {
-    "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
-    "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
-    "date": "2026-12-11",
-    "source": "CNIL",
-    "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences…"
    }
   ],
   "jur-nis2": [
+   {
+    "title": "NIS2 2027 : loi Résilience, êtes-vous concerné ? Test en 5 questions",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MTlJud1BiUzUzSEZpNXlzQUxGUFZvMFJPX3FMWUF5TGEzRXppYmozNHoxUklCNF82VS1KTmlESUt0bHBlQloyd0E1TjVUMVJPNGVZMEI0TkdUd3FQWldYdjhmVTFIQTRxdHJkbnFjb0p6czhLaC1vWQ?oc=5",
+    "date": "2026-12-20",
+    "source": "dpo partage",
+    "summary": ""
+   },
    {
     "title": "NIS 2 : le Parlement français adopte enfin la loi Résilience",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZTFuaDFPR3ZtVHVqTkxDM0x6SDJ0ZlZlVTNQOFU3SFNsN3lrbkJxcWJzeEczWGRSMVdUYkk3MkpJT08wM08zVDdtZlF6eGR6VXJaMFZpMThHZ2FDWHQ0S1dSaFE1S1NKSUlDVDlLS2h4cmF6VDY4WUhsZThpSXpXR2FZeU9kOVZWeFNCS0ZHd28?oc=5",
@@ -167,13 +174,6 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3VGUDN2TU5SMlEycXpoOG5EWE5IYndqY3FxQU4zaGFOWHVJNFJJbmU1SmF4UnltWGg4NmI0WjJoa0lZckJDR0hFNXczNjBOR3VibkhwZnJ0MW9rUlJCQnN5SXRpYlhkQ3hQVzZmcFNaYTNiRzlRMW5IdkY1U1I0OGpTT3JiWXZTN3N3bnUyU3BVZmJTWVBHcG1xVGcxRlNlWElBMThuako1UFEwa3hKNnROSi01QQ?oc=5",
     "date": "2026-12-16",
     "source": "Solutions-Numeriques",
-    "summary": ""
-   },
-   {
-    "title": "Loi Résilience adoptée, quelque 15 000 entités entrent dans le champ de la directive européenne NIS 2",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnB6NDNEdDlhMFRMSGI4NGhMclZTYjBwZ2RZRHA3SEVHZWZWRWlXWUMyNUpMSjVjOXJZZFZPLUZfLTFNSl9aaFpLazZuOEh2ZHZEaEh2SWg5dlFaTzVSX2w0WXlzWXc3cEgySXFrenhoaU43Q2huZmJfRFhHWVRMQVZOQmdrWDJWTnR5WlN2N1ZQN0hMdDVsQUF6LVlnc1ZhLXVlOGhkdnNxaFRBdURyYUJtckY1MzNWdzJtaGI5dWtvLXZQeTR5YktweWFpSWdyeXkwZlZZYzI5MGxxN2pmZktxMDE2ZDRsNG9PVDlYQQ?oc=5",
-    "date": "2026-12-16",
-    "source": "IT Social",
     "summary": ""
    }
   ]
