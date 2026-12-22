@@ -1,13 +1,20 @@
 {
- "updated": "2026-12-21T12:58:11Z",
+ "updated": "2026-12-22T12:41:32Z",
  "veilles": {
   "tech-perimetre": [
    {
-    "title": "Cisco Secure Firewall ASA et FTD - CVE-2026-131524",
-    "link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/cisco-secure-firewall-asa-et-ftd-cve-2026-131524-2026-12-18-0",
-    "date": "2026-12-18",
+    "title": "SonicWall SMA 1000 - CVE-2026-152654",
+    "link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/sonicwall-sma-1000-cve-2026-152654-2026-12-21",
+    "date": "2026-12-21",
     "source": "CERT Santé",
-    "summary": "Il s'agit d'un débordement de tampon dans le tas, dans le serveur web VPN de Cisco Secure Firewall ASA et FTD, Cisco Secure Firewall Adaptive Security Appliance et Secure Firewall..."
+    "summary": "Il s'agit d'une vulnérabilité de contournement de l'authentification dans l'API REST de la console de gestion des SonicWall SMA 1000 en version 12.4.x. Un attaquant distant non ..."
+   },
+   {
+    "title": "Canonical LXD - CVE-2026-153034",
+    "link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/canonical-lxd-cve-2026-153034-2026-12-21",
+    "date": "2026-12-21",
+    "source": "CERT Santé",
+    "summary": "Il s'agit d'une vulnérabilité d'injection de commandes système dans le pilote de pare-feu xtables de LXD . Le nom d'interface hôte d'une carte réseau pontée n'est pas validé. Lors..."
    },
    {
     "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
@@ -19,13 +26,6 @@
    {
     "title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEhVVW9xY1puWm8xZ3hUd3I0X3FCeThfaTMyQ1g2UlpPQzgzLUFLeTFqVXV1aVBNOGVvTHgzQkhyaDVFd19PU29GeTBhVkJuaVNraHVuWjlQMF9DeW1QeWRRaUd4UWFwd1VmcXA3amNTS21FVjR6VW1yUTB0cVN6WGE4cjlER0xfZjlwN2VNZklnSTNBTmV2eEJrVVFDWDlxaVoyR2dwLTc2ZHRsdEk2ZEJxb3AteHJDV1RXSF9HQ1BSOEVEb01wREZxajV4UFY5OElaYUF1NzFGWlhx?oc=5",
-    "date": "2026-12-17",
-    "source": "Le Monde Informatique",
-    "summary": ""
-   },
-   {
-    "title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGVMWXlLRXBZd3FSaUlrUHd3OVJ6NmhQQmN5STFyRmxYZTVhYmw2Q3Nsay15NzIxdWw4NzVGN1ZHSlZwNXhFNExKRExxNEpVSXZwYUFCUC1tTF9HMXdCQnNCSEtrejliRFR4dzN1cTRiSE5UNkg4RjI5Z1pYYlJnVnNwUUk2em1XR3JwaDRHOVZ1dzhJcHNHMEFzSWkyR1Y4bkp1ZlRGTkxtNmNVbnRzNUFtU1NrUU1WS0pJdUZhZUlISXNhQ3NjYXBpdWhxZw?oc=5",
     "date": "2026-12-17",
     "source": "Le Monde Informatique",
     "summary": ""
@@ -47,6 +47,13 @@
   ],
   "tech-zerotrust": [
    {
+    "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
+    "link": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
+    "date": "2026-12-21",
+    "source": "IT-Connect",
+    "summary": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir. Le post Keycloak : la faille critique CVE-2026-127227 serait…"
+   },
+   {
     "title": "ZTNA : 4 offres comparées face au VPN dès 0 $",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUpieXRicXllUHNNY1YyNXdZQXU3ZWpvdU1BV0IzNlpDWk5GZ3B2LWFTY251anF6cE9NT1VRa1l4VXhpdDJhWmZPVWt5eWs5UVpIZVIyNlEyZzBKSzYtTUszU1R5TG9aLWt1V0VjYjRLMmtlUFJ2Rl83eDFZcDZJSFdHVjBmbzF0Zkl4VERWZXdZRGFUd0RvVElsdW05alBOQXVCN0twdmRRdw?oc=5",
     "date": "2026-12-15",
@@ -58,20 +65,6 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmFaZUFrYnd2eDQtVHJYSVdfcWNvaVBkal9qNERRdDF6UmllcHNXbFhSaTJrZnFOQVcyTTlENzRSVXRZd3YyZ0FWbVVQMmpwNzNXdTAwbGw2ZHhZcFFtVElsZ1VTR25YOXd3NWl1djFVOE0wZHVUWFhRZ21xWkg3NVFPd2hwSFBMcU1yWnMtYXNadUxjV1MtM1dfUGRjeGg4WHhTVXI2bjN5OG5CT3o2VHp4TGlpaXRnVWlaMA?oc=5",
     "date": "2026-11-08",
     "source": "Le Monde Informatique",
-    "summary": ""
-   },
-   {
-    "title": "Top 10 des solutions ZTNA: évaluations, taille et tarification",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlbjQ4S1FZV1doM2NxSFVUZHhvOW5RQ1lEWGk0SHlRTGlFWXVyU3EtLVZGZzNTd1ZHNHZaSlJDVDM2QW5KY3ZaRktyU3Vqd1RUeEE?oc=5",
-    "date": "2026-11-04",
-    "source": "AIMultiple",
-    "summary": ""
-   },
-   {
-    "title": "Top 8 des outils de segmentation réseau",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nSUM0eVF3UnZEZk02WXVRLTZNX1VvRW1CWVFvTG5IMkx1VzhjQmQwTXpHNWhJTG1nNjhiamtYaGdDcUo2QWxIOGFnS2V3UEp3bDNhSEY5MWs1RjFHTjExX2pB?oc=5",
-    "date": "2026-11-03",
-    "source": "AIMultiple",
     "summary": ""
    },
    {
@@ -87,9 +80,30 @@
     "date": "2026-09-29",
     "source": "lebigdata.fr",
     "summary": ""
+   },
+   {
+    "title": "Cloudflare Tunnel : Zero Trust en 12 Étapes, 60 Min [2026]",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ekxjVUI2bGlENXphTFByXzU0bkRxeEl3MGJLLTY0YkxuTlUyazhXUHkzV2dxRWs5aThpc0VoWjk1dHM3TjJIVmhacFBlSE5VbHhhUGZ2UXhwUUc4Y0RNMmI5WFJEbkk2YmlzVW5BalJvYVpseGc?oc=5",
+    "date": "2026-08-28",
+    "source": "shattered.io",
+    "summary": ""
    }
   ],
   "jur-rgpd": [
+   {
+    "title": "Sanctions CNIL 2026 : 65,24 millions d’euros publiés, la sécurité domine",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mSHhUWjRuWHpUNnJHNU5VRVNsa0RTWTdlWXl1bkoyVHc1UFlfS0p4VTdadU5kUjlTMlFsbWNmQk5VbU5CMTFPOXZ1bGJ2amVzUHkySm83T05GbXVmeXdRX1YxSQ?oc=5",
+    "date": "2026-12-21",
+    "source": "dpo partage",
+    "summary": ""
+   },
+   {
+    "title": "Certification « Sous-traitant RGPD » : le futur label européen de confiance",
+    "link": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+    "date": "2026-12-21",
+    "source": "CNIL",
+    "summary": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de…"
+   },
    {
     "title": "Indemnisation fuite de données : pourquoi l'amende CNIL va à l'État et comment joue l'article 82 du RGPD",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZGtIeVpIcGlDMU15VXVCWFJKTFFWYlpGcXV1TW8xVmhLSjRzdGpyQ19iMktPS2pERmt5eFBoYlhQQ1FCb081NW9seHo0Q0Fyd0taQVZHMmlSdnRXN0lzMVZvbFNfNFkyUUQyVFFWYnkzajB0NUtPaGg0YXlycVR6M3ZPSlRrenI3UVQyUUtQRQ?oc=5",
@@ -117,30 +131,9 @@
     "date": "2026-12-18",
     "source": "CNIL",
     "summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les…"
-   },
-   {
-    "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
-    "link": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
-    "date": "2026-12-16",
-    "source": "CNIL",
-    "summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux. Avec 81 000…"
-   },
-   {
-    "title": "Rapport social unique",
-    "link": "https://www.cnil.fr/fr/rapport-social-unique",
-    "date": "2026-12-15",
-    "source": "CNIL",
-    "summary": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL."
    }
   ],
   "jur-nis2": [
-   {
-    "title": "NIS2 2027 : loi Résilience, êtes-vous concerné ? Test en 5 questions",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MTlJud1BiUzUzSEZpNXlzQUxGUFZvMFJPX3FMWUF5TGEzRXppYmozNHoxUklCNF82VS1KTmlESUt0bHBlQloyd0E1TjVUMVJPNGVZMEI0TkdUd3FQWldYdjhmVTFIQTRxdHJkbnFjb0p6czhLaC1vWQ?oc=5",
-    "date": "2026-12-20",
-    "source": "dpo partage",
-    "summary": ""
-   },
    {
     "title": "NIS 2 : le Parlement français adopte enfin la loi Résilience",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZTFuaDFPR3ZtVHVqTkxDM0x6SDJ0ZlZlVTNQOFU3SFNsN3lrbkJxcWJzeEczWGRSMVdUYkk3MkpJT08wM08zVDdtZlF6eGR6VXJaMFZpMThHZ2FDWHQ0S1dSaFE1S1NKSUlDVDlLS2h4cmF6VDY4WUhsZThpSXpXR2FZeU9kOVZWeFNCS0ZHd28?oc=5",
@@ -156,13 +149,6 @@
     "summary": ""
    },
    {
-    "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3Z0UxTnhwNlRmVVdfOXB4QWRLcTNNWERQWjN5R0ZsdTQ1QWltZHVhRHVYQTVWM0lyZlRuLTdreUZpMkV6N1kzVTZ5TGQtVmFEUTlRMkstaUUtejA4Ql9tUE00UXlPUQ?oc=5",
-    "date": "2026-12-16",
-    "source": "IT-Connect",
-    "summary": ""
-   },
-   {
     "title": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXA5VEJXdGFKZktEZ0x2NDB5YlM0ZU9WZ0ZQUEtwUWxId0xGcEZIaUhRYlUzTkxsN1V4QnJDMzN2SmI0elZmcmMtWW9UNTJCLTFuUnRGWFVwNGJLWTRPNVhJYzk2ZFk3Z1ZTQkp4TThqYjJ2SDBUQkhubXRfUkJZUDJaOUJ3T1Y5NmpSYUtNSWJnVFdWSnFWUUd2QkxqN2NoYW9kcldhdDR3anZ3Sk5YRGpCdUhpUQ?oc=5",
     "date": "2026-12-16",
@@ -174,6 +160,20 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3VGUDN2TU5SMlEycXpoOG5EWE5IYndqY3FxQU4zaGFOWHVJNFJJbmU1SmF4UnltWGg4NmI0WjJoa0lZckJDR0hFNXczNjBOR3VibkhwZnJ0MW9rUlJCQnN5SXRpYlhkQ3hQVzZmcFNaYTNiRzlRMW5IdkY1U1I0OGpTT3JiWXZTN3N3bnUyU3BVZmJTWVBHcG1xVGcxRlNlWElBMThuako1UFEwa3hKNnROSi01QQ?oc=5",
     "date": "2026-12-16",
     "source": "Solutions-Numeriques",
+    "summary": ""
+   },
+   {
+    "title": "Loi Résilience adoptée, quelque 15 000 entités entrent dans le champ de la directive européenne NIS 2",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnB6NDNEdDlhMFRMSGI4NGhMclZTYjBwZ2RZRHA3SEVHZWZWRWlXWUMyNUpMSjVjOXJZZFZPLUZfLTFNSl9aaFpLazZuOEh2ZHZEaEh2SWg5dlFaTzVSX2w0WXlzWXc3cEgySXFrenhoaU43Q2huZmJfRFhHWVRMQVZOQmdrWDJWTnR5WlN2N1ZQN0hMdDVsQUF6LVlnc1ZhLXVlOGhkdnNxaFRBdURyYUJtckY1MzNWdzJtaGI5dWtvLXZQeTR5YktweWFpSWdyeXkwZlZZYzI5MGxxN2pmZktxMDE2ZDRsNG9PVDlYQQ?oc=5",
+    "date": "2026-12-16",
+    "source": "it social",
+    "summary": ""
+   },
+   {
+    "title": "Les entreprises devront signaler leurs incidents de cybersécurité en 24 heures avec la loi NIS 2",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVExbURidTExOHVybDB3cE1lQzJUckdsdkx5N2F1eVdUYjl2SWtENTBoNnNxQk56S3ZQUTEwQjdsOGgxd1RxcFBtZm5MZWV0SkdJTDR5RjhnV01Vdjh5elZnVlp0bU1pSVQxZzkyVFN4Y1k0RGg3dXJxRGpqUzNSWDBQcjlnVlFLNmxLRGZnUkhQUENDRDhnb0huTQ?oc=5",
+    "date": "2026-12-16",
+    "source": "Clubic.com",
     "summary": ""
    }
   ]
