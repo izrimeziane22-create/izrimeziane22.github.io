@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:41:32Z",
+ "updated": "2026-12-23T12:18:42Z",
  "veilles": {
   "tech-perimetre": [
    {
@@ -47,13 +47,6 @@
   ],
   "tech-zerotrust": [
    {
-    "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
-    "link": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
-    "date": "2026-12-21",
-    "source": "IT-Connect",
-    "summary": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir. Le post Keycloak : la faille critique CVE-2026-127227 serait…"
-   },
-   {
     "title": "ZTNA : 4 offres comparées face au VPN dès 0 $",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUpieXRicXllUHNNY1YyNXdZQXU3ZWpvdU1BV0IzNlpDWk5GZ3B2LWFTY251anF6cE9NT1VRa1l4VXhpdDJhWmZPVWt5eWs5UVpIZVIyNlEyZzBKSzYtTUszU1R5TG9aLWt1V0VjYjRLMmtlUFJ2Rl83eDFZcDZJSFdHVjBmbzF0Zkl4VERWZXdZRGFUd0RvVElsdW05alBOQXVCN0twdmRRdw?oc=5",
     "date": "2026-12-15",
@@ -68,6 +61,20 @@
     "summary": ""
    },
    {
+    "title": "Top 10 des solutions ZTNA: évaluations, taille et tarification",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlbjQ4S1FZV1doM2NxSFVUZHhvOW5RQ1lEWGk0SHlRTGlFWXVyU3EtLVZGZzNTd1ZHNHZaSlJDVDM2QW5KY3ZaRktyU3Vqd1RUeEE?oc=5",
+    "date": "2026-11-04",
+    "source": "AIMultiple",
+    "summary": ""
+   },
+   {
+    "title": "Top 8 des outils de segmentation réseau",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nSUM0eVF3UnZEZk02WXVRLTZNX1VvRW1CWVFvTG5IMkx1VzhjQmQwTXpHNWhJTG1nNjhiamtYaGdDcUo2QWxIOGFnS2V3UEp3bDNhSEY5MWs1RjFHTjExX2pB?oc=5",
+    "date": "2026-11-03",
+    "source": "AIMultiple",
+    "summary": ""
+   },
+   {
     "title": "Zero Trust : la doctrine de sécurité des grandes entreprises est-elle vraiment applicable dans une PME de 20 personnes ?",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSGpCSmItcGpKa2hxT19URl9PeGd0WEFCeGhhRC1jVFBHU0RMbTNMOGlnNzJrTTZ5QW9JNjFFZFNLSkthQjhEb2xJYWNCdjBxWWdVclNIRVIwT2F2cEpPaklDMkZUU2hJNGZSSUc0Wl9iaWYwUTFWUnRyc21PMHQxNGUyTWNpXzlJU1NNcmJ3bHBiNVdVZkpLSkF0Z25jcWtPYjJjekJia0pJalB4eTlabF9aTUdyS3NicU5YTllYMEZrcDdpVVlDbXc4UXlQaE1IbnBQNDZPdlFPaTlCVDNQLXJBb2RyX0k2M05hQjNPVlg?oc=5",
     "date": "2026-10-26",
@@ -79,13 +86,6 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yQjVhZnV6VlVzNVJMeWtEZkdaMURBVDJUVklJN0xjZzAwdlZUN2I4bWJWY01ZU0NyMFEzR1NxemljWUhxZ2t0Q3NzYkY2N2dEZThnS01wdkpoVnRyRW9nYkZtZTZKdG9tSEdPTVFWNzVyOHBvTHBlZ2d3?oc=5",
     "date": "2026-09-29",
     "source": "lebigdata.fr",
-    "summary": ""
-   },
-   {
-    "title": "Cloudflare Tunnel : Zero Trust en 12 Étapes, 60 Min [2026]",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ekxjVUI2bGlENXphTFByXzU0bkRxeEl3MGJLLTY0YkxuTlUyazhXUHkzV2dxRWs5aThpc0VoWjk1dHM3TjJIVmhacFBlSE5VbHhhUGZ2UXhwUUc4Y0RNMmI5WFJEbkk2YmlzVW5BalJvYVpseGc?oc=5",
-    "date": "2026-08-28",
-    "source": "shattered.io",
     "summary": ""
    }
   ],
@@ -135,6 +135,13 @@
   ],
   "jur-nis2": [
    {
+    "title": "NIS2 2027 : loi Résilience, êtes-vous concerné ? Test en 5 questions",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MTlJud1BiUzUzSEZpNXlzQUxGUFZvMFJPX3FMWUF5TGEzRXppYmozNHoxUklCNF82VS1KTmlESUt0bHBlQloyd0E1TjVUMVJPNGVZMEI0TkdUd3FQWldYdjhmVTFIQTRxdHJkbnFjb0p6czhLaC1vWQ?oc=5",
+    "date": "2026-12-20",
+    "source": "dpo partage",
+    "summary": ""
+   },
+   {
     "title": "NIS 2 : le Parlement français adopte enfin la loi Résilience",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZTFuaDFPR3ZtVHVqTkxDM0x6SDJ0ZlZlVTNQOFU3SFNsN3lrbkJxcWJzeEczWGRSMVdUYkk3MkpJT08wM08zVDdtZlF6eGR6VXJaMFZpMThHZ2FDWHQ0S1dSaFE1S1NKSUlDVDlLS2h4cmF6VDY4WUhsZThpSXpXR2FZeU9kOVZWeFNCS0ZHd28?oc=5",
     "date": "2026-12-16",
@@ -149,6 +156,13 @@
     "summary": ""
    },
    {
+    "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3Z0UxTnhwNlRmVVdfOXB4QWRLcTNNWERQWjN5R0ZsdTQ1QWltZHVhRHVYQTVWM0lyZlRuLTdreUZpMkV6N1kzVTZ5TGQtVmFEUTlRMkstaUUtejA4Ql9tUE00UXlPUQ?oc=5",
+    "date": "2026-12-16",
+    "source": "IT-Connect",
+    "summary": ""
+   },
+   {
     "title": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXA5VEJXdGFKZktEZ0x2NDB5YlM0ZU9WZ0ZQUEtwUWxId0xGcEZIaUhRYlUzTkxsN1V4QnJDMzN2SmI0elZmcmMtWW9UNTJCLTFuUnRGWFVwNGJLWTRPNVhJYzk2ZFk3Z1ZTQkp4TThqYjJ2SDBUQkhubXRfUkJZUDJaOUJ3T1Y5NmpSYUtNSWJnVFdWSnFWUUd2QkxqN2NoYW9kcldhdDR3anZ3Sk5YRGpCdUhpUQ?oc=5",
     "date": "2026-12-16",
@@ -160,20 +174,6 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3VGUDN2TU5SMlEycXpoOG5EWE5IYndqY3FxQU4zaGFOWHVJNFJJbmU1SmF4UnltWGg4NmI0WjJoa0lZckJDR0hFNXczNjBOR3VibkhwZnJ0MW9rUlJCQnN5SXRpYlhkQ3hQVzZmcFNaYTNiRzlRMW5IdkY1U1I0OGpTT3JiWXZTN3N3bnUyU3BVZmJTWVBHcG1xVGcxRlNlWElBMThuako1UFEwa3hKNnROSi01QQ?oc=5",
     "date": "2026-12-16",
     "source": "Solutions-Numeriques",
-    "summary": ""
-   },
-   {
-    "title": "Loi Résilience adoptée, quelque 15 000 entités entrent dans le champ de la directive européenne NIS 2",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnB6NDNEdDlhMFRMSGI4NGhMclZTYjBwZ2RZRHA3SEVHZWZWRWlXWUMyNUpMSjVjOXJZZFZPLUZfLTFNSl9aaFpLazZuOEh2ZHZEaEh2SWg5dlFaTzVSX2w0WXlzWXc3cEgySXFrenhoaU43Q2huZmJfRFhHWVRMQVZOQmdrWDJWTnR5WlN2N1ZQN0hMdDVsQUF6LVlnc1ZhLXVlOGhkdnNxaFRBdURyYUJtckY1MzNWdzJtaGI5dWtvLXZQeTR5YktweWFpSWdyeXkwZlZZYzI5MGxxN2pmZktxMDE2ZDRsNG9PVDlYQQ?oc=5",
-    "date": "2026-12-16",
-    "source": "it social",
-    "summary": ""
-   },
-   {
-    "title": "Les entreprises devront signaler leurs incidents de cybersécurité en 24 heures avec la loi NIS 2",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVExbURidTExOHVybDB3cE1lQzJUckdsdkx5N2F1eVdUYjl2SWtENTBoNnNxQk56S3ZQUTEwQjdsOGgxd1RxcFBtZm5MZWV0SkdJTDR5RjhnV01Vdjh5elZnVlp0bU1pSVQxZzkyVFN4Y1k0RGg3dXJxRGpqUzNSWDBQcjlnVlFLNmxLRGZnUkhQUENDRDhnb0huTQ?oc=5",
-    "date": "2026-12-16",
-    "source": "Clubic.com",
     "summary": ""
    }
   ]
