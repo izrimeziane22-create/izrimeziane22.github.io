@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-24T12:27:22Z",
+ "updated": "2026-12-25T12:12:51Z",
  "veilles": {
   "tech-perimetre": [
+   {
+    "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+    "date": "2026-12-24",
+    "source": "CERT-FR",
+    "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails…"
+   },
    {
     "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
     "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
@@ -36,13 +43,6 @@
     "date": "2026-12-11",
     "source": "CERT-FR",
     "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…"
-   },
-   {
-    "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
-    "date": "2026-12-11",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS)."
    }
   ],
   "tech-zerotrust": [
@@ -156,13 +156,6 @@
     "summary": ""
    },
    {
-    "title": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXA5VEJXdGFKZktEZ0x2NDB5YlM0ZU9WZ0ZQUEtwUWxId0xGcEZIaUhRYlUzTkxsN1V4QnJDMzN2SmI0elZmcmMtWW9UNTJCLTFuUnRGWFVwNGJLWTRPNVhJYzk2ZFk3Z1ZTQkp4TThqYjJ2SDBUQkhubXRfUkJZUDJaOUJ3T1Y5NmpSYUtNSWJnVFdWSnFWUUd2QkxqN2NoYW9kcldhdDR3anZ3Sk5YRGpCdUhpUQ?oc=5",
-    "date": "2026-12-16",
-    "source": "Le Monde Informatique",
-    "summary": ""
-   },
-   {
     "title": "NIS2 : la loi Résilience définitivement adoptée, 15 000 organisations concernées",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3VGUDN2TU5SMlEycXpoOG5EWE5IYndqY3FxQU4zaGFOWHVJNFJJbmU1SmF4UnltWGg4NmI0WjJoa0lZckJDR0hFNXczNjBOR3VibkhwZnJ0MW9rUlJCQnN5SXRpYlhkQ3hQVzZmcFNaYTNiRzlRMW5IdkY1U1I0OGpTT3JiWXZTN3N3bnUyU3BVZmJTWVBHcG1xVGcxRlNlWElBMThuako1UFEwa3hKNnROSi01QQ?oc=5",
     "date": "2026-12-16",
@@ -174,6 +167,13 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZTFuaDFPR3ZtVHVqTkxDM0x6SDJ0ZlZlVTNQOFU3SFNsN3lrbkJxcWJzeEczWGRSMVdUYkk3MkpJT08wM08zVDdtZlF6eGR6VXJaMFZpMThHZ2FDWHQ0S1dSaFE1S1NKSUlDVDlLS2h4cmF6VDY4WUhsZThpSXpXR2FZeU9kOVZWeFNCS0ZHd28?oc=5",
     "date": "2026-12-16",
     "source": "incyber news",
+    "summary": ""
+   },
+   {
+    "title": "Les entreprises devront signaler leurs incidents de cybersécurité en 24 heures avec la loi NIS 2",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVExbURidTExOHVybDB3cE1lQzJUckdsdkx5N2F1eVdUYjl2SWtENTBoNnNxQk56S3ZQUTEwQjdsOGgxd1RxcFBtZm5MZWV0SkdJTDR5RjhnV01Vdjh5elZnVlp0bU1pSVQxZzkyVFN4Y1k0RGg3dXJxRGpqUzNSWDBQcjlnVlFLNmxLRGZnUkhQUENDRDhnb0huTQ?oc=5",
+    "date": "2026-12-16",
+    "source": "Clubic.com",
     "summary": ""
    }
   ]
