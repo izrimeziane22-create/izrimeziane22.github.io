@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:12:51Z",
+ "updated": "2026-12-26T11:41:06Z",
  "veilles": {
   "tech-perimetre": [
    {
@@ -8,6 +8,13 @@
     "date": "2026-12-24",
     "source": "CERT-FR",
     "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails…"
+   },
+   {
+    "title": "« Un ver capable de se propager de manière autonome » : la faille NemesIIS des serveurs Microsoft franchit un cap inquiétant",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT203OHdkQUN4NFBseVBHLVpMZ19lUEJzbmRjRThLSHFSNFYyWlRyM3VzYlo0SlVob0RKeHZmbzRWX3hMbmh3MW01LVFlUlk2WnBxbVVFdU9yZVdhOTFsdDV6RHhNUnpyR2NKOGpUc05KaFNhSHVtaWFBQXZKNUhBaUc4dUI0MHNRTF9iTWNqZGpQRXpaZFFFQXlEOXl2YldyVWZfNFBQbmM0MHZMRldmRTVwRWJpTTNVSUxkajRudnF1djJoZWZGcjhxcVhKc1FMR2NNT2owaE1HQl9WSGlLWGRpMko1WHg0b3VSSA?oc=5",
+    "date": "2026-12-20",
+    "source": "01net.com",
+    "summary": ""
    },
    {
     "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
@@ -36,13 +43,6 @@
     "date": "2026-12-17",
     "source": "CERT-FR",
     "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité."
-   },
-   {
-    "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
-    "date": "2026-12-11",
-    "source": "CERT-FR",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…"
    }
   ],
   "tech-zerotrust": [
@@ -61,20 +61,6 @@
     "summary": ""
    },
    {
-    "title": "Top 10 des solutions ZTNA: évaluations, taille et tarification",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlbjQ4S1FZV1doM2NxSFVUZHhvOW5RQ1lEWGk0SHlRTGlFWXVyU3EtLVZGZzNTd1ZHNHZaSlJDVDM2QW5KY3ZaRktyU3Vqd1RUeEE?oc=5",
-    "date": "2026-11-04",
-    "source": "AIMultiple",
-    "summary": ""
-   },
-   {
-    "title": "Top 8 des outils de segmentation réseau",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nSUM0eVF3UnZEZk02WXVRLTZNX1VvRW1CWVFvTG5IMkx1VzhjQmQwTXpHNWhJTG1nNjhiamtYaGdDcUo2QWxIOGFnS2V3UEp3bDNhSEY5MWs1RjFHTjExX2pB?oc=5",
-    "date": "2026-11-03",
-    "source": "AIMultiple",
-    "summary": ""
-   },
-   {
     "title": "Zero Trust : la doctrine de sécurité des grandes entreprises est-elle vraiment applicable dans une PME de 20 personnes ?",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSGpCSmItcGpKa2hxT19URl9PeGd0WEFCeGhhRC1jVFBHU0RMbTNMOGlnNzJrTTZ5QW9JNjFFZFNLSkthQjhEb2xJYWNCdjBxWWdVclNIRVIwT2F2cEpPaklDMkZUU2hJNGZSSUc0Wl9iaWYwUTFWUnRyc21PMHQxNGUyTWNpXzlJU1NNcmJ3bHBiNVdVZkpLSkF0Z25jcWtPYjJjekJia0pJalB4eTlabF9aTUdyS3NicU5YTllYMEZrcDdpVVlDbXc4UXlQaE1IbnBQNDZPdlFPaTlCVDNQLXJBb2RyX0k2M05hQjNPVlg?oc=5",
     "date": "2026-10-26",
@@ -87,9 +73,30 @@
     "date": "2026-09-29",
     "source": "lebigdata.fr",
     "summary": ""
+   },
+   {
+    "title": "Cloudflare Tunnel : Zero Trust en 12 Étapes, 60 Min [2026]",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ekxjVUI2bGlENXphTFByXzU0bkRxeEl3MGJLLTY0YkxuTlUyazhXUHkzV2dxRWs5aThpc0VoWjk1dHM3TjJIVmhacFBlSE5VbHhhUGZ2UXhwUUc4Y0RNMmI5WFJEbkk2YmlzVW5BalJvYVpseGc?oc=5",
+    "date": "2026-08-28",
+    "source": "shattered.io",
+    "summary": ""
+   },
+   {
+    "title": "Protéger l’entreprise moderne : Architecture Zero Trust avec Zscaler",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ySTNWN1h2NzVQUlZEMG1vVnBEOHlfdlIwd0JjclNES3hZM3dlOXlnb0ZSZkpBTEpzWEpuYnZwaWM3YW9tX211MFNNVGY3VXhxODQyMWZZRTRrVVgyM2ZxajBLWG9BbEtHTGtoTmFxR1g3N2FfczVfWjRLWHU?oc=5",
+    "date": "2026-07-03",
+    "source": "NTT Data",
+    "summary": ""
    }
   ],
   "jur-rgpd": [
+   {
+    "title": "RGPD association et violation de données : qui notifie la CNIL sous 72 heures et ce qui change selon la structure",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYklhNE5rVkEtenhheFVscm04c2lNQ3I1bmVCV2xMbU1vWVY2cXFSR1RrVHV1eUlUQ05EdXZCTUhoM1I1UnNWazBDMk4wQ1F1eU1wYW5wUjlvMGJfZVllZE5xbXdaVTkxdHdGQmtWVHdnekdwMU5ua2NmTUJwQ2V6VWpQTDF0VDQ?oc=5",
+    "date": "2026-12-26",
+    "source": "dpo partage",
+    "summary": ""
+   },
    {
     "title": "Sanctions CNIL et mises en demeure : ce que les données ouvertes montrent de 2014 à 2025",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNODhPcjg1S0RPWmE5bkUxMmhQVUxzXzR6c3lvRy1NSXhwZnEwZDV3bnRId2RZdVJoWmdGRXFQLXlnLUltckJ5ekVOYlgtQzhIN1JaVE85eks0dURIcl9pel9nZ0lmdU05Zk1xRUVRSUczVlNhbnh2NUJCd3FTYzlzMTlB?oc=5",
@@ -124,13 +131,6 @@
     "date": "2026-12-20",
     "source": "dpo partage",
     "summary": ""
-   },
-   {
-    "title": "IA et RGPD en PME : deux idées reçues sur la CNIL et l’anonymisation des prompts",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ1BPZC1oNW13Ul9rUV9JV09yNTNjTHhNdzBadmoybE5kOTBIVEhfX0FCcm84ZmFXWDdNMV80N0p0ckpJOFVUVXc3R1M3a29kYTVxZE5KZ1doWTZXcHBIUUJFUEowem85QXRMUjg2Y1RObU5vSEFaTWQtTEE0NU42Umhzc2U?oc=5",
-    "date": "2026-12-20",
-    "source": "dpo partage",
-    "summary": ""
    }
   ],
   "jur-nis2": [
@@ -149,10 +149,10 @@
     "summary": ""
    },
    {
-    "title": "NIS 2 : la France adopte enfin son texte, mais en a-t-elle les moyens ?",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHZNZXpTNGVVc05LU2hvQXgwSms3OHJFSGRSUW1jVkZEajBGdFNIUDhMMmp0V0R6d1ROT3FDVThoSjZOaDVCai02Q3NqRmZMWEF2bTc1YjlnRmx0LVRzdUt3SUZpYnl1VS1XalMxZ2JDYmRSZGdDZFpBWU10dkY1VHNsZEgtMGpWZWhNZXFn?oc=5",
+    "title": "NIS 2 : le Parlement français adopte enfin la loi Résilience",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZTFuaDFPR3ZtVHVqTkxDM0x6SDJ0ZlZlVTNQOFU3SFNsN3lrbkJxcWJzeEczWGRSMVdUYkk3MkpJT08wM08zVDdtZlF6eGR6VXJaMFZpMThHZ2FDWHQ0S1dSaFE1S1NKSUlDVDlLS2h4cmF6VDY4WUhsZThpSXpXR2FZeU9kOVZWeFNCS0ZHd28?oc=5",
     "date": "2026-12-16",
-    "source": "InformatiqueNews",
+    "source": "incyber news",
     "summary": ""
    },
    {
@@ -163,17 +163,17 @@
     "summary": ""
    },
    {
-    "title": "NIS 2 : le Parlement français adopte enfin la loi Résilience",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZTFuaDFPR3ZtVHVqTkxDM0x6SDJ0ZlZlVTNQOFU3SFNsN3lrbkJxcWJzeEczWGRSMVdUYkk3MkpJT08wM08zVDdtZlF6eGR6VXJaMFZpMThHZ2FDWHQ0S1dSaFE1S1NKSUlDVDlLS2h4cmF6VDY4WUhsZThpSXpXR2FZeU9kOVZWeFNCS0ZHd28?oc=5",
-    "date": "2026-12-16",
-    "source": "incyber news",
-    "summary": ""
-   },
-   {
     "title": "Les entreprises devront signaler leurs incidents de cybersécurité en 24 heures avec la loi NIS 2",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVExbURidTExOHVybDB3cE1lQzJUckdsdkx5N2F1eVdUYjl2SWtENTBoNnNxQk56S3ZQUTEwQjdsOGgxd1RxcFBtZm5MZWV0SkdJTDR5RjhnV01Vdjh5elZnVlp0bU1pSVQxZzkyVFN4Y1k0RGg3dXJxRGpqUzNSWDBQcjlnVlFLNmxLRGZnUkhQUENDRDhnb0huTQ?oc=5",
     "date": "2026-12-16",
     "source": "Clubic.com",
+    "summary": ""
+   },
+   {
+    "title": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkt5QkxndXloYVlQZlBBWXh0aUlGWUVfSS13YUtKdXZycWkta2FpNGNaTkc0cHFIZmQ3LTlETGo4OTFZdGFFcGdfQ1JOYjFEbkc1cDZSdEIwcTRJelNEdGNvU3M5MGFsVnVnMnRROHZLYVM0RmZGcmxhdnRfMlZUaGNTaC1hcFUtTHl2ZWRYZk1VcFVEVDhnOHptMXBkcUJVR3JiWDJReHpsMWNJ0gGyAUFVX3lxTFBkNHdUa1R1RlNxMTdLSndrQk44bEd4emplOTdBdkVOUXFuYWpLOWtNTks4S2VmaWtkUE5OMjRxWlVkNVlGX19wT1lnekEycUZPcEVTYVlUR1NNLUdPVzEzVkhzOVFvYkxxbHpNVkphTlRXY3ZaWTlIVi00Q19vUlBCOXZBTkY2dTJwM05KZTh1eEFDcTBKNV9iSjZKSE9HN0JiVnpHVHBPVFNWTkFaM1ZBMlE?oc=5",
+    "date": "2026-12-15",
+    "source": "Silicon.fr",
     "summary": ""
    }
   ]
