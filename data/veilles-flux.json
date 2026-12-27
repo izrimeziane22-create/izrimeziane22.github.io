@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:41:06Z",
+ "updated": "2026-12-27T11:47:41Z",
  "veilles": {
   "tech-perimetre": [
    {
@@ -8,6 +8,13 @@
     "date": "2026-12-24",
     "source": "CERT-FR",
     "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails…"
+   },
+   {
+    "title": "ExploitWatch weekly brief · 21 Dec 2026",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdVR0amQ1MGg3OHZOU0ZxSTJmaWcwVVFLTUtfNEFNeFlsVnRtRVg4MENyU3phM280Q1M2eVV3SmdXczZHZ0ZuUnQ3V2haMG9mX3hPeHhpaVZsbng3R1ZTU25wQjBuUE5fZV9MZElpN1Q1ZGNtc0lqUVZiX3Q5WDlCMDk3V1BqQ2lkSEE?oc=5",
+    "date": "2026-12-21",
+    "source": "Buttondown",
+    "summary": ""
    },
    {
     "title": "« Un ver capable de se propager de manière autonome » : la faille NemesIIS des serveurs Microsoft franchit un cap inquiétant",
@@ -36,13 +43,6 @@
     "date": "2026-12-17",
     "source": "CERT-FR",
     "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure…"
-   },
-   {
-    "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
-    "date": "2026-12-17",
-    "source": "CERT-FR",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité."
    }
   ],
   "tech-zerotrust": [
@@ -61,6 +61,20 @@
     "summary": ""
    },
    {
+    "title": "Top 10 des solutions ZTNA: évaluations, taille et tarification",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlbjQ4S1FZV1doM2NxSFVUZHhvOW5RQ1lEWGk0SHlRTGlFWXVyU3EtLVZGZzNTd1ZHNHZaSlJDVDM2QW5KY3ZaRktyU3Vqd1RUeEE?oc=5",
+    "date": "2026-11-04",
+    "source": "AIMultiple",
+    "summary": ""
+   },
+   {
+    "title": "Top 8 des outils de segmentation réseau",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nSUM0eVF3UnZEZk02WXVRLTZNX1VvRW1CWVFvTG5IMkx1VzhjQmQwTXpHNWhJTG1nNjhiamtYaGdDcUo2QWxIOGFnS2V3UEp3bDNhSEY5MWs1RjFHTjExX2pB?oc=5",
+    "date": "2026-11-03",
+    "source": "AIMultiple",
+    "summary": ""
+   },
+   {
     "title": "Zero Trust : la doctrine de sécurité des grandes entreprises est-elle vraiment applicable dans une PME de 20 personnes ?",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSGpCSmItcGpKa2hxT19URl9PeGd0WEFCeGhhRC1jVFBHU0RMbTNMOGlnNzJrTTZ5QW9JNjFFZFNLSkthQjhEb2xJYWNCdjBxWWdVclNIRVIwT2F2cEpPaklDMkZUU2hJNGZSSUc0Wl9iaWYwUTFWUnRyc21PMHQxNGUyTWNpXzlJU1NNcmJ3bHBiNVdVZkpLSkF0Z25jcWtPYjJjekJia0pJalB4eTlabF9aTUdyS3NicU5YTllYMEZrcDdpVVlDbXc4UXlQaE1IbnBQNDZPdlFPaTlCVDNQLXJBb2RyX0k2M05hQjNPVlg?oc=5",
     "date": "2026-10-26",
@@ -72,20 +86,6 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yQjVhZnV6VlVzNVJMeWtEZkdaMURBVDJUVklJN0xjZzAwdlZUN2I4bWJWY01ZU0NyMFEzR1NxemljWUhxZ2t0Q3NzYkY2N2dEZThnS01wdkpoVnRyRW9nYkZtZTZKdG9tSEdPTVFWNzVyOHBvTHBlZ2d3?oc=5",
     "date": "2026-09-29",
     "source": "lebigdata.fr",
-    "summary": ""
-   },
-   {
-    "title": "Cloudflare Tunnel : Zero Trust en 12 Étapes, 60 Min [2026]",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ekxjVUI2bGlENXphTFByXzU0bkRxeEl3MGJLLTY0YkxuTlUyazhXUHkzV2dxRWs5aThpc0VoWjk1dHM3TjJIVmhacFBlSE5VbHhhUGZ2UXhwUUc4Y0RNMmI5WFJEbkk2YmlzVW5BalJvYVpseGc?oc=5",
-    "date": "2026-08-28",
-    "source": "shattered.io",
-    "summary": ""
-   },
-   {
-    "title": "Protéger l’entreprise moderne : Architecture Zero Trust avec Zscaler",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ySTNWN1h2NzVQUlZEMG1vVnBEOHlfdlIwd0JjclNES3hZM3dlOXlnb0ZSZkpBTEpzWEpuYnZwaWM3YW9tX211MFNNVGY3VXhxODQyMWZZRTRrVVgyM2ZxajBLWG9BbEtHTGtoTmFxR1g3N2FfczVfWjRLWHU?oc=5",
-    "date": "2026-07-03",
-    "source": "NTT Data",
     "summary": ""
    }
   ],
