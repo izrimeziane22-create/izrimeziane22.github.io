@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:39:43Z",
+ "updated": "2027-01-02T12:14:04Z",
  "veilles": {
   "tech-perimetre": [
    {
@@ -82,10 +82,10 @@
     "summary": ""
    },
    {
-    "title": "un Leader des Magic Quadrant™ 2026 de Gartner® dédiés au SSE et au SASE",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rMEt0SzNlU0FIOXhBemlMcWNVSjhRS1AxTlJxYzFsZE9Vb09qSWR0QndYZk5pRUV2QzhVamw0QjhUN01UOU94THNtbENRWWt5eFpBTVN5SlNXMnY0czUxelJYLXBkSDFCYWc?oc=5",
-    "date": "2026-08-04",
-    "source": "Zscaler",
+    "title": "Cloudflare Tunnel : Zero Trust en 12 Étapes, 60 Min [2026]",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ekxjVUI2bGlENXphTFByXzU0bkRxeEl3MGJLLTY0YkxuTlUyazhXUHkzV2dxRWs5aThpc0VoWjk1dHM3TjJIVmhacFBlSE5VbHhhUGZ2UXhwUUc4Y0RNMmI5WFJEbkk2YmlzVW5BalJvYVpseGc?oc=5",
+    "date": "2026-08-28",
+    "source": "shattered.io",
     "summary": ""
    }
   ],
@@ -149,6 +149,13 @@
     "summary": ""
    },
    {
+    "title": "Loi Résilience adoptée, quelque 15 000 entités entrent dans le champ de la directive européenne NIS 2",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnB6NDNEdDlhMFRMSGI4NGhMclZTYjBwZ2RZRHA3SEVHZWZWRWlXWUMyNUpMSjVjOXJZZFZPLUZfLTFNSl9aaFpLazZuOEh2ZHZEaEh2SWg5dlFaTzVSX2w0WXlzWXc3cEgySXFrenhoaU43Q2huZmJfRFhHWVRMQVZOQmdrWDJWTnR5WlN2N1ZQN0hMdDVsQUF6LVlnc1ZhLXVlOGhkdnNxaFRBdURyYUJtckY1MzNWdzJtaGI5dWtvLXZQeTR5YktweWFpSWdyeXkwZlZZYzI5MGxxN2pmZktxMDE2ZDRsNG9PVDlYQQ?oc=5",
+    "date": "2026-12-16",
+    "source": "IT Social",
+    "summary": ""
+   },
+   {
     "title": "NIS2 : la loi Résilience définitivement adoptée, 15 000 organisations concernées",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3VGUDN2TU5SMlEycXpoOG5EWE5IYndqY3FxQU4zaGFOWHVJNFJJbmU1SmF4UnltWGg4NmI0WjJoa0lZckJDR0hFNXczNjBOR3VibkhwZnJ0MW9rUlJCQnN5SXRpYlhkQ3hQVzZmcFNaYTNiRzlRMW5IdkY1U1I0OGpTT3JiWXZTN3N3bnUyU3BVZmJTWVBHcG1xVGcxRlNlWElBMThuako1UFEwa3hKNnROSi01QQ?oc=5",
     "date": "2026-12-16",
@@ -167,13 +174,6 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHZNZXpTNGVVc05LU2hvQXgwSms3OHJFSGRSUW1jVkZEajBGdFNIUDhMMmp0V0R6d1ROT3FDVThoSjZOaDVCai02Q3NqRmZMWEF2bTc1YjlnRmx0LVRzdUt3SUZpYnl1VS1XalMxZ2JDYmRSZGdDZFpBWU10dkY1VHNsZEgtMGpWZWhNZXFn?oc=5",
     "date": "2026-12-16",
     "source": "InformatiqueNews",
-    "summary": ""
-   },
-   {
-    "title": "Les entreprises devront signaler leurs incidents de cybersécurité en 24 heures avec la loi NIS 2",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVExbURidTExOHVybDB3cE1lQzJUckdsdkx5N2F1eVdUYjl2SWtENTBoNnNxQk56S3ZQUTEwQjdsOGgxd1RxcFBtZm5MZWV0SkdJTDR5RjhnV01Vdjh5elZnVlp0bU1pSVQxZzkyVFN4Y1k0RGg3dXJxRGpqUzNSWDBQcjlnVlFLNmxLRGZnUkhQUENDRDhnb0huTQ?oc=5",
-    "date": "2026-12-16",
-    "source": "Clubic.com",
     "summary": ""
    }
   ]
